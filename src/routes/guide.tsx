@@ -123,7 +123,7 @@ function NextLink({ n }: { n: GuideNext }) {
   const cls = "retro inline-flex min-h-11 w-full items-center justify-between rounded-xl bg-background px-3 text-sm font-bold text-primary hover:bg-accent";
   const inner = <>{zh ? n.label.zh : n.label.en}<ArrowRight className="size-4" aria-hidden="true" /></>;
   if (n.kind === "play") return <a href={playUrl(lang, n.target)} className={cls}>{inner}</a>;
-  if (n.kind === "map") return <Link to="/map" search={n.search} className={cls}>{inner}</Link>;
+  if (n.kind === "map") return <Link to="/explore" search={n.search} className={cls}>{inner}</Link>;
   if (n.kind === "navigate") return <Link to="/navigate" search={{ from: "stratford", to: "marshgate", mode: "calm" }} className={cls}>{inner}</Link>;
   return <Link to="/community" className={cls}>{inner}</Link>;
 }

@@ -6,6 +6,7 @@ import { PostCard } from "@/components/PostCard";
 import { useStore } from "@/lib/store";
 import { allPosts, toCard, isMine } from "@/lib/posts";
 import { pageHead } from "@/lib/head";
+import { CommunityCovers } from "@/components/CommunityCovers";
 export const Route = createFileRoute("/community/")({ head: pageHead("Community · UCL East", "Questions and tips linked to campus places and routes."), component: Community });
 function Community() {
   const s = useStore(); const [kind, setKind] = useState<"all" | "Experience" | "Question" | "Review">("all");
@@ -15,6 +16,7 @@ function Community() {
     <Shell tabs title="Community">
       <Heading>Community</Heading>
       <p className="-mt-2 text-sm text-muted-foreground">Demonstration posts written by the team · not student testimonials or official guidance</p>
+      <CommunityCovers />
       <div role="group" aria-label="Filter posts" className="-mx-5 flex gap-2 overflow-x-auto px-5">
         {([["all", "All"], ["Experience", "Experiences"], ["Question", "Questions"], ["Review", "Route reviews"]] as const).map(([k, l]) => <button key={k} aria-pressed={kind === k} onClick={() => setKind(k)} className={pill}>{l}</button>)}
       </div>

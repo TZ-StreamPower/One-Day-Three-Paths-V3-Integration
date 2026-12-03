@@ -107,7 +107,7 @@ function Navigate() {
   ];
 
   return (
-    <Shell tabs back={<Link to="/map" className={backCls}><ChevronLeft className="size-4" />Sensory Map</Link>}>
+    <Shell tabs>
       {!walking && (
         <div>
           <h1 className="font-display text-3xl font-bold text-primary">Navigate</h1>

@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CreditsRouteImport } from './routes/credits'
+import { Route as ExploreRouteImport } from './routes/explore'
 import { Route as GuideRouteImport } from './routes/guide'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as NavigateRouteImport } from './routes/navigate'
@@ -38,6 +39,11 @@ const IndexRoute = IndexRouteImport.update({
 const CreditsRoute = CreditsRouteImport.update({
   id: '/credits',
   path: '/credits',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExploreRoute = ExploreRouteImport.update({
+  id: '/explore',
+  path: '/explore',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GuideRoute = GuideRouteImport.update({
@@ -134,6 +140,7 @@ const RouteIdStepsRoute = RouteIdStepsRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/credits': typeof CreditsRoute
+  '/explore': typeof ExploreRoute
   '/guide': typeof GuideRoute
   '/map': typeof MapRoute
   '/navigate': typeof NavigateRoute
@@ -156,6 +163,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/credits': typeof CreditsRoute
+  '/explore': typeof ExploreRoute
   '/guide': typeof GuideRoute
   '/map': typeof MapRoute
   '/navigate': typeof NavigateRoute
@@ -179,6 +187,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/credits': typeof CreditsRoute
+  '/explore': typeof ExploreRoute
   '/guide': typeof GuideRoute
   '/map': typeof MapRoute
   '/navigate': typeof NavigateRoute
@@ -203,6 +212,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/credits'
+    | '/explore'
     | '/guide'
     | '/map'
     | '/navigate'
@@ -225,6 +235,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/credits'
+    | '/explore'
     | '/guide'
     | '/map'
     | '/navigate'
@@ -247,6 +258,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/credits'
+    | '/explore'
     | '/guide'
     | '/map'
     | '/navigate'
@@ -270,6 +282,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CreditsRoute: typeof CreditsRoute
+  ExploreRoute: typeof ExploreRoute
   GuideRoute: typeof GuideRoute
   MapRoute: typeof MapRoute
   NavigateRoute: typeof NavigateRoute
@@ -304,6 +317,13 @@ declare module '@tanstack/react-router' {
       path: '/credits'
       fullPath: '/credits'
       preLoaderRoute: typeof CreditsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/explore': {
+      id: '/explore'
+      path: '/explore'
+      fullPath: '/explore'
+      preLoaderRoute: typeof ExploreRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/guide': {
@@ -438,6 +458,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CreditsRoute: CreditsRoute,
+  ExploreRoute: ExploreRoute,
   GuideRoute: GuideRoute,
   MapRoute: MapRoute,
   NavigateRoute: NavigateRoute,

@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 import { hydrated } from "./helpers";
 
 test("Sensory Map: sensory filters, category filter, featured rail and a real map view", async ({ page }) => {
-  await page.goto("/map");
+  await page.goto("/explore");
   await hydrated(page);
   await expect(page.getByRole("heading", { name: "Sensory Map", level: 1 })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Featured" })).toBeVisible();
@@ -17,7 +17,7 @@ test("Sensory Map: sensory filters, category filter, featured rail and a real ma
   expect(after).toBeLessThan(before);
   await page.getByRole("group", { name: "Categories" }).getByRole("button", { name: "Food" }).click();
   await expect(page).toHaveURL(/cat=food/);
-  await page.goto("/map");
+  await page.goto("/explore");
   await page.getByRole("button", { name: "Map", exact: true }).click();
   await expect(page.locator('[data-map-state="ready"], [data-map-state="fallback"]').first()).toBeVisible({ timeout: 20000 });
   await page.locator(".geo-pin").filter({ hasText: "Marshgate" }).first().click({ force: true });
