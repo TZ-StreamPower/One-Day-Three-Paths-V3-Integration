@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-11-22T00:46:34.156Z",
+  "webpSupported": true,
+  "scenes": {
+    "00_home_tea.png": {
+      "file": "00_home_tea.png",
+      "bytes": 1873203,
+      "webp": "00_home_tea.webp",
+      "webpBytes": 196560
+    },
+    "01_station.png": {
+      "file": "01_station.png",
+      "bytes": 1581439,
+      "webp": "01_station.webp",
+      "webpBytes": 119920
+    },
+    "02_construction-dog.png": {
+      "file": "02_construction-dog.png",
+      "bytes": 2149817,
+      "webp": "02_construction-dog.webp",
+      "webpBytes": 322616
+    },
+    "03_aquatics.png": {
+      "file": "03_aquatics.png",
+      "bytes": 2086381,
+      "webp": "03_aquatics.webp",
+      "webpBytes": 176596
+    },
+    "04_visit-3189.jpg": {
+      "file": "04_visit-3189.jpg",
+      "bytes": 520507,
+      "webp": "04_visit-3189.webp",
+      "webpBytes": 225686
+    },
+    "05_visit-3191.jpg": {
+      "file": "05_visit-3191.jpg",
+      "bytes": 639025,
+      "webp": "05_visit-3191.webp",
+      "webpBytes": 291390
+    },
+    "06_visit-3192.jpg": {
+      "file": "06_visit-3192.jpg",
+      "bytes": 868821,
+      "webp": "06_visit-3192.webp",
+      "webpBytes": 438218
+    },
+    "07_visit-3193.jpg": {
+      "file": "07_visit-3193.jpg",
+      "bytes": 707868,
+      "webp": "07_visit-3193.webp",
+      "webpBytes": 366758
+    },
+    "08_visit-3194.jpg": {
+      "file": "08_visit-3194.jpg",
+      "bytes": 630925,
+      "webp": "08_visit-3194.webp",
+      "webpBytes": 307774
+    },
+    "09_visit-3195.jpg": {
+      "file": "09_visit-3195.jpg",
+      "bytes": 516379,
+      "webp": "09_visit-3195.webp",
+      "webpBytes": 187310
+    },
+    "10_visit-atrium-lobby.png": {
+      "file": "10_visit-atrium-lobby.png",
+      "bytes": 1964038,
+      "webp": "10_visit-atrium-lobby.webp",
+      "webpBytes": 185704
+    },
+    "11_visit-3196.jpg": {
+      "file": "11_visit-3196.jpg",
+      "bytes": 553672,
+      "webp": "11_visit-3196.webp",
+      "webpBytes": 225200
+    },
+    "12_visit-3199.jpg": {
+      "file": "12_visit-3199.jpg",
+      "bytes": 513750,
+      "webp": "12_visit-3199.webp",
+      "webpBytes": 203028
+    },
+    "13_visit-3200.jpg": {
+      "file": "13_visit-3200.jpg",
+      "bytes": 574686,
+      "webp": "13_visit-3200.webp",
+      "webpBytes": 232392
+    },
+    "14_visit-3201.jpg": {
+      "file": "14_visit-3201.jpg",
+      "bytes": 643240,
+      "webp": "14_visit-3201.webp",
+      "webpBytes": 287814
+    },
+    "15_visit-3202.jpg": {
+      "file": "15_visit-3202.jpg",
+      "bytes": 554467,
+      "webp": "15_visit-3202.webp",
+      "webpBytes": 223220
+    },
+    "16_visit-3203.jpg": {
+      "file": "16_visit-3203.jpg",
+      "bytes": 446718,
+      "webp": "16_visit-3203.webp",
+      "webpBytes": 146666
+    },
+    "17_visit-3204.jpg": {
+      "file": "17_visit-3204.jpg",
+      "bytes": 459565,
+      "webp": "17_visit-3204.webp",
+      "webpBytes": 162416
+    },
+    "18_visit-3205.jpg": {
+      "file": "18_visit-3205.jpg",
+      "bytes": 546606,
+      "webp": "18_visit-3205.webp",
+      "webpBytes": 228546
+    },
+    "19_visit-3208.jpg": {
+      "file": "19_visit-3208.jpg",
+      "bytes": 422109,
+      "webp": "19_visit-3208.webp",
+      "webpBytes": 139462
+    },
+    "20_visit-3210.jpg": {
+      "file": "20_visit-3210.jpg",
+      "bytes": 576178,
+      "webp": "20_visit-3210.webp",
+      "webpBytes": 251810
+    },
+    "21_visit-3188.jpg": {
+      "file": "21_visit-3188.jpg",
+      "bytes": 545310,
+      "webp": "21_visit-3188.webp",
+      "webpBytes": 230850
+    },
+    "22_visit-3206.jpg": {
+      "file": "22_visit-3206.jpg",
+      "bytes": 564992,
+      "webp": "22_visit-3206.webp",
+      "webpBytes": 216856
+    },
+    "23_visit-3207.jpg": {
+      "file": "23_visit-3207.jpg",
+      "bytes": 583584,
+      "webp": "23_visit-3207.webp",
+      "webpBytes": 223712
+    },
+    "24_westfield.png": {
+      "file": "24_westfield.png",
+      "bytes": 1935576,
+      "webp": "24_westfield.webp",
+      "webpBytes": 188272
+    },
+    "01a_station-stairs.png": {
+      "file": "01a_station-stairs.png",
+      "bytes": 2164473,
+      "webp": "01a_station-stairs.webp",
+      "webpBytes": 282742
+    },
+    "01b_station-subway-entry.png": {
+      "file": "01b_station-subway-entry.png",
+      "bytes": 1683592,
+      "webp": "01b_station-subway-entry.webp",
+      "webpBytes": 116442
+    },
+    "01c_station-subway-corridor.png": {
+      "file": "01c_station-subway-corridor.png",
+      "bytes": 1730527,
+      "webp": "01c_station-subway-corridor.webp",
+      "webpBytes": 121892
+    },
+    "01d_station-ticket-hall.png": {
+      "file": "01d_station-ticket-hall.png",
+      "bytes": 1886408,
+      "webp": "01d_station-ticket-hall.webp",
+      "webpBytes": 177730
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "sceneId": "01_station",
+  "id": "station",
+  "order": 1,
+  "image": "01_station.png",
+  "horizonY": 725,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 490,
+    "yFar": 775,
+    "hFar": 75
+  },
+  "walkable": [
+    [
+      [
+        0,
+        882
+      ],
+      [
+        82,
+        882
+      ],
+      [
+        124,
+        855
+      ],
+      [
+        124,
+        828
+      ],
+      [
+        308,
+        764
+      ],
+      [
+        512,
+        764
+      ],
+      [
+        600,
+        804
+      ],
+      [
+        600,
+        938
+      ],
+      [
+        682,
+        1025
+      ],
+      [
+        822,
+        1175
+      ],
+      [
+        1024,
+        1368
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "glass-rail-and-stairs",
+      "poly": [
+        [
+          598,
+          860
+        ],
+        [
+          1024,
+          860
+        ],
+        [
+          1024,
+          1368
+        ],
+        [
+          822,
+          1175
+        ],
+        [
+          682,
+          1025
+        ],
+        [
+          598,
+          940
+        ]
+      ]
+    },
+    {
+      "id": "left-wall-corner",
+      "poly": [
+        [
+          0,
+          790
+        ],
+        [
+          124,
+          790
+        ],
+        [
+          124,
+          855
+        ],
+        [
+          82,
+          882
+        ],
+        [
+          0,
+          882
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "glass-railing",
+      "line": [
+        [
+          600,
+          940
+        ],
+        [
+          685,
+          1026
+        ],
+        [
+          825,
+          1176
+        ],
+        [
+          1024,
+          1366
+        ]
+      ]
+    },
+    {
+      "id": "elevator-doors",
+      "line": [
+        [
+          796,
+          836
+        ],
+        [
+          958,
+          836
+        ]
+      ]
+    },
+    {
+      "id": "far-tunnel-doors",
+      "line": [
+        [
+          306,
+          762
+        ],
+        [
+          514,
+          762
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "near-cross",
+      "points": [
+        [
+          -40,
+          1474
+        ],
+        [
+          1064,
+          1474
+        ]
+      ],
+      "dir": "both",
+      "speed": 74,
+      "width": 58
+    },
+    {
+      "id": "tunnel-left-in",
+      "points": [
+        [
+          235,
+          1565
+        ],
+        [
+          275,
+          1320
+        ],
+        [
+          315,
+          1110
+        ],
+        [
+          346,
+          935
+        ],
+        [
+          368,
+          796
+        ]
+      ],
+      "dir": "forward",
+      "speed": 68,
+      "width": 52
+    },
+    {
+      "id": "tunnel-right-out",
+      "points": [
+        [
+          455,
+          796
+        ],
+        [
+          478,
+          940
+        ],
+        [
+          526,
+          1125
+        ],
+        [
+          596,
+          1325
+        ],
+        [
+          678,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 70,
+      "width": 52
+    }
+  ],
+  "anchors": [
+    {
+      "id": "sign-look",
+      "type": "stand",
+      "pos": [
+        150,
+        975
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "activity": "look-sign"
+    },
+    {
+      "id": "phone-check",
+      "type": "stand",
+      "pos": [
+        735,
+        1280
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "activity": "phone"
+    },
+    {
+      "id": "wait-left",
+      "type": "stand",
+      "pos": [
+        95,
+        1245
+      ],
+      "facing": "right",
+      "capacity": 2,
+      "activity": "wait"
+    }
+  ],
+  "density": {
+    "quiet": 2,
+    "normal": 6,
+    "busy": 8
+  },
+  "notes": "Stratford Station concourse (rush-hour). Right glass balustrade, stairs and elevator doors blocked/barriered; commuters fill main concourse and yellow tunnel floor."
+}

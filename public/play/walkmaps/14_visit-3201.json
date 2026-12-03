@@ -1,0 +1,386 @@
+{
+  "sceneId": "14_visit-3201",
+  "id": "visit-3201",
+  "order": 18,
+  "image": "14_visit-3201.jpg",
+  "horizonY": 780,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 490,
+    "yFar": 825,
+    "hFar": 120
+  },
+  "walkable": [
+    [
+      [
+        0,
+        886
+      ],
+      [
+        122,
+        886
+      ],
+      [
+        122,
+        965
+      ],
+      [
+        320,
+        1090
+      ],
+      [
+        472,
+        1118
+      ],
+      [
+        648,
+        1102
+      ],
+      [
+        652,
+        995
+      ],
+      [
+        742,
+        995
+      ],
+      [
+        742,
+        1060
+      ],
+      [
+        832,
+        1152
+      ],
+      [
+        876,
+        1282
+      ],
+      [
+        1024,
+        1286
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "long-table-front",
+      "poly": [
+        [
+          122,
+          838
+        ],
+        [
+          260,
+          835
+        ],
+        [
+          645,
+          922
+        ],
+        [
+          645,
+          1098
+        ],
+        [
+          468,
+          1114
+        ],
+        [
+          322,
+          1086
+        ],
+        [
+          122,
+          962
+        ]
+      ]
+    },
+    {
+      "id": "far-left-table",
+      "poly": [
+        [
+          20,
+          815
+        ],
+        [
+          190,
+          815
+        ],
+        [
+          190,
+          900
+        ],
+        [
+          20,
+          882
+        ]
+      ]
+    },
+    {
+      "id": "mid-right-table",
+      "poly": [
+        [
+          425,
+          822
+        ],
+        [
+          792,
+          855
+        ],
+        [
+          792,
+          992
+        ],
+        [
+          635,
+          985
+        ],
+        [
+          425,
+          895
+        ]
+      ]
+    },
+    {
+      "id": "round-table-right",
+      "poly": [
+        [
+          745,
+          880
+        ],
+        [
+          1024,
+          880
+        ],
+        [
+          1024,
+          1282
+        ],
+        [
+          878,
+          1278
+        ],
+        [
+          834,
+          1148
+        ],
+        [
+          745,
+          1056
+        ]
+      ]
+    },
+    {
+      "id": "back-window-tables",
+      "poly": [
+        [
+          250,
+          798
+        ],
+        [
+          795,
+          798
+        ],
+        [
+          795,
+          845
+        ],
+        [
+          250,
+          835
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "back-blue-divider",
+      "line": [
+        [
+          42,
+          815
+        ],
+        [
+          348,
+          815
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "foreground-tray-cross",
+      "points": [
+        [
+          -40,
+          1475
+        ],
+        [
+          512,
+          1475
+        ],
+        [
+          1064,
+          1475
+        ]
+      ],
+      "dir": "both",
+      "speed": 62,
+      "width": 65,
+      "activity": "carry-tray"
+    },
+    {
+      "id": "left-aisle-walk",
+      "points": [
+        [
+          315,
+          1565
+        ],
+        [
+          225,
+          1385
+        ],
+        [
+          140,
+          1235
+        ],
+        [
+          50,
+          1118
+        ],
+        [
+          -40,
+          1035
+        ]
+      ],
+      "dir": "both",
+      "speed": 58,
+      "width": 60,
+      "activity": "carry-tray"
+    },
+    {
+      "id": "mid-diagonal",
+      "points": [
+        [
+          -40,
+          1275
+        ],
+        [
+          335,
+          1265
+        ],
+        [
+          635,
+          1310
+        ],
+        [
+          875,
+          1382
+        ],
+        [
+          1064,
+          1420
+        ]
+      ],
+      "dir": "both",
+      "speed": 60,
+      "width": 62
+    }
+  ],
+  "anchors": [
+    {
+      "id": "sit-long-1",
+      "type": "sit",
+      "pos": [
+        385,
+        1045
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "eat",
+      "height": 245
+    },
+    {
+      "id": "sit-long-2",
+      "type": "sit",
+      "pos": [
+        275,
+        985
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "eat",
+      "height": 210
+    },
+    {
+      "id": "sit-long-3",
+      "type": "sit",
+      "pos": [
+        565,
+        998
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "eat",
+      "height": 220
+    },
+    {
+      "id": "sit-mid-1",
+      "type": "sit",
+      "pos": [
+        645,
+        920
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "eat",
+      "height": 175
+    },
+    {
+      "id": "sit-round-1",
+      "type": "sit",
+      "pos": [
+        792,
+        975
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "eat",
+      "height": 215
+    },
+    {
+      "id": "sit-round-2",
+      "type": "sit",
+      "pos": [
+        910,
+        1045
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "eat",
+      "height": 245
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 3,
+    "busy": 4
+  },
+  "notes": "Dining hall. All table+chair clusters blocked with onFurniture sit anchors; clear foreground and left aisles for tray-carrying walkers."
+}

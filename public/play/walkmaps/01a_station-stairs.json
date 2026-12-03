@@ -1,0 +1,337 @@
+{
+  "sceneId": "01a_station-stairs",
+  "id": "station-stairs",
+  "order": 2,
+  "image": "01a_station-stairs.png",
+  "horizonY": 790,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1410,
+    "hNear": 380,
+    "yFar": 795,
+    "hFar": 70
+  },
+  "walkable": [
+    [
+      [
+        445,
+        795
+      ],
+      [
+        745,
+        795
+      ],
+      [
+        782,
+        940
+      ],
+      [
+        845,
+        1120
+      ],
+      [
+        965,
+        1340
+      ],
+      [
+        1012,
+        1415
+      ],
+      [
+        230,
+        1415
+      ],
+      [
+        355,
+        1265
+      ],
+      [
+        470,
+        1150
+      ],
+      [
+        555,
+        1068
+      ],
+      [
+        640,
+        940
+      ],
+      [
+        395,
+        940
+      ]
+    ],
+    [
+      [
+        20,
+        528
+      ],
+      [
+        810,
+        528
+      ],
+      [
+        810,
+        572
+      ],
+      [
+        20,
+        572
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "center-left-stairs-and-rail",
+      "poly": [
+        [
+          0,
+          942
+        ],
+        [
+          632,
+          942
+        ],
+        [
+          548,
+          1068
+        ],
+        [
+          462,
+          1150
+        ],
+        [
+          345,
+          1265
+        ],
+        [
+          218,
+          1415
+        ],
+        [
+          0,
+          1415
+        ]
+      ]
+    },
+    {
+      "id": "right-wall-and-rail",
+      "poly": [
+        [
+          786,
+          940
+        ],
+        [
+          1024,
+          940
+        ],
+        [
+          1024,
+          1415
+        ],
+        [
+          1014,
+          1415
+        ],
+        [
+          968,
+          1340
+        ],
+        [
+          848,
+          1120
+        ]
+      ]
+    },
+    {
+      "id": "foreground-grate",
+      "poly": [
+        [
+          0,
+          1420
+        ],
+        [
+          1024,
+          1420
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          0,
+          1536
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "center-left-blue-rail",
+      "line": [
+        [
+          218,
+          1415
+        ],
+        [
+          345,
+          1265
+        ],
+        [
+          462,
+          1150
+        ],
+        [
+          548,
+          1068
+        ],
+        [
+          632,
+          942
+        ]
+      ]
+    },
+    {
+      "id": "right-blue-rail",
+      "line": [
+        [
+          786,
+          940
+        ],
+        [
+          848,
+          1120
+        ],
+        [
+          968,
+          1340
+        ],
+        [
+          1014,
+          1415
+        ]
+      ]
+    },
+    {
+      "id": "top-grate-edge",
+      "line": [
+        [
+          218,
+          1422
+        ],
+        [
+          1016,
+          1422
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "stair-up-lane",
+      "points": [
+        [
+          660,
+          862
+        ],
+        [
+          666,
+          945
+        ],
+        [
+          612,
+          1085
+        ],
+        [
+          534,
+          1225
+        ],
+        [
+          454,
+          1355
+        ]
+      ],
+      "dir": "forward",
+      "speed": 52,
+      "width": 52,
+      "stairSlope": true,
+      "stairDir": "up"
+    },
+    {
+      "id": "stair-down-lane",
+      "points": [
+        [
+          774,
+          1355
+        ],
+        [
+          752,
+          1225
+        ],
+        [
+          730,
+          1085
+        ],
+        [
+          722,
+          945
+        ],
+        [
+          716,
+          862
+        ]
+      ],
+      "dir": "forward",
+      "speed": 56,
+      "width": 52,
+      "stairSlope": true,
+      "stairDir": "down"
+    },
+    {
+      "id": "lower-hall-cross",
+      "points": [
+        [
+          455,
+          845
+        ],
+        [
+          735,
+          845
+        ]
+      ],
+      "dir": "both",
+      "speed": 48,
+      "width": 32
+    },
+    {
+      "id": "upper-bridge-walk",
+      "points": [
+        [
+          36,
+          550
+        ],
+        [
+          794,
+          550
+        ]
+      ],
+      "dir": "both",
+      "speed": 52,
+      "width": 20,
+      "scale": {
+        "yFar": 528,
+        "hFar": 96,
+        "yNear": 572,
+        "hNear": 100
+      }
+    }
+  ],
+  "anchors": [],
+  "density": {
+    "quiet": 2,
+    "normal": 6,
+    "busy": 8
+  },
+  "notes": "Stratford Station stairs with dedicated up/down stairSlope lanes on the wide right staircase, lower hall crossing, and upper glass bridge walkers. Blue handrails strictly blocked/barriered."
+}

@@ -1,0 +1,336 @@
+{
+  "sceneId": "19_visit-3208",
+  "id": "visit-3208",
+  "order": 23,
+  "image": "19_visit-3208.jpg",
+  "horizonY": 812,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 480,
+    "yFar": 860,
+    "hFar": 68
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1196
+      ],
+      [
+        220,
+        978
+      ],
+      [
+        220,
+        934
+      ],
+      [
+        284,
+        904
+      ],
+      [
+        344,
+        860
+      ],
+      [
+        436,
+        860
+      ],
+      [
+        462,
+        912
+      ],
+      [
+        516,
+        986
+      ],
+      [
+        610,
+        1044
+      ],
+      [
+        644,
+        1152
+      ],
+      [
+        708,
+        1236
+      ],
+      [
+        735,
+        1296
+      ],
+      [
+        870,
+        1296
+      ],
+      [
+        918,
+        1365
+      ],
+      [
+        918,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-noticeboard-wall",
+      "poly": [
+        [
+          0,
+          855
+        ],
+        [
+          342,
+          855
+        ],
+        [
+          282,
+          902
+        ],
+        [
+          218,
+          932
+        ],
+        [
+          218,
+          976
+        ],
+        [
+          0,
+          1192
+        ]
+      ]
+    },
+    {
+      "id": "right-far-tables-columns",
+      "poly": [
+        [
+          458,
+          855
+        ],
+        [
+          1024,
+          855
+        ],
+        [
+          1024,
+          1042
+        ],
+        [
+          612,
+          1042
+        ],
+        [
+          518,
+          985
+        ],
+        [
+          464,
+          912
+        ]
+      ]
+    },
+    {
+      "id": "right-front-table-chairs",
+      "poly": [
+        [
+          622,
+          975
+        ],
+        [
+          1024,
+          975
+        ],
+        [
+          1024,
+          1294
+        ],
+        [
+          732,
+          1294
+        ],
+        [
+          708,
+          1232
+        ],
+        [
+          646,
+          1148
+        ],
+        [
+          622,
+          1042
+        ]
+      ]
+    },
+    {
+      "id": "right-corner-desk",
+      "poly": [
+        [
+          870,
+          1190
+        ],
+        [
+          1024,
+          1190
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          920,
+          1536
+        ],
+        [
+          920,
+          1294
+        ],
+        [
+          870,
+          1240
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "noticeboard-wall",
+      "line": [
+        [
+          0,
+          1192
+        ],
+        [
+          218,
+          976
+        ]
+      ]
+    },
+    {
+      "id": "back-door",
+      "line": [
+        [
+          364,
+          858
+        ],
+        [
+          406,
+          858
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "corridor-left-lane",
+      "points": [
+        [
+          368,
+          888
+        ],
+        [
+          326,
+          978
+        ],
+        [
+          262,
+          1170
+        ],
+        [
+          185,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 65,
+      "width": 50
+    },
+    {
+      "id": "corridor-right-lane",
+      "points": [
+        [
+          416,
+          888
+        ],
+        [
+          428,
+          995
+        ],
+        [
+          445,
+          1185
+        ],
+        [
+          492,
+          1565
+        ]
+      ],
+      "dir": "backward",
+      "speed": 65,
+      "width": 50
+    }
+  ],
+  "anchors": [
+    {
+      "id": "noticeboard-read-1",
+      "type": "stand",
+      "pos": [
+        132,
+        1140
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "noticeboard"
+    },
+    {
+      "id": "noticeboard-read-2",
+      "type": "stand",
+      "pos": [
+        202,
+        1065
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "noticeboard"
+    },
+    {
+      "id": "chat-group-side",
+      "type": "stand",
+      "pos": [
+        565,
+        1110
+      ],
+      "facing": "left",
+      "capacity": 3,
+      "activity": "chat-blocking"
+    },
+    {
+      "id": "sit-table-right",
+      "type": "sit",
+      "pos": [
+        810,
+        1125
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "study",
+      "height": 315
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Corridor lobby with noticeboard. Left noticeboard wall + green cabinet and right columns/tables/corner desk blocked. Noticeboard readers on left, chatting group on right-mid edge leaving passage open."
+}

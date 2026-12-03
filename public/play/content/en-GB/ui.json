@@ -1,0 +1,531 @@
+{
+  "meta": {
+    "lang": "en-GB",
+    "label": "English (UK)",
+    "direction": "ltr"
+  },
+  "common": {
+    "appTitle": "Your day at UCL East",
+    "continue": "Continue",
+    "back": "Back",
+    "close": "Close",
+    "pause": "Pause",
+    "resume": "Resume",
+    "play": "Play",
+    "tryAgain": "Try again",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "yes": "Yes",
+    "no": "No",
+    "save": "Save",
+    "saved": "Saved",
+    "export": "Export",
+    "copy": "Copy text",
+    "copied": "Copied",
+    "downloadPng": "Save image (PNG)",
+    "stillBeingChecked": "Still being checked",
+    "confirmed": "Confirmed",
+    "exampleTag": "Example",
+    "exampleDirections": "Example dialogue, not real directions",
+    "everyAutisticPerson": "Every autistic person is different. Use this as a guide."
+  },
+  "topBar": {
+    "pause": "Pause",
+    "sound": "Sound",
+    "settings": "Settings",
+    "calm": "Calm",
+    "calmActive": "Calm on",
+    "clearText": "Clear text",
+    "resources": "Resources",
+    "myDay": "My day",
+    "language": "Language",
+    "loadLabel": "Sensory load",
+    "loadBands": {
+      "calm": "Calm",
+      "busy": "Busy",
+      "overload": "Overload moment"
+    },
+    "uncomfortable": "I'm uncomfortable"
+  },
+  "contentNotice": {
+    "title": "Before you play",
+    "body": "This experience includes louder sounds, bright light changes, camera sway, visual distortion, and physical-feeling visuals (such as eye redness or temple pressure cues, representing one possible physical feeling) that may cause dizziness or discomfort. You can click \"I'm uncomfortable\", switch to Calm mode, mute sound, or pause at any time.",
+    "noScores": "There are no wrong answers and no scores. You can move at your own pace.",
+    "startSound": "Start with sound",
+    "startMuted": "Start muted"
+  },
+  "welcome": {
+    "title": "Your guide to UCL East",
+    "subtitle": "A first-person experience for autistic students, and for everyone who studies and works with them.",
+    "guideQuote": "Welcome to UCL East! We are very glad you are here. There are no wrong answers and no scores, and you can try again as many times as you like.",
+    "audienceLabel": "Who is playing?",
+    "audiences": {
+      "self": {
+        "title": "My own settings",
+        "desc": "For autistic students — defaults to Standard so you can adjust sensory levels to match what feels right for you."
+      },
+      "experience": {
+        "title": "Experience mode",
+        "desc": "For staff and fellow students — defaults to Dramatic after sound calibration to show one possible experience."
+      }
+    },
+    "preferencePrompt": "Which of these feels closest to you? (Optional — only pre-fills sensory sliders)",
+    "preferences": {
+      "sound": "Sounds distract or overwhelm me",
+      "light": "Bright lights and reflections tire me out",
+      "change": "Sudden changes are the hardest part"
+    },
+    "startBtn": "Choose sensory settings"
+  },
+  "settings": {
+    "title": "Sensory & display settings",
+    "calmNotice": "If you are prone to motion sickness or sensitive to flashing lights, choose Calm or turn effects off.",
+    "presetsLabel": "Presets",
+    "presets": {
+      "calm": "Calm",
+      "light": "Light",
+      "standard": "Standard",
+      "dramatic": "Dramatic",
+      "strong": "Dramatic",
+      "custom": "Custom"
+    },
+    "effectsLabel": "Visual & motion effects",
+    "effects": {
+      "ripple": "Sound ripples at screen edge",
+      "babble": "Overlapping speech bubbles & mild line blur",
+      "glare": "Light bloom & glass reflections",
+      "vignette": "High-load vignette & edge blur",
+      "sway": "Gentle world sway (max 6s)",
+      "jostle": "Crowd brush nudge",
+      "haze": "Warm smell haze & icon",
+      "haptics": "Gentle vibration (off by default)",
+      "density": "Crowd density",
+      "startle": "Startle jolt",
+      "doubleVision": "Double vision & colour shift"
+    },
+    "densityLevels": {
+      "quiet": "Quiet",
+      "normal": "Standard",
+      "busy": "Busy"
+    },
+    "volumeLabel": "Sound",
+    "volume": {
+      "master": "Master volume",
+      "ambient": "Ambient sound",
+      "events": "Sound cues",
+      "construction": "Construction sounds (off by default)",
+      "body": "Body sounds (heartbeat/breathing/tinnitus)"
+    },
+    "textLabel": "Text & readability",
+    "text": {
+      "scale": "Text size",
+      "clear": "Always keep text clear"
+    },
+    "skinToneLabel": "Hand & sleeve illustration tone",
+    "previewBtn": "Try it",
+    "continueBtn": "Continue to your room",
+    "bodyReactionsLabel": "Body reactions (one possible physical feeling)",
+    "bodyReactionsNote": "These visuals are a design interpretation — not every autistic person feels them, and they are not medical statements.",
+    "bodyReactions": {
+      "eyes": "Eyes: squinting, blinking, redness, afterimage",
+      "head": "Head: temple throbbing, brain fog",
+      "ears": "Ears: tinnitus ripples & tone",
+      "body": "Body: heartbeat, breathing, hand tremor, recoil",
+      "fatigue": "Fatigue: heavy eyelids, slight droop",
+      "captions": "Show physical-feeling captions"
+    },
+    "recalibrateBtn": "Re-run sound calibration"
+  },
+  "prologue": {
+    "hint": "Tap where you want to look",
+    "readyPrompt": "Ready to go?",
+    "readyGo": "Head out",
+    "readyLookAgain": "Look around again",
+    "checklistTitle": "Before you arrive",
+    "checklistSubtitle": "Pick the items that are useful to you. Nothing is required.",
+    "checklistItems": {
+      "asq": "Inform UCL on the Applicant Support Questionnaire (ASQ) — optional",
+      "askUCL": "Contact Disability and Neurodiversity team through askUCL",
+      "adjustments": "Ask about Reasonable Academic Adjustments",
+      "welcome": "Look for an invitation to UCL's autism welcome event",
+      "quietWalk": "Do a practice walk at a quiet time (e.g. weekday before 9:00)",
+      "stadiumCalendar": "Check the London Stadium events calendar",
+      "uclGo": "Download the UCL Go app",
+      "eduroam": "Set up eduroam Wi-Fi before you arrive",
+      "firstRoom": "Find out your first building (Marshgate or One Pool Street), room and floor",
+      "saveReception": "Save the reception phone numbers in your phone",
+      "askLecturer": "Ask your lecturer in advance about classroom expectations"
+    },
+    "itemsTitle": "Pack your bag",
+    "itemsSubtitle": "Choose up to 4 items that help you feel calm and grounded, or bring none.",
+    "items": {
+      "headphones": {
+        "name": "Headphones / earplugs",
+        "desc": "Lowers sound load by half and softens background noise."
+      },
+      "sunglasses": {
+        "name": "Sunglasses",
+        "desc": "Reduces glare and bright reflections from glass and floors."
+      },
+      "snack": {
+        "name": "Water & snack",
+        "desc": "Helps lower tiredness when you pause to rest."
+      },
+      "note": {
+        "name": "Note / phone screen",
+        "desc": "Unlocks showing a written note or screen instead of speaking."
+      }
+    },
+    "departureTitle": "When will you leave?",
+    "departureSubtitle": "This changes how busy Chapter 1 feels.",
+    "departureOptions": {
+      "early": "Before 9:00 (quieter)",
+      "normal": "Standard time (busier)"
+    }
+  },
+  "hud": {
+    "narrationLabel": "Narration",
+    "innerTitle": "You might notice...",
+    "choicesTitle": "What would you like to do?",
+    "doesThisWork": "Does this work for you?",
+    "helpCardTitle": "What people around you can do",
+    "whatIfBtn": "Try a different environment",
+    "whatIfActive": "Supportive environment active",
+    "discussionRhythmTitle": "Group discussion rhythm",
+    "showUnwrittenRule": "Show unwritten rule",
+    "unwrittenRuleText": "People often jump in during a brief pause after someone finishes speaking.",
+    "overload": {
+      "title": "Overload moment",
+      "body": "There is a lot of sensory information at once. You do not have to push through.",
+      "recoverHeadphones": "Put on headphones",
+      "recoverQuiet": "Step to a quieter spot",
+      "recoverPause": "Pause for a moment",
+      "recoveredText": "You are back in a space where you can think clearly."
+    }
+  },
+  "miniMode": {
+    "quickSetupTitle": "Quick setup",
+    "quickSetupSubtitle": "Pick a sensory preset and any items in your bag for this short practice run.",
+    "startScene": "Start practice",
+    "miniEndingTitle": "Practice complete",
+    "miniEndingStrategies": "Strategies you tried",
+    "miniEndingWhatIfNote": "Want to see how this plays with different preparation?",
+    "miniEndingPlayFull": "Play the full day",
+    "miniEndingBackToGuide": "Back to the guide",
+    "miniEndingRetry": "Try this scene again"
+  },
+  "phrases": {
+    "pasta": {
+      "text": "Can I have the pasta, please?",
+      "source": "Guide · Chapter 2",
+      "isExample": false
+    },
+    "addSomething": {
+      "text": "Can I add something?",
+      "source": "Guide · Chapter 4",
+      "isExample": false
+    },
+    "stepOut": {
+      "text": "Sorry, I need to step out.",
+      "source": "Guide · Chapter 4",
+      "isExample": false
+    },
+    "noThanks": {
+      "text": "No, thank you.",
+      "source": "Example phrase",
+      "isExample": true
+    },
+    "excuseMe": {
+      "text": "Excuse me, could I get past?",
+      "source": "Example phrase",
+      "isExample": true
+    }
+  },
+  "landmarks": {
+    "churros": "Silver Churros van",
+    "aquatics": "London Aquatics Centre",
+    "stadium": "London Stadium roof",
+    "glassRail": "Canal glass balustrade",
+    "treeLane": "Autumn tree lane",
+    "redTower": "Red spiral tower (ArcelorMittal Orbit)",
+    "marshgateReception": "Marshgate reception"
+  },
+  "ending": {
+    "homeTitle": "Home again",
+    "homeBody": "There is no wrong way to feel. If something is hard, that is OK. Asking for help is a good choice.",
+    "myDayTitle": "My day",
+    "myDayEmpty": "No strategies recorded yet.",
+    "planCard": {
+      "title": "My plan card",
+      "subtitle": "A short plan you can save on your phone for when things change.",
+      "waysHome": "Two ways home",
+      "waysHomeDefault": "Main: Stratford Station (Olympic Park exit). Backup: Stratford International or Pudding Mill Lane (DLR) — check TfL Go.",
+      "landmarks": "Landmarks I noticed",
+      "communication": "Ways I communicated & phrases",
+      "contacts": "Who to contact",
+      "contactsDefault": "Marshgate Reception (24h): 020 8016 7900 · One Pool Street Reception (24h): 020 8016 8500 · Student Support: +44 (0)20 3108 8836 / askUCL · Crisis (24h): 0800 073 0066 · Emergency: 999",
+      "sensoryTools": "My sensory tools"
+    },
+    "howOthersHelp": {
+      "title": "For staff and other students: how you can help",
+      "intro": "It is not up to autistic students to \"fit in\". Everyone can help make UCL East easier to use.",
+      "tabs": {
+        "teaching": {
+          "label": "If you teach",
+          "items": [
+            "Tell students what is expected at the start of the class. For example: \"You can leave to use the toilet without asking.\"",
+            "Share slides and room details in advance.",
+            "Tell students about changes as early as possible.",
+            "Finish on time, especially on match days.",
+            "In discussions, give people time to think. Offer other ways to take part, like the chat or writing ideas down."
+          ]
+        },
+        "staff": {
+          "label": "Café, reception or IT",
+          "items": [
+            "Be patient. Give people time to answer.",
+            "Accept pointing, written notes or phone screens.",
+            "Use clear, specific directions. For example: \"Go up the stairs, then turn left\", not \"It's just over there.\"",
+            "Offer more than one way to get help, not only phone calls."
+          ]
+        },
+        "student": {
+          "label": "Fellow students",
+          "items": [
+            "Do not assume someone is being rude if they wear headphones, avoid eye contact or are quiet.",
+            "Leave space in group discussions. Invite quieter people in, but do not put them on the spot.",
+            "Offer to walk together on busy days. Accept \"no, thank you\".",
+            "Say what you mean. Clear, direct language helps."
+          ]
+        }
+      },
+      "pledgeTitle": "Name one thing you could do to help",
+      "pledgeBtn": "Save my pledge",
+      "pledgeSaved": "Saved to your local card"
+    },
+    "tenTips": {
+      "title": "10 tips for your first weeks",
+      "items": [
+        "Take it one step at a time. You do not need to know everything on day one.",
+        "Plan your journey. Know your route, and one other route, before you need them.",
+        "Check for big events. Look at match days and concerts at the London Stadium each week.",
+        "Find your quiet places early. Visit the Quiet Contemplation Rooms and library before you need them.",
+        "Eat at quieter times. Try before 12:00 or after 14:00.",
+        "Ask for adjustments. Contact the Disability and Neurodiversity team through askUCL. Adjustments are there to help you.",
+        "Ask questions in the way that suits you. Email, chat and in-person are all fine.",
+        "Rest. Starting somewhere new is tiring. Plan time to recharge after busy days.",
+        "Find people who understand. Neuroconnect@UCL is a community for neurodivergent students.",
+        "There is no wrong way to feel. If something is hard, that is OK. Asking for help is a good choice."
+      ]
+    },
+    "resources": {
+      "title": "Resources library",
+      "whosWhoTitle": "Who's who",
+      "placesTitle": "Places at UCL East",
+      "linksTitle": "Useful links",
+      "wordsTitle": "Words explained",
+      "crisisTitle": "If you are in crisis",
+      "crisisText": "Newham Mental Health Crisis Line, 24 hours a day: 0800 073 0066. In an emergency, call 999.",
+      "wordsList": [
+        {
+          "word": "askUCL",
+          "meaning": "UCL's online system for asking questions and booking appointments"
+        },
+        {
+          "word": "Autistic",
+          "meaning": "A different way of experiencing and understanding the world. Autism is not an illness"
+        },
+        {
+          "word": "eduroam",
+          "meaning": "The Wi-Fi network at UCL and many other universities"
+        },
+        {
+          "word": "Masking",
+          "meaning": "Hiding autistic traits to fit in. It can be very tiring"
+        },
+        {
+          "word": "Neurodivergent",
+          "meaning": "Having a brain that works differently from what is seen as typical. This includes autistic people"
+        },
+        {
+          "word": "Reasonable Academic Adjustments",
+          "meaning": "Changes to how you study or are assessed, to remove barriers. UCL used to call this a SoRA"
+        },
+        {
+          "word": "Seminar",
+          "meaning": "A small class where students discuss a topic together"
+        },
+        {
+          "word": "Sensory overload",
+          "meaning": "When there is too much sound, light, smell or touch for your brain to process"
+        },
+        {
+          "word": "Step-free",
+          "meaning": "A route with no steps. It may use lifts or ramps instead"
+        },
+        {
+          "word": "UCL Go",
+          "meaning": "UCL's app for your timetable, email, Moodle and maps"
+        },
+        {
+          "word": "Unwritten rules",
+          "meaning": "Things people are expected to know, even though nobody says them"
+        },
+        {
+          "word": "Wayfinding",
+          "meaning": "Finding your way around a place"
+        }
+      ]
+    },
+    "community": {
+      "title": "Next steps & community",
+      "privacyNote": "Your sensory settings, choices and plan card are saved only on this device. Nothing is sent anywhere unless you choose to export it.",
+      "leaveTip": {
+        "title": "Leave a tip for the next student",
+        "sceneLabel": "Scene or situation",
+        "helpfulLabel": "What helped me",
+        "lineLabel": "One short line",
+        "submit": "Save tip locally"
+      },
+      "helpVerify": {
+        "title": "Help us check what is still unconfirmed",
+        "subtitle": "These items from the guide are still being checked. You can save a local note if you know the answer.",
+        "placeholder": "Write what you found...",
+        "submit": "Save note locally"
+      },
+      "walkTogether": {
+        "title": "Walk together",
+        "neuroconnect": "Neuroconnect@UCL: a student-led community for neurodivergent students at UCL. How to join: Still being checked.",
+        "buddy": "Buddy or peer support scheme: Whether UCL has a buddy scheme for autistic students — Still being checked."
+      },
+      "exportJson": "Export anonymous experience (JSON)"
+    },
+    "feedbackBtn": "Tell us what you think (2 min)",
+    "actions": {
+      "playAgain": "Play again",
+      "tryAnotherWay": "Try another way",
+      "chooseScene": "Choose a scene",
+      "exitToApp": "Return to app"
+    }
+  },
+  "captions": {
+    "dogBark": "Nearby: a dog barking",
+    "siren": "In the distance: an ambulance siren",
+    "trayClatter": "Nearby: trays clattering",
+    "gateBeep": "Ticket gate: beep",
+    "lockerClatter": "Corridor: locker door shutting",
+    "footsteps": "Footsteps on the path",
+    "crowdMurmur": "Crowd voices nearby",
+    "announcement": "Station announcement",
+    "trainRail": "Platforms: train rolling & clacking on rails",
+    "crowdShout": "Around you: loud crowd voices calling",
+    "stationPA": "Station PA: three-tone chime & announcement",
+    "stairsSteps": "Stairs: dense footsteps up and down",
+    "excavatorWork": "Behind the fence: excavator engine and works noise",
+    "maintenanceWork": "Inside the barriers: scissor-lift hum and maintenance tools",
+    "tinnitus": "In your ears: a faint high ringing",
+    "heartbeat": "Body: steady heartbeat thump",
+    "clockTick": "Room: clock ticking sounds louder",
+    "keyboardClick": "Nearby: keyboard clicks and pen taps",
+    "fluorescentHum": "Overhead: fluorescent light hum",
+    "ventilation": "Room: ventilation airflow hum",
+    "whistle": "Ahead: steward guidance whistle",
+    "whisperCall": "Nearby: a quiet phone call stands out",
+    "chairScrape": "Nearby: chair scraping the floor",
+    "cough": "Nearby: someone coughing",
+    "babbleWall": "Around you: overlapping wall of voices",
+    "glareAfterimage": "Vision: soft afterimage from bright glare"
+  },
+  "strategyLabels": {
+    "prepare": "Prepared ahead",
+    "phrase": "Used a set phrase",
+    "point": "Pointed",
+    "note": "Showed note / screen",
+    "friend": "With a friend",
+    "wait": "Waited",
+    "quiet": "Found a quiet space",
+    "help": "Asked for help",
+    "headphones": "Used headphones",
+    "sunglasses": "Used sunglasses",
+    "rest": "Took a rest",
+    "landmark": "Noted a landmark",
+    "map": "Checked map / timetable",
+    "coverEars": "Covered ears",
+    "closeEyes": "Closed eyes briefly",
+    "stepAside": "Stepped aside",
+    "drinkWater": "Had water / snack",
+    "focusListen": "Focused listening"
+  },
+  "calibration": {
+    "title": "Sound calibration",
+    "subtitle": "Before entering, listen to the reference sounds and adjust your device volume to a comfortable level.",
+    "step1": "Step 1: Listen to reference sound",
+    "step1Desc": "Plays a medium-level reference pink noise as an everyday baseline.",
+    "playPink": "Play reference sound",
+    "step2": "Step 2: Preview loudest dramatic cue",
+    "step2Desc": "Plays a short preview of the loudest cue in Dramatic mode (capped within safe limits).",
+    "playPeak": "Preview loudest cue",
+    "stopAudio": "Stop preview",
+    "volumeLabel": "Master volume",
+    "tooLoud": "Too loud — lower level",
+    "tooLoudFeedback": "Volume and intensity lowered for you.",
+    "tryIt": "Try visual preview",
+    "confirmBtn": "Confirm and continue",
+    "skipMuted": "Continue muted"
+  },
+  "uncomfortable": {
+    "button": "I'm uncomfortable",
+    "title": "Take a breather",
+    "body": "All sound and visual effects have faded out and paused. Take your time — there is no rush.",
+    "switchCalm": "Switch to Calm mode",
+    "resume": "Resume",
+    "openSettings": "Adjust settings"
+  },
+  "breather": {
+    "button": "I'm uncomfortable",
+    "title": "Take a breather",
+    "body": "All sound and visual effects have faded out and paused. Take your time — there is no rush.",
+    "switchCalm": "Switch to Calm mode",
+    "resume": "Resume",
+    "openSettings": "Adjust settings"
+  },
+  "bodyCaptions": {
+    "eyeSting": "The light stings your eyes — you want to squint.",
+    "eyeRedDry": "Your eyes feel red and dry.",
+    "headThrob": "Your temples throb with a steady ache.",
+    "headFog": "Your head feels foggy, making it hard to think.",
+    "earRing": "A high hum lingers in your ears.",
+    "earNoFilter": "Every sound feels equally loud — it is hard to pick one out.",
+    "bodyHeart": "Your heart is beating fast.",
+    "bodyTremor": "Your hands are trembling slightly.",
+    "bodyTense": "Your shoulders feel tight.",
+    "fatigueHeavy": "You feel very tired, and your eyelids feel heavy.",
+    "recoverEyes": "Your eyes are starting to feel more comfortable.",
+    "recoverEars": "The ringing in your ears is fading.",
+    "recoverHeart": "Your heartbeat is slowing down."
+  },
+  "somatic": {
+    "title": "Body coping actions",
+    "coverEars": "Cover ears",
+    "closeEyes": "Close eyes",
+    "openEyesHint": "Tap anywhere to open eyes",
+    "stepAside": "Step aside",
+    "drinkWater": "Water / snack",
+    "focusListen": "Focus listen",
+    "focusListening": "Focusing…",
+    "rubEyes": "Rubbed eyes"
+  },
+  "demo": {
+    "title": "Demo mode",
+    "scene": "Scene",
+    "load": "Load",
+    "calm": "Calm",
+    "standard": "Standard",
+    "dramatic": "Dramatic",
+    "startle": "Startle",
+    "glare": "Glare",
+    "overload": "Overload",
+    "brush": "Brush",
+    "reset": "Reset"
+  }
+}

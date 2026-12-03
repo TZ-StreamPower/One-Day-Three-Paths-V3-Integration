@@ -1,0 +1,3518 @@
+[
+  {
+    "id": "home",
+    "order": 0,
+    "file": "00_home_tea.webp",
+    "chapter": 0,
+    "clock": "08:30",
+    "title": "在家里",
+    "senses": {
+      "S": 0,
+      "L": 0,
+      "C": 0,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "off",
+    "narration": [
+      "桌边放着一杯热茶。去 UCL East 之前，你可以看看笔记本电脑里的清单、收拾背包，并决定几点出发。"
+    ],
+    "inner": [
+      "提前花几分钟做好安排，第一天会轻松许多。"
+    ],
+    "hotspots": [
+      {
+        "id": "laptop",
+        "n": 1,
+        "x": 220,
+        "y": 620,
+        "label": "笔记本电脑 · 到校之前清单",
+        "text": "查看到校之前清单（ASQ、askUCL、eduroam、UCL Go、教室信息与前台电话）。",
+        "action": "openChecklist",
+        "factId": "before-eduroam"
+      },
+      {
+        "id": "backpack",
+        "n": 2,
+        "x": 795,
+        "y": 560,
+        "label": "背包 · 收拾随身物品",
+        "text": "最多选择 4 件能帮助你平静、保持安定的物品：耳机、太阳镜、水与零食、纸条或手机屏幕。",
+        "action": "openPack"
+      },
+      {
+        "id": "door",
+        "n": 3,
+        "x": 940,
+        "y": 460,
+        "label": "外套与门口 · 出发时间",
+        "text": "选择在 9:00 前（较安静）还是常规时间（较繁忙）出发。",
+        "action": "openDeparture",
+        "factId": "before-practice-walk"
+      }
+    ],
+    "choices": [
+      {
+        "id": "head-out",
+        "label": "出发前往 Stratford Station",
+        "result": "你背上包，推门出发。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "look-again",
+        "label": "出门前再静静歇一会儿",
+        "result": "你喝了一口热茶，确认需要的东西都带齐了。",
+        "tags": [
+          "prepare",
+          "rest"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "before-asq",
+      "before-askucl",
+      "before-eduroam",
+      "before-practice-walk"
+    ],
+    "dramaticHint": {
+      "audioProfile": "quietRoom",
+      "glareSource": "none",
+      "bodyFocus": [
+        "calmBreathing"
+      ]
+    }
+  },
+  {
+    "id": "station",
+    "order": 1,
+    "file": "01_station.webp",
+    "chapter": 1,
+    "clock": "11:00",
+    "title": "车站",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "你在 Stratford Station。大多数学生从这里步行去 UCL East。",
+      "先找写着“奥林匹克公园（Olympic Park）”的出口指示牌。从这个出口出去，路上没有台阶，也有电梯。"
+    ],
+    "inner": [
+      "灯很亮，地面有反光。脚步声、广播和行李箱的轮子声混在一起。你还没出站，就已经有点累了，这是很常见的感受。"
+    ],
+    "hotspots": [
+      {
+        "id": "signs",
+        "n": 1,
+        "x": 420,
+        "y": 290,
+        "label": "头顶指示牌",
+        "text": "按照指示牌前往标有“奥林匹克公园”的出口，乘电梯或自动扶梯上到一层（Level 1）。",
+        "factId": "route-shuttle-stopped"
+      },
+      {
+        "id": "lift",
+        "n": 2,
+        "x": 850,
+        "y": 760,
+        "label": "无台阶电梯",
+        "text": "从 Stratford Station 经奥林匹克公园出口可无台阶通行，并设有电梯。",
+        "factId": "route-shuttle-stopped"
+      },
+      {
+        "id": "clock",
+        "n": 3,
+        "x": 700,
+        "y": 320,
+        "label": "车站时钟",
+        "text": "这里没有倒计时，你可以慢慢来。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "ucl-route",
+        "label": "照指示牌走 UCL 推荐路线（约 20 分钟）",
+        "result": "你朝奥林匹克公园出口走去。穿过 Westfield 里有顶的通道 The Street（M&S 在左，H&M 在右）后，看到银色吉事果餐车，左转进入露天步道 Chesnut Walk。",
+        "tags": [
+          "map",
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 1,
+        "sets": {
+          "landmark": "churros"
+        }
+      },
+      {
+        "id": "compare-routes",
+        "label": "对比指南里的三条路线",
+        "result": "最快的路线未必最适合你。多走几分钟、但更安静的路线，也是很好的选择。（本次体验实际走 UCL 路线；Montfichet Road 约 10 分钟全天都很吵；经 Stratford Cross 与 Carpenters Road 约 13 分钟，清晨较安静。各路线是否全程无台阶：还在确认中。）",
+        "tags": [
+          "prepare",
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "step-aside",
+        "label": "先站到一边，等人流过去",
+        "result": "人们从你身边走过。你不用跟着他们的速度走。",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "use-gear",
+        "label": "戴上耳机或太阳镜",
+        "result": "车站的强光与回音柔和了一些，你朝出口走去。",
+        "tags": [
+          "headphones",
+          "sunglasses"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "anyItem": [
+            "headphones",
+            "sunglasses"
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "stationPA",
+        "caption": "车站广播：三音提示音与播报声"
+      },
+      {
+        "at": 2600,
+        "audio": "trainRail",
+        "caption": "站台方向：列车压过铁轨的哐当轰鸣"
+      }
+    ],
+    "factIds": [
+      "route-shuttle-stopped",
+      "route-ucl-main",
+      "route-montfichet",
+      "route-stratford-cross",
+      "route-step-free-all"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "stationEcho",
+      "glareSource": "yellowCorridor",
+      "glareAfterimage": true,
+      "bodyFocus": [
+        "squint",
+        "afterimage"
+      ]
+    }
+  },
+  {
+    "id": "station-stairs",
+    "order": 2,
+    "file": "01a_station-stairs.webp",
+    "chapter": 1,
+    "clock": "11:01",
+    "title": "站内楼梯与扶手",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 1
+    },
+    "entities": "low",
+    "narration": [
+      "蓝色扶手沿楼梯通向下方通道。想走无台阶路线时，可以查看指示或向站员询问。"
+    ],
+    "inner": [
+      "玻璃外的日光和楼梯上的脚步声可能引起你的注意。按适合自己的节奏走就好。"
+    ],
+    "hotspots": [
+      {
+        "id": "observe-1",
+        "n": 1,
+        "x": 270,
+        "y": 1080,
+        "label": "蓝色扶手",
+        "text": "留意扶手和每级台阶的边缘。需要时先停一会儿。"
+      },
+      {
+        "id": "observe-2",
+        "n": 2,
+        "x": 700,
+        "y": 380,
+        "label": "采光与无台阶路线",
+        "text": "指南提到奥林匹克公园出口设有电梯通行方式。具体位置请查看车站指示。",
+        "factId": "route-ucl-main"
+      }
+    ],
+    "choices": [
+      {
+        "id": "handrail",
+        "label": "沿扶手慢慢下楼",
+        "result": "你按自己的节奏沿台阶前进。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "lift",
+        "label": "询问无台阶电梯路线",
+        "result": "你先查看指示或询问站员，再决定怎么走。",
+        "tags": [
+          "help",
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "wait",
+        "label": "先在一旁停一会儿",
+        "result": "你给自己时间决定何时前进。",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "gear",
+        "label": "考虑使用耳机或太阳镜",
+        "result": "你考虑什么会对自己有帮助，同时留意台阶。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 800,
+        "audio": "stairsSteps",
+        "caption": "楼梯间：密集的上下踏步声"
+      },
+      {
+        "at": 2500,
+        "audio": "crowdShout",
+        "caption": "周围：嘈杂的人群交谈与呼喊声"
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "denseStairs",
+      "startleOn": "stairsSteps",
+      "tactileBrush": true,
+      "bodyFocus": [
+        "heartbeat",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "station-subway-entry",
+    "order": 3,
+    "file": "01b_station-subway-entry.webp",
+    "chapter": 1,
+    "clock": "11:02",
+    "title": "地下通道入口",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "前方是一条较宽的通道，蓝色立柱框出入口。右侧墙上有发光海报。"
+    ],
+    "inner": [
+      "这里的脚步声和交谈声可能有回音。明亮的海报也可能吸引你的目光。"
+    ],
+    "hotspots": [
+      {
+        "id": "observe-1",
+        "n": 1,
+        "x": 390,
+        "y": 785,
+        "label": "蓝色入口地标",
+        "text": "可以把蓝色门框作为地标，再查看下一块指示牌。"
+      },
+      {
+        "id": "observe-2",
+        "n": 2,
+        "x": 875,
+        "y": 870,
+        "label": "发光海报",
+        "text": "海报让你分心时，可以把视线转向前方地面。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "edge",
+        "label": "沿通道空旷的一侧前进",
+        "result": "你选择空旷的位置继续前进。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "check",
+        "label": "在一侧停下确认指示",
+        "result": "你用蓝色门框帮助自己辨认方向。",
+        "tags": [
+          "landmark",
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "headphones",
+        "label": "考虑用耳机减轻回音影响",
+        "result": "你决定耳机是否适合此刻的自己。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "slow",
+        "label": "按自己的节奏慢慢走",
+        "result": "你给自己足够时间观察前方。",
+        "tags": [
+          "rest"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 1000,
+        "audio": "trainRail",
+        "caption": "站台方向：列车压过铁轨的哐当轰鸣"
+      },
+      {
+        "at": 2600,
+        "audio": "crowdShout",
+        "caption": "周围：嘈杂的人群交谈与呼喊声"
+      }
+    ],
+    "factIds": [],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "tunnelRumble",
+      "glareSource": "subwayEntry",
+      "bodyFocus": [
+        "squint",
+        "heartbeat"
+      ]
+    }
+  },
+  {
+    "id": "station-subway-corridor",
+    "order": 4,
+    "file": "01c_station-subway-corridor.webp",
+    "chapter": 1,
+    "clock": "11:03",
+    "title": "奥林匹克公园通道",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 0,
+      "T": 2,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "左侧导向牌标着伊丽莎白女王奥林匹克公园和 Westfield Stratford City。可以用它确认方向。"
+    ],
+    "inner": [
+      "狭窄通道里迎面的人可能显得很近。可以给自己留出空间和时间。"
+    ],
+    "hotspots": [
+      {
+        "id": "observe-1",
+        "n": 1,
+        "x": 100,
+        "y": 850,
+        "label": "奥林匹克公园导向牌",
+        "text": "继续前进前，可以确认目的地名称和箭头方向。",
+        "factId": "route-ucl-main"
+      },
+      {
+        "id": "observe-2",
+        "n": 2,
+        "x": 590,
+        "y": 880,
+        "label": "通道远端地标",
+        "text": "可把通道远端作为视觉参照。也可以放慢脚步或靠边等一会儿。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "sign",
+        "label": "确认导向牌后继续",
+        "result": "准备好后，你沿指示方向继续。",
+        "tags": [
+          "map",
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "space",
+        "label": "选择空旷的一侧放慢脚步",
+        "result": "你给自己留出一些空间。",
+        "tags": [
+          "quiet"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "headphones",
+        "label": "考虑用耳机减轻人声影响",
+        "result": "你决定是否调整周围声音对自己的影响。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "wait",
+        "label": "靠一侧等迎面的人经过",
+        "result": "你等一会儿，再在准备好时前进。",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "crowdShout",
+        "caption": "周围：嘈杂的人群交谈与呼喊声"
+      },
+      {
+        "at": 2700,
+        "audio": "stationPA",
+        "caption": "车站广播：三音提示音与播报声"
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "corridorEcho",
+      "tactileBrush": true,
+      "bodyFocus": [
+        "earRing",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "station-ticket-hall",
+    "order": 5,
+    "file": "01d_station-ticket-hall.webp",
+    "chapter": 1,
+    "clock": "11:04",
+    "title": "玻璃售票大厅与闸机",
+    "senses": {
+      "S": 2,
+      "L": 3,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "日光照进玻璃大厅。前方有闸机、信息屏和 Way out 出口标志。"
+    ],
+    "inner": [
+      "玻璃和地面的反光可能很亮。闸机有时会发出提示音。"
+    ],
+    "hotspots": [
+      {
+        "id": "observe-1",
+        "n": 1,
+        "x": 515,
+        "y": 965,
+        "label": "进出站闸机",
+        "text": "决定前进时再准备交通卡。需要闸机协助时，可以向站员询问。"
+      },
+      {
+        "id": "observe-2",
+        "n": 2,
+        "x": 525,
+        "y": 810,
+        "label": "信息台与屏幕",
+        "text": "不确定出口时，可以口头或用文字向站员询问。"
+      },
+      {
+        "id": "observe-3",
+        "n": 3,
+        "x": 155,
+        "y": 755,
+        "label": "时钟",
+        "text": "体验里没有倒计时。你可以慢慢来。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "card",
+        "label": "准备交通卡，再靠近闸机",
+        "result": "你先做好准备，再在合适时前进。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "glare",
+        "label": "考虑用太阳镜减轻反光影响",
+        "result": "你决定什么能帮助自己应对明亮光线。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "ask",
+        "label": "向站员确认出口",
+        "result": "你用口头或文字方式询问。",
+        "tags": [
+          "help",
+          "note"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "wait",
+        "label": "等闸机前空出些位置",
+        "result": "你先停一会儿，再继续前进。",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "gateBeep",
+        "caption": "闸机：滴声"
+      },
+      {
+        "at": 2200,
+        "audio": "crowdShout",
+        "caption": "周围：嘈杂的人群交谈与呼喊声"
+      }
+    ],
+    "factIds": [],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "ticketHallEcho",
+      "startleOn": "gateBeep",
+      "glareSource": "glassRoof",
+      "bodyFocus": [
+        "squint",
+        "recoil"
+      ]
+    }
+  },
+  {
+    "id": "construction-dog",
+    "order": 6,
+    "file": "02_construction-dog.webp",
+    "chapter": 1,
+    "clock": "11:05",
+    "title": "施工与遛狗",
+    "senses": {
+      "S": 3,
+      "L": 1,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 2
+    },
+    "entities": "normal",
+    "narration": [
+      "你走进了一条露天步道，叫 Chesnut Walk。右边在施工，有围栏。左边是咖啡座。前面有人在遛狗。"
+    ],
+    "inner": [
+      "狗突然叫了一声。远处好像有警笛。你的注意力一下子从路线上跑开了。看到或听到的事情，不一定都需要回应。继续往前走也没问题。"
+    ],
+    "hotspots": [
+      {
+        "id": "works-fence",
+        "n": 1,
+        "x": 820,
+        "y": 820,
+        "label": "临时施工围栏",
+        "text": "声音设置里施工声默认关闭，你可以按需要打开或保持静音。"
+      },
+      {
+        "id": "cafe-seating",
+        "n": 2,
+        "x": 180,
+        "y": 980,
+        "label": "露天咖啡座",
+        "text": "靠左有一片离开施工围栏的空间。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "keep-walking",
+        "label": "继续往前走",
+        "result": "你继续往前走。没有人要求你回应。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 1
+      },
+      {
+        "id": "move-left",
+        "label": "往靠左的位置挪开一点",
+        "result": "你给自己留出更宽的距离，避开狗和围栏。",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "headphones-on",
+        "label": "戴上耳机",
+        "result": "突然的狗叫和远处的警笛声没那么刺耳了。",
+        "tags": [
+          "headphones"
+        ],
+        "load": -2,
+        "energy": 0,
+        "requires": {
+          "item": "headphones"
+        }
+      },
+      {
+        "id": "pause-calm",
+        "label": "停一下，找个较安静的地方",
+        "result": "你稍微停下，等呼吸平稳后再继续走。",
+        "tags": [
+          "wait",
+          "rest"
+        ],
+        "load": -1,
+        "energy": -1
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "dogBark",
+        "caption": "附近：狗叫声"
+      },
+      {
+        "at": 1600,
+        "audio": "excavatorWork",
+        "caption": "右侧围栏后：挖掘机轰鸣与施工声"
+      },
+      {
+        "at": 2800,
+        "audio": "siren",
+        "caption": "远处：救护车警笛声",
+        "fx": "sirenGlow"
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "outdoorWorks",
+      "startleBurst": "dogBark",
+      "startleCount": 3,
+      "sirenSweep": true,
+      "bodyFocus": [
+        "recoil",
+        "blink",
+        "heartbeat",
+        "earRing"
+      ]
+    }
+  },
+  {
+    "id": "aquatics",
+    "order": 7,
+    "file": "03_aquatics.webp",
+    "chapter": 1,
+    "clock": "11:10",
+    "title": "Aquatics 地标",
+    "senses": {
+      "S": 1,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "过了马路，一直往前走。路的左边是伦敦水上运动中心（London Aquatics Centre），把它当作一个地标。",
+      "远处能看到体育场的屋顶。平时这里很安静；比赛日，会有几千人走这条路去体育场。"
+    ],
+    "inner": [
+      "记住像弧形屋顶这样的大地标，不用一直低头看手机也能确认方向。"
+    ],
+    "hotspots": [
+      {
+        "id": "aquatics-roof",
+        "n": 1,
+        "x": 165,
+        "y": 695,
+        "label": "伦敦水上运动中心",
+        "text": "左侧的弧形屋顶是 UCL 步行路线上的重要地标。",
+        "factId": "route-ucl-main",
+        "action": "addLandmark",
+        "landmarkId": "aquatics"
+      },
+      {
+        "id": "stadium-roof",
+        "n": 2,
+        "x": 410,
+        "y": 690,
+        "label": "伦敦体育场屋顶",
+        "text": "比赛日，数千人会在 Stratford Station 和体育场之间走这条路。",
+        "factId": "matchday-crowds",
+        "action": "addLandmark",
+        "landmarkId": "stadium"
+      }
+    ],
+    "choices": [
+      {
+        "id": "note-landmarks",
+        "label": "记住这两个地标",
+        "result": "你把水上运动中心和体育场屋顶存进了地标清单。",
+        "tags": [
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "landmark": "aquatics"
+        }
+      },
+      {
+        "id": "continue-walk",
+        "label": "继续走",
+        "result": "你沿着宽阔的粉色铺装步道往前走。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "stand-by-planter",
+        "label": "靠花箱边站一会儿",
+        "result": "你在开阔的空气里歇了一小会儿。",
+        "tags": [
+          "rest",
+          "wait"
+        ],
+        "load": -1,
+        "energy": -1
+      }
+    ],
+    "factIds": [
+      "route-ucl-main",
+      "matchday-crowds"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "openStadiumHum",
+      "distantRumble": true,
+      "bodyFocus": [
+        "steadyHeartbeat"
+      ]
+    }
+  },
+  {
+    "id": "visit-3189",
+    "order": 8,
+    "file": "04_visit-3189.webp",
+    "chapter": 1,
+    "clock": "11:13",
+    "title": "校园入口路段",
+    "senses": {
+      "S": 1,
+      "L": 1,
+      "C": 0,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "这一段很开阔，人也少一些。你可以在这里停一下，看看手机地图（UCL Go 里有校园地图）。"
+    ],
+    "inner": [
+      "天空很大，路也很宽。没有人催你。"
+    ],
+    "hotspots": [
+      {
+        "id": "info-board",
+        "n": 1,
+        "x": 165,
+        "y": 980,
+        "label": "公园导视牌",
+        "text": "公园导视牌和地标可以配合 UCL Go 校园地图一起看。"
+      },
+      {
+        "id": "distant-orbit",
+        "n": 2,
+        "x": 815,
+        "y": 540,
+        "label": "远处的红色螺旋塔",
+        "text": "前方已经能看到红色螺旋塔，方便辨认方向。",
+        "action": "addLandmark",
+        "landmarkId": "redTower"
+      }
+    ],
+    "choices": [
+      {
+        "id": "check-map",
+        "label": "打开 UCL Go 地图确认方向",
+        "result": "你看了眼 UCL Go 里的校园地图，方向完全正确。",
+        "tags": [
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "keep-going",
+        "label": "继续走",
+        "result": "你沿着弧形步道稳步往前走。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "take-breath",
+        "label": "停下来休息一下",
+        "result": "开阔的空间让人感觉平静了一些。",
+        "tags": [
+          "rest"
+        ],
+        "load": -1,
+        "energy": -1
+      }
+    ],
+    "factIds": [
+      "before-ucl-go"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "calmWindContrast",
+      "recoveryContrast": true,
+      "bodyFocus": [
+        "recoverEyes",
+        "recoverHeart"
+      ]
+    }
+  },
+  {
+    "id": "visit-3191",
+    "order": 9,
+    "file": "05_visit-3191.webp",
+    "chapter": 1,
+    "clock": "11:16",
+    "title": "室外步道 · 2",
+    "senses": {
+      "S": 1,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "这一段穿过横跨运河的人行桥。右边是玻璃护栏，阳光照在上面会反光。路中间有几根金属路桩，从空隙里走就可以。"
+    ],
+    "inner": [
+      "玻璃的反光有点刺眼。熟悉一条主要路线和一条备用路线，在某天遇到人流较多时很有用。"
+    ],
+    "hotspots": [
+      {
+        "id": "glass-rail",
+        "n": 1,
+        "x": 850,
+        "y": 820,
+        "label": "玻璃护栏",
+        "text": "阳光照在玻璃上会反光，戴上太阳镜可以减弱刺眼感。",
+        "action": "addLandmark",
+        "landmarkId": "glassRail"
+      },
+      {
+        "id": "bollards",
+        "n": 2,
+        "x": 520,
+        "y": 1020,
+        "label": "金属路桩",
+        "text": "路桩之间的空隙很宽，方便通行。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "wear-sunglasses",
+        "label": "戴上太阳镜",
+        "result": "玻璃和地面的反光明显减弱了。",
+        "tags": [
+          "sunglasses"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "sunglasses"
+        }
+      },
+      {
+        "id": "note-backup-tip",
+        "label": "记下提示：熟悉一条主要路线和一条备用路线",
+        "result": "有备用路线后，遇到突发变化更容易应对。",
+        "tags": [
+          "prepare",
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "landmark": "glassRail"
+        }
+      },
+      {
+        "id": "walk-past",
+        "label": "从路桩间走过去",
+        "result": "你走过人行桥，继续往前。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "canalFootsteps",
+      "glareSource": "glassBalustrade",
+      "glareAfterimage": true,
+      "bodyFocus": [
+        "squint",
+        "afterimage"
+      ]
+    }
+  },
+  {
+    "id": "visit-3192",
+    "order": 10,
+    "file": "06_visit-3192.webp",
+    "chapter": 1,
+    "clock": "11:20",
+    "title": "秋日树荫步道",
+    "senses": {
+      "S": 0,
+      "L": 1,
+      "C": 0,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "向左进入一条两旁有树的小路，要走 3 到 5 分钟。这里的声音比刚才轻。"
+    ],
+    "inner": [
+      "脚下有落叶沙沙作响，你的肩膀放松了一点。"
+    ],
+    "hotspots": [
+      {
+        "id": "trees",
+        "n": 1,
+        "x": 300,
+        "y": 480,
+        "label": "两旁有树的小路",
+        "text": "步行 3 至 5 分钟后就会到达校园广场。",
+        "factId": "route-ucl-main",
+        "action": "addLandmark",
+        "landmarkId": "treeLane"
+      },
+      {
+        "id": "bench",
+        "n": 2,
+        "x": 650,
+        "y": 900,
+        "label": "前方的长椅",
+        "text": "如果想休息一分钟，可以在长椅上坐一会儿。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "walk-slowly",
+        "label": "慢慢走",
+        "result": "你按自己的节奏走完这 3 到 5 分钟。",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": -1
+      },
+      {
+        "id": "rest-bench",
+        "label": "在长椅上停一会儿",
+        "result": "坐下来休息片刻，精力恢复了一些。",
+        "tags": [
+          "rest",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": -2
+      },
+      {
+        "id": "remember-lane",
+        "label": "记住秋叶树径（地标）",
+        "result": "你把秋叶树径记进了地标清单。",
+        "tags": [
+          "landmark"
+        ],
+        "load": -1,
+        "energy": 0,
+        "sets": {
+          "landmark": "treeLane"
+        }
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "autumnLeaves",
+      "recoveryDemo": true,
+      "bodyFocus": [
+        "recoverEyes",
+        "recoverHeart"
+      ]
+    }
+  },
+  {
+    "id": "visit-3193",
+    "order": 11,
+    "file": "07_visit-3193.webp",
+    "chapter": 1,
+    "clock": "11:24",
+    "title": "校园广场",
+    "senses": {
+      "S": 1,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "前面是一片开阔的广场。Marshgate 就在前方右侧。经过几条长混凝土长凳，就到主入口了。"
+    ],
+    "inner": [
+      "进楼前，可以先确认第一节课在哪栋楼、教室编号和楼层。"
+    ],
+    "hotspots": [
+      {
+        "id": "benches",
+        "n": 1,
+        "x": 540,
+        "y": 890,
+        "label": "长混凝土长凳",
+        "text": "经过这几条长凳就是 Marshgate 主入口（7 Sidings Street，E20 2AE）。",
+        "factId": "building-marshgate"
+      },
+      {
+        "id": "marshgate-exterior",
+        "n": 2,
+        "x": 760,
+        "y": 540,
+        "label": "Marshgate 大楼",
+        "text": "学生和教职员工每天 7:00 至 22:00 可进入 Marshgate 和 One Pool Street。",
+        "factId": "building-hours"
+      }
+    ],
+    "choices": [
+      {
+        "id": "to-entrance",
+        "label": "直接去主入口",
+        "result": "你穿过广场朝 Marshgate 走去。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "sit-bench",
+        "label": "先在长凳坐一会儿",
+        "result": "进楼前先坐下来歇一口气。",
+        "tags": [
+          "rest",
+          "wait"
+        ],
+        "load": -1,
+        "energy": -1
+      },
+      {
+        "id": "check-timetable",
+        "label": "打开 UCL Go 看课表（确认楼宇、教室编号和楼层）",
+        "result": "你在 UCL Go 里确认好了教室编号与楼层。",
+        "tags": [
+          "map",
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "building-marshgate",
+      "building-hours",
+      "before-ucl-go"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "openPlazaWind",
+      "glareSource": "openSky",
+      "bodyFocus": [
+        "squint"
+      ]
+    }
+  },
+  {
+    "id": "visit-3194",
+    "order": 12,
+    "file": "08_visit-3194.webp",
+    "chapter": 1,
+    "clock": "11:28",
+    "title": "Orbit 雕塑广场",
+    "senses": {
+      "S": 2,
+      "L": 1,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "这座红色的塔是一个很好的地标。记地标，比只看地图更容易找到路。附近有一群人在大声说笑、拍照。"
+    ],
+    "inner": [
+      "周围突然热闹起来，你可以自己决定离人群多远。"
+    ],
+    "hotspots": [
+      {
+        "id": "orbit-tower",
+        "n": 1,
+        "x": 460,
+        "y": 420,
+        "label": "红色螺旋塔",
+        "text": "校园外非常醒目的视觉地标。",
+        "action": "addLandmark",
+        "landmarkId": "redTower"
+      },
+      {
+        "id": "parked-van",
+        "n": 2,
+        "x": 790,
+        "y": 870,
+        "label": "停着的绿色小货车",
+        "text": "栅栏边停着一辆静态工程车，绕开即可。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "walk-wide",
+        "label": "绕开人群走远一点",
+        "result": "你沿着外侧绕开人群，平静地到达校园。",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "walk-straight",
+        "label": "径直走过",
+        "result": "声音很大，你仍然可以顺利走过去。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 1,
+        "energy": 1
+      },
+      {
+        "id": "headphones-orbit",
+        "label": "戴上耳机",
+        "result": "周围的喧闹声柔和了一些。",
+        "tags": [
+          "headphones"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "headphones"
+        }
+      },
+      {
+        "id": "save-orbit",
+        "label": "记住这个地标",
+        "result": "你把红色螺旋塔存进了地标清单。",
+        "tags": [
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "landmark": "redTower"
+        }
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "loudGroupLossOfFilter",
+      "lossOfFilter": true,
+      "doubleVision": "light",
+      "bodyFocus": [
+        "earRing",
+        "heartbeat"
+      ]
+    }
+  },
+  {
+    "id": "visit-3195",
+    "order": 13,
+    "file": "09_visit-3195.webp",
+    "chapter": 2,
+    "clock": "11:32",
+    "title": "校园中庭",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 2
+    },
+    "entities": "normal",
+    "narration": [
+      "你进了大楼。里面很亮，地面会反光，说话声有回音。",
+      "中间有一台升降平台，周围放了围挡。今天这里在维修，你需要绕过去。"
+    ],
+    "inner": [
+      "路和平时想的不一样。你需要重新想一下怎么走。"
+    ],
+    "hotspots": [
+      {
+        "id": "lift-barrier",
+        "n": 1,
+        "x": 520,
+        "y": 900,
+        "label": "升降平台与围挡",
+        "text": "大厅中间有临时围挡，两侧通道都可以通行。"
+      },
+      {
+        "id": "atrium-floor",
+        "n": 2,
+        "x": 360,
+        "y": 1180,
+        "label": "反光的地面",
+        "text": "大厅地面和大窗户会反射较强的光线。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "go-left",
+        "label": "从左边绕过去",
+        "result": "你沿着左侧空出的通道走向大厅。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "go-right",
+        "label": "从右边绕过去",
+        "result": "你沿着右侧通道走向大厅。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "ask-staff",
+        "label": "问一下旁边的管理人员",
+        "result": "工作人员（示例对话，不代表真实指路）：“绕过围挡，往前走就是前台。”",
+        "tags": [
+          "help"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "watch-others",
+        "label": "等一会儿，看别人怎么走",
+        "result": "你看到两名同学绕过围挡，跟着那条路走了过去。",
+        "tags": [
+          "wait"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "给出清楚、具体的方向，不要只说“就在那边”。",
+        "尽早告知学生场地或路线的变动。"
+      ],
+      "source": "指南 · 给教职员工和其他学生"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "工作人员注意到你在看路线，主动给出清楚、具体的指示，没有催促你。",
+      "dialogue": "工作人员（示例对话，不代表真实指路）：“从围挡旁边的通道走过去，前面就是前台。”"
+    },
+    "events": [
+      {
+        "at": 1100,
+        "audio": "maintenanceWork",
+        "caption": "中庭围挡内：升降平台与维修施工声"
+      }
+    ],
+    "factIds": [
+      "building-marshgate",
+      "building-hours"
+    ],
+    "dramaticHint": {
+      "audioProfile": "atriumLongReverb",
+      "glareSource": "shinyFloor",
+      "swayOnBypass": true,
+      "bodyFocus": [
+        "heartbeat",
+        "squint"
+      ]
+    }
+  },
+  {
+    "id": "visit-atrium-lobby",
+    "order": 14,
+    "file": "10_visit-atrium-lobby.webp",
+    "chapter": 2,
+    "clock": "11:36",
+    "title": "校园中庭大厅",
+    "senses": {
+      "S": 1,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "这里有前台。工作人员每天 24 小时都在。",
+      "大厅里有指示牌、电梯和楼梯。"
+    ],
+    "inner": [
+      "你可以开口询问，也可以出示手机屏幕或纸条，或者自己看指示牌。"
+    ],
+    "hotspots": [
+      {
+        "id": "reception-desk",
+        "n": 1,
+        "x": 270,
+        "y": 950,
+        "label": "前台与安保（24 小时）",
+        "text": "Marshgate 前台：020 8016 7900。One Pool Street 前台：020 8016 8500。",
+        "factId": "support-reception",
+        "action": "saveReception"
+      },
+      {
+        "id": "wayfinding-signs",
+        "n": 2,
+        "x": 580,
+        "y": 620,
+        "label": "导向指示牌、楼梯与电梯",
+        "text": "指示牌标明了各楼层、楼梯与电梯的方向。"
+      }
+    ],
+    "dialogue": {
+      "speaker": "前台工作人员",
+      "line": "你好，需要帮忙吗？"
+    },
+    "choices": [
+      {
+        "id": "ask-phrase",
+        "label": "说一句准备好的话：“你好，我想找教室怎么走。”",
+        "result": "前台（示例对话，不代表真实指路）：“好的，上楼梯后左转。”",
+        "tags": [
+          "phrase",
+          "help"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "show-phone",
+        "label": "出示手机屏幕上的课表",
+        "result": "前台看了看你的屏幕，清楚地指出了楼层和走法（示例对话，不代表真实指路）。",
+        "tags": [
+          "note",
+          "help"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "show-note",
+        "label": "递上写好的纸条",
+        "result": "前台接过纸条看了一眼，耐心指出了电梯和楼梯的位置（示例对话，不代表真实指路）。",
+        "tags": [
+          "note",
+          "help"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "note"
+        }
+      },
+      {
+        "id": "read-signs",
+        "label": "“不用了，谢谢——我自己看指示牌。”",
+        "result": "前台点点头。你按自己的节奏看清楚指示牌。",
+        "tags": [
+          "phrase",
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "noThanks",
+          "landmark": "marshgateReception"
+        }
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "给出清楚、具体的方向。例如说“上楼梯后左转”，不要只说“就在那边”。",
+        "接受对方用手指、书面便条或手机屏幕来表达。"
+      ],
+      "source": "指南 · 给教职员工和其他学生"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "前台注意到你拿着手机，耐心等你，没有催促，并给出了具体的步骤。",
+      "dialogue": "前台（示例对话，不代表真实指路）：“不用着急，直接把手机屏幕或纸条给我看也可以。”"
+    },
+    "factIds": [
+      "support-reception"
+    ],
+    "dramaticHint": {
+      "audioProfile": "lobbyContrast",
+      "glareSource": "tallWindow",
+      "glareAfterimage": true,
+      "bodyFocus": [
+        "squint",
+        "afterimage"
+      ]
+    }
+  },
+  {
+    "id": "visit-3196",
+    "order": 15,
+    "file": "11_visit-3196.webp",
+    "chapter": 2,
+    "clock": "11:40",
+    "title": "入口闸机",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 1,
+      "U": 0
+    },
+    "entities": "low",
+    "narration": [
+      "前面是入口闸机。会有“滴”的提示声，指示灯是绿色的。",
+      "你可以按自己的节奏通过。"
+    ],
+    "inner": [
+      "就算后面有人走近，你也不需要着急。"
+    ],
+    "hotspots": [
+      {
+        "id": "gate-reader",
+        "n": 1,
+        "x": 650,
+        "y": 1160,
+        "label": "刷卡区与绿色指示灯",
+        "text": "轻触学生卡后，闸机会发出提示音并打开。"
+      },
+      {
+        "id": "places-card",
+        "n": 2,
+        "x": 280,
+        "y": 640,
+        "label": "Marshgate 楼内地点",
+        "text": "二层：学生支持与咨询处、One Desk IT、图书馆、数字无障碍中心。一层（A 核心区）：静思室。底层：Marshgate 咖啡馆。",
+        "factId": "quiet-marshgate-qcr"
+      }
+    ],
+    "choices": [
+      {
+        "id": "tap-now",
+        "label": "刷卡通过",
+        "result": "“滴”的一声，玻璃门顺利打开。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "let-others-pass",
+        "label": "让后面的人先过",
+        "result": "你往旁边让了一步，等对方过去后再从容刷卡。",
+        "tags": [
+          "wait"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "check-places",
+        "label": "站到一边，看一下楼内地点",
+        "result": "你记下了静思室（A 核心区一层）、图书馆（二层）和咖啡馆（底层）的位置。",
+        "tags": [
+          "map",
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 1000,
+        "audio": "gateBeep",
+        "caption": "闸机：滴声"
+      }
+    ],
+    "factIds": [
+      "quiet-marshgate-qcr",
+      "quiet-library",
+      "support-student-enquiries",
+      "support-one-desk-it",
+      "cafe-marshgate-location"
+    ],
+    "dramaticHint": {
+      "audioProfile": "gateBeepClose",
+      "startleOn": "gateBeep",
+      "bodyFocus": [
+        "recoil"
+      ]
+    }
+  },
+  {
+    "id": "visit-3199",
+    "order": 16,
+    "file": "12_visit-3199.webp",
+    "chapter": 3,
+    "clock": "12:15",
+    "title": "咖啡厅柜台",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 2,
+      "T": 0,
+      "U": 1
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "waitedCafe"
+        },
+        "senses": {
+          "S": 2,
+          "L": 2,
+          "C": 1,
+          "O": 1,
+          "T": 0,
+          "U": 0
+        }
+      }
+    ],
+    "entities": "normal",
+    "pre": {
+      "prompt": "走到柜台前：先看看菜单，或决定什么时候去点餐。",
+      "options": [
+        {
+          "id": "now",
+          "label": "现在去（约 12:15，午餐最繁忙时段）",
+          "sets": {
+            "flag": "cafeNow"
+          }
+        },
+        {
+          "id": "wait-later",
+          "label": "先去安静处等一会儿，14:00 以后再来",
+          "sets": {
+            "flag": "waitedCafe"
+          }
+        }
+      ]
+    },
+    "narration": [
+      "这是 Marshgate 的咖啡馆（底层）。咖啡馆也对公众开放，因此可能会比较繁忙。",
+      "咖啡馆通常在午餐时段最繁忙，大约是 12:00 至 14:00。"
+    ],
+    "inner": [
+      "许多人同时交谈，让你难以听清其中一个人的话。明亮的灯光、托盘碰撞声和店员期待很快回答的目光，让你一时很难开口。"
+    ],
+    "hotspots": [
+      {
+        "id": "menu-screens",
+        "n": 1,
+        "x": 640,
+        "y": 460,
+        "label": "菜单屏幕",
+        "text": "提前查看菜单，并在排到柜台前决定好要点什么，可以减轻压力。",
+        "factId": "cafe-busy-hours"
+      },
+      {
+        "id": "cafe-info",
+        "n": 2,
+        "x": 800,
+        "y": 820,
+        "label": "开放时间与提前点餐",
+        "text": "Marshgate 咖啡馆学期开放时间：还在确认中。最安静时段：还在确认中。能否通过应用提前点餐：还在确认中。",
+        "factId": "cafe-app-order"
+      }
+    ],
+    "dialogue": {
+      "speaker": "店员",
+      "line": "你好，想要点什么？"
+    },
+    "choices": [
+      {
+        "id": "phrase-pasta",
+        "label": "用准备好的短句：“请给我一份意面。”",
+        "result": "店员：“好的，一份意面马上好。”",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 1,
+        "sets": {
+          "phrase": "pasta"
+        }
+      },
+      {
+        "id": "point-menu",
+        "label": "用手指指菜单或食物",
+        "result": "店员：“那一份对吗？没问题。”",
+        "tags": [
+          "point"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "show-note",
+        "label": "出示纸条或手机屏幕",
+        "result": "店员看了看你的屏幕，点点头：“好的，意面。”",
+        "tags": [
+          "note"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "note"
+        }
+      },
+      {
+        "id": "friend-with",
+        "label": "请朋友 Jo 陪你一起去",
+        "result": "Jo 站在你身旁陪你点餐，有人同行让排队没那么吃力。",
+        "tags": [
+          "friend"
+        ],
+        "load": -2,
+        "energy": 0
+      },
+      {
+        "id": "friend-order",
+        "label": "请 Jo 代你点餐",
+        "result": "Jo 帮你点了意面。请别人帮你沟通是可以的。",
+        "tags": [
+          "friend"
+        ],
+        "load": -2,
+        "energy": -1
+      },
+      {
+        "id": "wait-quieter",
+        "label": "先离开，等人少一些再来",
+        "result": "你暂时退出队伍。需要时可以离开去安静的地方，之后还可以再回来。",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 1500,
+        "audio": "trayClatter",
+        "caption": "附近：餐盘碰撞声"
+      },
+      {
+        "at": 2600,
+        "audio": "crowdMurmur",
+        "caption": "附近的人群交谈声"
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "耐心一点，给对方足够的时间回答。",
+        "接受对方用手指、书面便条或手机屏幕来表达。"
+      ],
+      "source": "指南 · 给教职员工和其他学生"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "店员注意到你在看菜单，放慢了节奏，没有催你。",
+      "dialogue": "店员：“不着急，你可以指给我看，或者把手机屏幕给我看。”"
+    },
+    "factIds": [
+      "cafe-public",
+      "cafe-busy-hours",
+      "cafe-marshgate-location",
+      "cafe-marshgate-hours",
+      "cafe-quietest-times",
+      "cafe-app-order"
+    ],
+    "miniModes": [
+      "cafe"
+    ],
+    "dramaticHint": {
+      "audioProfile": "cafeSoundWall",
+      "soundWall": true,
+      "focusListen": true,
+      "sway": true,
+      "bodyFocus": [
+        "bloodshot",
+        "headThrob",
+        "earRing",
+        "handTremor"
+      ]
+    }
+  },
+  {
+    "id": "visit-3200",
+    "order": 17,
+    "file": "13_visit-3200.webp",
+    "chapter": 3,
+    "clock": "12:20",
+    "title": "餐食柜台",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 1,
+      "O": 3,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "low",
+    "narration": [
+      "这是热食柜台。食物的味道很浓，餐盘叠放时会“哐”地响。"
+    ],
+    "inner": [
+      "浓烈的气味和突然的金属碰撞声同时出现，感官负荷会很快升高。"
+    ],
+    "hotspots": [
+      {
+        "id": "hot-trays",
+        "n": 1,
+        "x": 520,
+        "y": 980,
+        "label": "热食展示台",
+        "text": "如果提前选好了，只需要用手一指或说出菜名即可。"
+      },
+      {
+        "id": "tray-stack",
+        "n": 2,
+        "x": 790,
+        "y": 870,
+        "label": "一摞餐盘",
+        "text": "餐盘叠放时的响声是这里最突兀的声音之一。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "point-food",
+        "label": "指着想要的菜",
+        "result": "你指了指意面，工作人员帮你盛好递过来。",
+        "tags": [
+          "point"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "say-dish",
+        "label": "说：“请给我一份意面。”",
+        "result": "你用准备好的短句点好了餐。",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "pasta"
+        }
+      },
+      {
+        "id": "step-back",
+        "label": "先退后一步，远离气味歇一下",
+        "result": "退后一步让你在拿托盘前有了一点喘息空间。",
+        "tags": [
+          "quiet",
+          "rest"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "headphones-food",
+        "label": "戴上耳机",
+        "result": "餐盘碰撞的声响明显柔和了。",
+        "tags": [
+          "headphones"
+        ],
+        "load": -2,
+        "energy": 0,
+        "requires": {
+          "item": "headphones"
+        }
+      }
+    ],
+    "events": [
+      {
+        "at": 1000,
+        "audio": "trayClatter",
+        "caption": "附近：餐盘碰撞声"
+      }
+    ],
+    "factIds": [
+      "cafe-busy-hours"
+    ],
+    "miniModes": [
+      "cafe"
+    ],
+    "dramaticHint": {
+      "audioProfile": "hotCounterClatter",
+      "trayIntervalMs": [
+        3200,
+        5800
+      ],
+      "startleOn": "trayClatter",
+      "smellHaze": true,
+      "bodyFocus": [
+        "holdBreath",
+        "headThrob",
+        "wateryEyes"
+      ]
+    }
+  },
+  {
+    "id": "visit-3201",
+    "order": 18,
+    "file": "14_visit-3201.webp",
+    "chapter": 3,
+    "clock": "12:25",
+    "title": "餐厅",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 1,
+      "T": 0,
+      "U": 0
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "waitedCafe"
+        },
+        "senses": {
+          "S": 1,
+          "L": 2,
+          "C": 1,
+          "O": 0,
+          "T": 0,
+          "U": 0
+        }
+      }
+    ],
+    "entities": "normal",
+    "narration": [
+      "你端着托盘走进餐厅。说话声在大空间里有回音，你需要找一个座位。"
+    ],
+    "inner": [
+      "选择 12:00 之前或 14:00 之后吃饭，通常会安静许多。"
+    ],
+    "hotspots": [
+      {
+        "id": "window-seat",
+        "n": 1,
+        "x": 220,
+        "y": 980,
+        "label": "靠窗或立柱边的座位",
+        "text": "背后有墙或立柱，后面走过的人会少很多。"
+      },
+      {
+        "id": "refectory-hours-spot",
+        "n": 2,
+        "x": 760,
+        "y": 620,
+        "label": "餐厅开放时间",
+        "text": "Marshgate 餐厅：假期期间仅供应午餐，11:30 至 14:30；学期期间的开放时间：还在确认中。",
+        "factId": "refectory-hours"
+      }
+    ],
+    "choices": [
+      {
+        "id": "seat-pillar",
+        "label": "坐在靠窗或立柱边",
+        "result": "你找了一个背靠立柱的位置坐下。",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": -1
+      },
+      {
+        "id": "seat-corner",
+        "label": "坐在靠墙的角落",
+        "result": "角落离主过道更远，感觉更安稳。",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": -1
+      },
+      {
+        "id": "seat-middle",
+        "label": "坐在中间的长桌",
+        "result": "长桌有空位，不过周围聊天的声音更近一些。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 1,
+        "energy": 0
+      },
+      {
+        "id": "gear-dining",
+        "label": "戴上太阳镜或耳机吃饭",
+        "result": "进餐时的反光和环境回音减轻了不少。",
+        "tags": [
+          "headphones",
+          "sunglasses"
+        ],
+        "load": -2,
+        "energy": -1,
+        "requires": {
+          "anyItem": [
+            "headphones",
+            "sunglasses"
+          ]
+        }
+      }
+    ],
+    "factIds": [
+      "cafe-busy-hours",
+      "refectory-hours"
+    ],
+    "dramaticHint": {
+      "audioProfile": "diningHallLongReverb",
+      "soundWall": true,
+      "doubleVision": "medium",
+      "sway": true,
+      "bodyFocus": [
+        "headThrob",
+        "bloodshot",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "visit-3202",
+    "order": 19,
+    "file": "15_visit-3202.webp",
+    "chapter": 3,
+    "clock": "13:00",
+    "title": "学生公共休息区",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "这里是公共休息区。同学们在聊天、学习。有同学看到你，向你挥手。"
+    ],
+    "inner": [
+      "你在努力隐藏自己的疲惫或配合周围人的表情，这叫“伪装（Masking）”——隐藏自闭症特征以适应周围环境，这可能让人非常疲惫。"
+    ],
+    "hotspots": [
+      {
+        "id": "study-tables",
+        "n": 1,
+        "x": 540,
+        "y": 780,
+        "label": "休息区圆桌",
+        "text": "同学们在课间聊天或用电脑。"
+      },
+      {
+        "id": "masking-card",
+        "n": 2,
+        "x": 200,
+        "y": 880,
+        "label": "词语释义：伪装（Masking）",
+        "text": "伪装（Masking）：隐藏自闭症特征以适应周围环境。这可能让人非常疲惫。"
+      }
+    ],
+    "dialogue": {
+      "speaker": "同学",
+      "line": "来这边坐吧？"
+    },
+    "choices": [
+      {
+        "id": "join-briefly",
+        "label": "过去坐一会儿",
+        "result": "你过去坐了几分钟，和大家聊了几句。",
+        "tags": [
+          "friend"
+        ],
+        "load": 1,
+        "energy": 1
+      },
+      {
+        "id": "no-thanks",
+        "label": "说：“不用了，谢谢。”",
+        "result": "同学：“好的，没问题，一会儿课上见。”",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "noThanks"
+        }
+      },
+      {
+        "id": "wave-quiet",
+        "label": "挥挥手，找个安静的位置",
+        "result": "你微笑挥手致意，然后走到一旁较安静的座位。",
+        "tags": [
+          "quiet",
+          "rest"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "headphones-commons",
+        "label": "戴上耳机",
+        "result": "你让自己从周围的交谈声里暂歇一下。",
+        "tags": [
+          "headphones"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "headphones"
+        }
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "如果有人戴耳机、避免眼神接触或不爱说话，不要因此认定对方没有礼貌。",
+        "繁忙的日子里，可以主动提出结伴同行；对方说“不用了，谢谢”时，请尊重这个选择。"
+      ],
+      "source": "指南 · 给教职员工和其他学生"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "同学看出你有点累，只轻轻招呼了一声，没有给你压力。",
+      "dialogue": "同学：“不用拘束，如果你需要休息，去安静的地方坐着就好。”"
+    },
+    "factIds": [
+      "quiet-library"
+    ],
+    "dramaticHint": {
+      "audioProfile": "commonsChatter",
+      "fatigueMasking": true,
+      "bodyFocus": [
+        "heavyEyelids",
+        "rubEyes"
+      ]
+    }
+  },
+  {
+    "id": "visit-3203",
+    "order": 20,
+    "file": "16_visit-3203.webp",
+    "chapter": 4,
+    "clock": "13:40",
+    "title": "储物柜走廊",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "走廊很长，也很直。储物柜在左边，玻璃墙在右边。你在找下午 14:00 讲座的教室。"
+    ],
+    "inner": [
+      "有人经过时偶尔会关上储物柜门，发出“哐”的一声。"
+    ],
+    "hotspots": [
+      {
+        "id": "yellow-lockers",
+        "n": 1,
+        "x": 160,
+        "y": 760,
+        "label": "黄色储物柜",
+        "text": "开关柜门时可能会有突然的声响。"
+      },
+      {
+        "id": "corridor-end",
+        "n": 2,
+        "x": 510,
+        "y": 640,
+        "label": "教室通道",
+        "text": "可以在 UCL Go 里查看课表，确认楼宇、教室编号和楼层。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "check-ucl-go",
+        "label": "看手机里的课表（UCL Go）",
+        "result": "手机上显示：14:00 讲座 · Marshgate · [示例教室编号] · [示例楼层]。",
+        "tags": [
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "ask-passerby",
+        "label": "问路过的人：“请问这间教室怎么走？”",
+        "result": "同学（示例对话，不代表真实指路）：“顺着这条走廊往前走，门口有教室指示牌。”",
+        "tags": [
+          "help",
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "confirm-reception",
+        "label": "去前台确认",
+        "result": "前台每天 24 小时有人值班，会清楚告诉你怎么去。",
+        "tags": [
+          "help"
+        ],
+        "load": 0,
+        "energy": 1
+      }
+    ],
+    "events": [
+      {
+        "at": 1300,
+        "audio": "lockerClatter",
+        "caption": "走廊：储物柜开关声"
+      }
+    ],
+    "factIds": [
+      "before-ucl-go",
+      "support-reception"
+    ],
+    "dramaticHint": {
+      "audioProfile": "corridorLockerSlam",
+      "startleOn": "lockerClatter",
+      "corridorZoomPulse": true,
+      "bodyFocus": [
+        "heartbeat",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "visit-3204",
+    "order": 21,
+    "file": "17_visit-3204.webp",
+    "chapter": 4,
+    "clock": "13:45",
+    "title": "走廊休息座位",
+    "senses": {
+      "S": 1,
+      "L": 1,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "这里座位很多，有人在安静地学习。尽早找到安静的地方，在需要之前先去看看。"
+    ],
+    "inner": [
+      "知道哪里可以坐下来恢复精力，接下来的一天会安心不少。"
+    ],
+    "hotspots": [
+      {
+        "id": "quiet-desks",
+        "n": 1,
+        "x": 380,
+        "y": 900,
+        "label": "安静的自习座位",
+        "text": "上课前可以先坐下来休息几分钟。"
+      },
+      {
+        "id": "quiet-spaces-info",
+        "n": 2,
+        "x": 740,
+        "y": 640,
+        "label": "UCL East 的安静空间",
+        "text": "静思室（Marshgate，A 核心区一层）；图书馆（Marshgate 二层；哪一层更安静：还在确认中）。One Pool Street 静思室楼层、可预约安静自习空间、感官休息室：还在确认中。",
+        "factId": "quiet-marshgate-qcr"
+      }
+    ],
+    "choices": [
+      {
+        "id": "drink-snack",
+        "label": "坐下喝水、吃点零食",
+        "result": "补充水分和零食后，疲惫感减轻了一些。",
+        "tags": [
+          "rest",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": -2,
+        "requires": {
+          "item": "snack"
+        }
+      },
+      {
+        "id": "headphones-rest",
+        "label": "戴上耳机静坐一会儿",
+        "result": "在下午上课前，感官负荷慢慢回落了。",
+        "tags": [
+          "headphones",
+          "quiet",
+          "rest"
+        ],
+        "load": -2,
+        "energy": -1,
+        "requires": {
+          "item": "headphones"
+        }
+      },
+      {
+        "id": "check-quiet-list",
+        "label": "看看有哪些安静的地方",
+        "result": "你记下了静思室（Marshgate A 核心区一层）和图书馆（二层）；其余细节标为“还在确认中”。",
+        "tags": [
+          "prepare",
+          "map"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "continue-study",
+        "label": "继续往前走",
+        "result": "你觉得状态稳了一些，继续走向学习休息区。",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "quiet-marshgate-qcr",
+      "quiet-ops-qcr",
+      "quiet-library",
+      "quiet-library-floor",
+      "quiet-bookable",
+      "quiet-sensory-room"
+    ],
+    "dramaticHint": {
+      "audioProfile": "quietSeating Sanctuary",
+      "recoveryDemo": true,
+      "bodyFocus": [
+        "recoverEyes",
+        "recoverEars",
+        "recoverHeart"
+      ]
+    }
+  },
+  {
+    "id": "visit-3205",
+    "order": 22,
+    "file": "18_visit-3205.webp",
+    "chapter": 4,
+    "clock": "13:52",
+    "title": "学习休息区",
+    "senses": {
+      "S": 1,
+      "L": 1,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 2
+    },
+    "entities": "normal",
+    "narration": [
+      "你坐下来，打开 UCL Go，想查看课表和教室。页面一直在转圈，加载不出来。"
+    ],
+    "inner": [
+      "你不知道该怎么办，也不想打扰别人。记住，支持服务就是为帮助你而设的，向他们求助不会浪费他们的时间。"
+    ],
+    "hotspots": [
+      {
+        "id": "one-desk-it",
+        "n": 1,
+        "x": 720,
+        "y": 540,
+        "label": "One Desk IT（Marshgate 二层）",
+        "text": "协助处理密码、Wi-Fi、应用和设备问题。周一至周五 9:00 至 17:00 当面咨询，同一时段提供在线聊天——你可以选择通过文字沟通，不必打电话。",
+        "factId": "support-one-desk-it"
+      },
+      {
+        "id": "student-support",
+        "n": 2,
+        "x": 280,
+        "y": 880,
+        "label": "学生支持与咨询处",
+        "text": "位于 Marshgate 二层，也可通过 askUCL 在线联系。电话：+44 (0)20 3108 8836。当前开放时间：还在确认中。",
+        "factId": "support-student-enquiries"
+      }
+    ],
+    "choices": [
+      {
+        "id": "check-connection",
+        "label": "检查网络连接",
+        "result": "楼内手机信号较弱，连接 eduroam 会更稳定。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "eduroam",
+        "label": "连接 eduroam",
+        "result": "需要设置 eduroam——可以去 Marshgate 二层的 One Desk IT 或使用在线聊天求助。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "go-one-desk",
+        "label": "去 One Desk IT（当面或在线聊天）",
+        "result": "One Desk IT（Marshgate 二层，周一至周五 9:00–17:00）提供在线聊天，可以通过文字沟通，不必打电话。",
+        "tags": [
+          "help",
+          "note"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "ask-staff-app",
+        "label": "问一下旁边的管理人员",
+        "result": "工作人员指引你去二层的 One Desk IT，并帮你确认了教室。",
+        "tags": [
+          "help"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "ask-friend-support",
+        "label": "请朋友帮你找到支持服务",
+        "result": "朋友用手机帮你查到了教室，并陪你一起看 One Desk IT 的位置。",
+        "tags": [
+          "friend",
+          "help"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "eduroam"
+        },
+        "override": {
+          "choiceId": "eduroam",
+          "result": "你到校前设置好了 eduroam，手机立刻连上网络，UCL Go 顺利加载出了课表。",
+          "load": -1
+        }
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "提供多种求助方式，不要只提供电话（例如在线聊天或 askUCL 文字咨询）。",
+        "耐心倾听，并给出清楚具体的指引。"
+      ],
+      "source": "指南 · 第 4 章与给教职员工"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "休息区旁的提示牌直接写明了 One Desk IT 的在线聊天入口，不必打电话就能文字求助。",
+      "dialogue": "One Desk IT（在线聊天）：“你好！把你的用户名发过来，我们帮你把 eduroam 连上。”"
+    },
+    "factIds": [
+      "before-eduroam",
+      "support-one-desk-it",
+      "support-student-enquiries",
+      "support-enquiries-hours"
+    ],
+    "miniModes": [
+      "app"
+    ],
+    "dramaticHint": {
+      "audioProfile": "studyLoungePhoneCall",
+      "contrastQuietAmplify": true,
+      "bodyFocus": [
+        "heartbeat",
+        "headFog"
+      ]
+    }
+  },
+  {
+    "id": "visit-3208",
+    "order": 23,
+    "file": "19_visit-3208.webp",
+    "chapter": 4,
+    "clock": "13:56",
+    "title": "走廊大厅",
+    "senses": {
+      "S": 2,
+      "L": 1,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "走廊墙上有一面公告栏，贴着各种活动和社团的海报。前面有一小群同学站着聊天，挡住了一部分通道。"
+    ],
+    "inner": [
+      "“不成文规则”是很多人觉得你应该知道、但没有人明说的事情。提前准备一句固定说法会轻松很多。"
+    ],
+    "hotspots": [
+      {
+        "id": "noticeboard",
+        "n": 1,
+        "x": 160,
+        "y": 600,
+        "label": "公告栏 · Neuroconnect@UCL",
+        "text": "Neuroconnect@UCL：由学生组织、面向 UCL 神经多样性学生的社群。如何加入：还在确认中。",
+        "factId": "support-neuroconnect-join"
+      },
+      {
+        "id": "corridor-group",
+        "n": 2,
+        "x": 540,
+        "y": 900,
+        "label": "走廊里的小群",
+        "text": "你可以用固定短句、等他们挪开，或从空出的一侧绕过去。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "excuse-me",
+        "label": "说：“不好意思，借过一下。”",
+        "result": "他们立刻让开了位置：“啊，不好意思！”",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "excuseMe"
+        }
+      },
+      {
+        "id": "wait-move",
+        "label": "等他们挪开",
+        "result": "有人注意到了你，主动往旁边让了让。",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "walk-other-side",
+        "label": "从另一侧空位绕过去",
+        "result": "你沿着空出的一侧顺畅地走了过去，不用开口。",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "support-neuroconnect",
+      "support-neuroconnect-join"
+    ],
+    "dramaticHint": {
+      "audioProfile": "corridorBrush",
+      "tactileBrush": true,
+      "bodyFocus": [
+        "recoil",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "visit-3210",
+    "order": 24,
+    "file": "20_visit-3210.webp",
+    "chapter": 4,
+    "clock": "14:00",
+    "title": "阶梯教室",
+    "senses": {
+      "S": 2,
+      "L": 1,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "讲座开始了。老师在讲，大家在记笔记。你需要去洗手间，但不确定能不能中途离开。"
+    ],
+    "inner": [
+      "你不知道这样做算不算打断。这种不确定的感觉，让你没办法专心听课。"
+    ],
+    "hotspots": [
+      {
+        "id": "exit-door",
+        "n": 1,
+        "x": 850,
+        "y": 620,
+        "label": "阶梯教室出口",
+        "text": "在英国的大多数大学讲座中，你可以安静地离开去洗手间，无须先征求许可。UCL 具体指引：还在确认中。",
+        "factId": "rules-lecture-toilet"
+      },
+      {
+        "id": "lectern",
+        "n": 2,
+        "x": 520,
+        "y": 540,
+        "label": "讲台与老师",
+        "text": "不同课程的规则可能不同，提前发邮件询问老师总是可以的。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "leave-quietly",
+        "label": "安静地离开去洗手间",
+        "result": "你轻手轻脚地站起来走了出去，没有人介意，你准备好后再回来。",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "ask-lecturer",
+        "label": "举手问老师（或说“抱歉，我需要先离开一下。”）",
+        "result": "老师点点头：“当然可以，请便。”",
+        "tags": [
+          "phrase",
+          "help"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "stepOut"
+        }
+      },
+      {
+        "id": "message-friend",
+        "label": "给旁边的朋友发消息",
+        "result": "朋友回消息：“可以的，大家需要时都是安静走出去就行。”",
+        "tags": [
+          "friend"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "check-rules-guide",
+        "label": "看一份课堂规则小指南",
+        "result": "在英国的大多数大学讲座中，你可以安静地离开去洗手间，无须先征求许可。不同老师的要求可能不同，也可以提前询问。（UCL 具体指引：还在确认中。）",
+        "tags": [
+          "prepare"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "askLecturer"
+        },
+        "override": {
+          "choiceId": "leave-quietly",
+          "result": "因为你提前问过老师，老师开场就说明了：“需要去洗手间时，可以直接离开，不必先询问。”你很轻松地走了出去。",
+          "load": -2
+        }
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "在课程开始时说明课堂要求。例如：“需要去洗手间时，可以直接离开，不必先询问。”",
+        "提前分享课件和教室信息。"
+      ],
+      "source": "指南 · 给教职员工和其他学生"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "课程一开始，老师就主动把课堂规则说清楚了，不用自己猜。",
+      "dialogue": "老师：“课程期间需要去洗手间或稍微休息，可以直接安静离开，不必先询问。”"
+    },
+    "factIds": [
+      "rules-lecture-toilet",
+      "rules-ucl-lecture-guidance"
+    ],
+    "miniModes": [
+      "lecture"
+    ],
+    "dramaticHint": {
+      "audioProfile": "lectureQuietAmplify",
+      "contrastQuietAmplify": true,
+      "amplifyDetails": [
+        "clockTick",
+        "keyboardClick",
+        "fluorescentHum",
+        "ventilation"
+      ],
+      "bodyFocus": [
+        "heartbeatOverVoice"
+      ]
+    }
+  },
+  {
+    "id": "visit-3188",
+    "order": 25,
+    "file": "21_visit-3188.webp",
+    "chapter": 4,
+    "clock": "15:30",
+    "title": "教室",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 1
+    },
+    "entities": "low",
+    "discussionRhythm": true,
+    "narration": [
+      "这是研讨课。大家围着桌子讨论。你有一个想法想说，但大家正在轮流发言，你不知道什么时候开口才不会打断别人。"
+    ],
+    "inner": [
+      "你有话想说，却找不到合适的停顿时机。"
+    ],
+    "hotspots": [
+      {
+        "id": "round-table",
+        "n": 1,
+        "x": 520,
+        "y": 1150,
+        "label": "小组讨论圆桌",
+        "text": "你可以等讨论停顿时开口、举手，或写下来在聊天区分享。"
+      },
+      {
+        "id": "seminar-guidance",
+        "n": 2,
+        "x": 740,
+        "y": 540,
+        "label": "研讨课讨论指导",
+        "text": "研讨课主持人是否有关于包容性讨论的指导：还在确认中。",
+        "factId": "rules-seminar-guidance"
+      }
+    ],
+    "choices": [
+      {
+        "id": "wait-pause",
+        "label": "等到讨论出现短暂停顿时再说",
+        "result": "你观察着讨论节奏，抓住一个自然的停顿说出了自己的想法。",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "say-add",
+        "label": "说：“我可以补充一点吗？”",
+        "result": "大家转过头听你发言，你清楚地表达了自己的想法。",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "addSomething"
+        }
+      },
+      {
+        "id": "raise-hand",
+        "label": "举手",
+        "result": "老师向你点头示意，留出时间让你发言。",
+        "tags": [
+          "point"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "write-idea",
+        "label": "把想法写下来，在聊天区或课后发给小组",
+        "result": "你把想法清楚地写下来发到讨论聊天区。用其他方式参与也一样有效。",
+        "tags": [
+          "note"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "讨论时给大家思考的时间。",
+        "提供其他参与方式，例如使用聊天区或写下想法。",
+        "小组讨论时留出空间，可以邀请较安静的人参与，但不要让他们感到被当众点名。"
+      ],
+      "source": "指南 · 给教职员工和其他学生"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "老师在讨论中留出了思考时间，并欢迎大家在聊天区写下想法。",
+      "dialogue": "老师：“我们先安静思考 30 秒，也可以随时在聊天区写下你的想法。”"
+    },
+    "factIds": [
+      "rules-seminar-guidance"
+    ],
+    "miniModes": [
+      "seminar"
+    ],
+    "dramaticHint": {
+      "audioProfile": "seminarOverlap",
+      "maxLossOfFilter": true,
+      "focusListen": true,
+      "bodyFocus": [
+        "headThrob",
+        "headFog"
+      ]
+    }
+  },
+  {
+    "id": "visit-3206",
+    "order": 26,
+    "file": "22_visit-3206.webp",
+    "chapter": 5,
+    "clock": "17:15",
+    "title": "楼梯",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 3
+    },
+    "entities": "low",
+    "narration": [
+      "课比预定时间晚结束了。你走到楼梯口。朋友 Jo 发来消息：附近伦敦体育场正在举行西汉姆联队的比赛，平时回家的路现在又挤又吵。"
+    ],
+    "inner": [
+      "准备一个备用方案，能让意外变化更容易应对。等待也是一种好选择。"
+    ],
+    "hotspots": [
+      {
+        "id": "phone-alert",
+        "n": 1,
+        "x": 340,
+        "y": 780,
+        "label": "Jo 的消息与 TfL Go",
+        "text": "UCL 是否会向学生发送比赛日提醒：还在确认中。可使用 TfL Go 查看延误和其他路线。",
+        "factId": "matchday-ucl-alert"
+      },
+      {
+        "id": "campus-hours",
+        "n": 2,
+        "x": 680,
+        "y": 640,
+        "label": "在 Marshgate 内等候",
+        "text": "Marshgate 和 One Pool Street 每天 7:00 至 22:00 对学生开放。",
+        "factId": "matchday-wait-buildings"
+      }
+    ],
+    "choices": [
+      {
+        "id": "wait-inside",
+        "label": "在 Marshgate 里等人群散去",
+        "result": "Marshgate 和 One Pool Street 每天 7:00 至 22:00 对学生开放。等人群散开再走，外面的噪音会小很多。",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": 0,
+        "sets": {
+          "flag": "waitedMatchday"
+        }
+      },
+      {
+        "id": "quieter-route",
+        "label": "查看 TfL Go，改用其他车站（Stratford International 或 Pudding Mill Lane DLR）",
+        "result": "你在 TfL Go 上查看延误与其他车站（哪个备用车站比较安静、比赛日最安静的回家路线：还在确认中）。",
+        "tags": [
+          "map",
+          "prepare"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "contact-help",
+        "label": "联系他人求助（24 小时前台、朋友或导师）",
+        "result": "你选择联系他人帮忙，不必自己硬扛。",
+        "tags": [
+          "help"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "walk-with-jo",
+        "label": "请 Jo 陪你走到车站",
+        "result": "Jo 答应在出口等你，陪你一起走到车站。",
+        "tags": [
+          "friend"
+        ],
+        "load": -1,
+        "energy": 0,
+        "sets": {
+          "flag": "walkingWithJo"
+        }
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "stadiumCalendar"
+        },
+        "override": {
+          "choiceId": "quieter-route",
+          "result": "因为你提前查看过伦敦体育场活动日历，心里早有备用车站方案，没有那么措手不及。",
+          "load": -2
+        }
+      },
+      {
+        "when": {
+          "checklist": "saveReception"
+        },
+        "override": {
+          "choiceId": "contact-help",
+          "result": "你已经把 Marshgate 前台（020 8016 7900）和 One Pool Street 前台（020 8016 8500）存进手机，随时可以联系。",
+          "load": -2
+        }
+      }
+    ],
+    "factIds": [
+      "matchday-crowds",
+      "matchday-wait-buildings",
+      "matchday-other-stations",
+      "matchday-quieter-station",
+      "matchday-ucl-alert",
+      "matchday-quiet-route"
+    ],
+    "miniModes": [
+      "matchday"
+    ],
+    "dramaticHint": {
+      "audioProfile": "stairwellEcho",
+      "sway": true,
+      "bodyFocus": [
+        "heartbeat",
+        "shallowBreath"
+      ]
+    }
+  },
+  {
+    "id": "visit-3207",
+    "order": 27,
+    "file": "23_visit-3207.webp",
+    "chapter": 5,
+    "clock": "17:25",
+    "title": "校园入口",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 3
+    },
+    "entities": "low",
+    "narration": [
+      "你还在 Marshgate 室内的出口玻璃门前，门外隐约传来比赛日人潮的声音。你准备推开门，走上室外的步道。"
+    ],
+    "inner": [
+      "提前知道比赛日常见的情况，走出去时心里更有底。"
+    ],
+    "hotspots": [
+      {
+        "id": "matchday-facts",
+        "n": 1,
+        "x": 520,
+        "y": 780,
+        "label": "比赛日常见情况",
+        "text": "比赛前后约一小时 Montfichet Road 会封闭；工作人员会用“Stop”和“Go”指示牌分批放行，以保障安全。",
+        "factId": "matchday-stop-go"
+      },
+      {
+        "id": "reception-numbers",
+        "n": 2,
+        "x": 800,
+        "y": 860,
+        "label": "24 小时前台电话",
+        "text": "Marshgate：020 8016 7900。One Pool Street：020 8016 8500。",
+        "factId": "support-reception"
+      }
+    ],
+    "choices": [
+      {
+        "id": "confirm-plan",
+        "label": "确认你的备用计划，走出大门",
+        "result": "你确认好随身感官小工具，推开门走上室外的步道。",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "stay-inside-longer",
+        "label": "在楼里多等一会儿",
+        "result": "你在温暖的大厅里多待了 15 分钟，等第一波人潮过去。",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0,
+        "sets": {
+          "flag": "waitedMatchday"
+        }
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "saveReception"
+        },
+        "override": {
+          "choiceId": "confirm-plan",
+          "result": "手机里存着前台电话，备用方案也准备好了，你迈步走出大楼。",
+          "load": -1
+        }
+      }
+    ],
+    "factIds": [
+      "matchday-montfichet-closed",
+      "matchday-stop-go",
+      "support-reception"
+    ],
+    "miniModes": [
+      "matchday"
+    ],
+    "dramaticHint": {
+      "audioProfile": "exitDoorLowCrowdHum",
+      "glareSource": "exitDoorBloom",
+      "bodyFocus": [
+        "squint",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "aquatics-matchday",
+    "order": 28,
+    "file": "03_aquatics.webp",
+    "chapter": 5,
+    "clock": "17:32",
+    "title": "水上运动中心步道 · 比赛日人潮",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 0,
+      "T": 2,
+      "U": 3
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "waitedMatchday"
+        },
+        "senses": {
+          "S": 2,
+          "L": 2,
+          "C": 1,
+          "O": 0,
+          "T": 1,
+          "U": 1
+        }
+      }
+    ],
+    "entities": "normal",
+    "narration": [
+      "你走出大楼，来到早上走过的水上运动中心步道，正前方就是伦敦体育场。",
+      "大群穿着酒红与天蓝配色球衣、围着围巾的比赛日球迷正沿着步道迎面朝你走来。"
+    ],
+    "inner": [
+      "人群声音很大，迎面涌来让人觉得拥挤；记住这不是紧急情况，你可以停在花箱旁等一等，或按自己的节奏走。"
+    ],
+    "hotspots": [
+      {
+        "id": "matchday-stadium-crowd",
+        "n": 1,
+        "x": 410,
+        "y": 690,
+        "label": "伦敦体育场与比赛日人潮",
+        "text": "比赛前后，数千人会在 Stratford Station 和伦敦体育场之间步行，包括水上运动中心旁边的这座桥与步道。",
+        "factId": "matchday-crowds"
+      },
+      {
+        "id": "quiet-planter-alt",
+        "n": 2,
+        "x": 165,
+        "y": 695,
+        "label": "较安静的停靠处与备用路线",
+        "text": "你可以先在木质花箱旁停一会儿，或改用 Stratford International、Pudding Mill Lane（DLR）等备用车站——哪个车站较安静：还在确认中。",
+        "factId": "matchday-other-stations"
+      }
+    ],
+    "choices": [
+      {
+        "id": "slow-edge",
+        "label": "靠步道边缘放慢脚步，顺着空隙前行",
+        "result": "你沿着较空旷的步道边缘，按自己的节奏稳步往前走。",
+        "tags": [
+          "quiet",
+          "wait"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "wait-planter",
+        "label": "先停在花箱旁等这波球迷人潮过去",
+        "result": "你在花箱旁稍作停留，等最密集的一波人流走过后再出发。",
+        "tags": [
+          "wait",
+          "rest"
+        ],
+        "load": -2,
+        "energy": 0,
+        "sets": {
+          "flag": "waitedMatchday"
+        }
+      },
+      {
+        "id": "gear-with-jo",
+        "label": "戴上耳机或太阳镜，让朋友 Jo 陪着一起走",
+        "result": "戴上感官小工具并有 Jo 陪在身旁，迎面而来的人潮没那么吃力了。",
+        "tags": [
+          "headphones",
+          "sunglasses",
+          "friend"
+        ],
+        "load": -2,
+        "energy": 0
+      },
+      {
+        "id": "check-alt-stations",
+        "label": "查看备用车站信息（Stratford International / Pudding Mill Lane DLR）",
+        "result": "你在 TfL Go 上查看了 Stratford International 与 Pudding Mill Lane（DLR），哪个车站更安静：还在确认中。",
+        "tags": [
+          "map",
+          "prepare"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "crowdShout",
+        "caption": "周围是比赛日人群的喧闹与呼喊声"
+      },
+      {
+        "at": 2400,
+        "audio": "trainRail",
+        "caption": "远处传来列车经过声"
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "繁忙的日子里，可以主动提出结伴同行；对方说“不用了，谢谢”时，请尊重这个选择。",
+        "在步道上留出空间，比赛日尽量准时下课。"
+      ],
+      "source": "指南 · 给教职员工和其他学生"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "同学注意到迎面走来的人群，主动留出空间并询问是否需要陪你一起走到车站。",
+      "dialogue": "同学：“外面人比较多——需要我陪你一起走到车站，还是先给你留点空间？”"
+    },
+    "factIds": [
+      "matchday-crowds",
+      "matchday-other-stations",
+      "matchday-quieter-station",
+      "matchday-quiet-route"
+    ],
+    "miniModes": [
+      "matchday"
+    ],
+    "dramaticHint": {
+      "audioProfile": "matchdayFanSurge",
+      "fanSurge": true,
+      "whistle": true,
+      "tactileBrush": true,
+      "bodyFocus": [
+        "headThrob",
+        "bloodshot",
+        "earRing",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "westfield",
+    "order": 29,
+    "file": "24_westfield.webp",
+    "chapter": 5,
+    "clock": "17:40",
+    "title": "Westfield 商场 · 回程终点",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 0,
+      "T": 2,
+      "U": 3
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "waitedMatchday"
+        },
+        "senses": {
+          "S": 2,
+          "L": 2,
+          "C": 1,
+          "O": 0,
+          "T": 1,
+          "U": 1
+        }
+      }
+    ],
+    "entities": "normal",
+    "narration": [
+      "你到了 Westfield 前面的广场。车站就在附近。商场入口的门关着，你不需要进去。",
+      "很多人朝同一个方向走，体育场工作人员举着“Stop”和“Go”指示牌分批放行。"
+    ],
+    "inner": [
+      "看到“Stop”牌停下来是比赛日保障人群安全的常见安排。这段路可能需要比平时 20 至 25 分钟更久，这没关系。"
+    ],
+    "hotspots": [
+      {
+        "id": "stop-go-sign",
+        "n": 1,
+        "x": 510,
+        "y": 780,
+        "label": "工作人员“Stop / Go”牌",
+        "text": "比赛结束后，工作人员可能会先让人群停下，再分批放行，使用写有“Stop”和“Go”的指示牌，用于保障人群安全。",
+        "factId": "matchday-stop-go"
+      },
+      {
+        "id": "closed-doors",
+        "n": 2,
+        "x": 510,
+        "y": 540,
+        "label": "关闭的商场入口",
+        "text": "大门是关着的，沿着室外路线前往车站或改用备用车站即可。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "wait-stop",
+        "label": "站着等“STOP”结束",
+        "result": "你找到了适合自己的回家方式，稳稳等到“GO”牌举起再向前走。",
+        "tags": [
+          "wait"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "wait-crowd-clear",
+        "label": "先站到一旁，等人群散去再走",
+        "result": "你找到了适合自己的回家方式，先让最密集的人潮过去。",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": 0
+      },
+      {
+        "id": "walk-jo",
+        "label": "给 Jo 发消息，请她陪你走到车站",
+        "result": "你找到了适合自己的回家方式，和 Jo 一起走到车站。",
+        "tags": [
+          "friend"
+        ],
+        "load": -2,
+        "energy": 0
+      },
+      {
+        "id": "ask-steward",
+        "label": "向工作人员示意求助",
+        "result": "你找到了适合自己的回家方式，工作人员清楚地指出了乘车方向。",
+        "tags": [
+          "help"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "gear-return",
+        "label": "戴上耳机或太阳镜",
+        "result": "你找到了适合自己的回家方式，强光与人群声响缓和了许多。",
+        "tags": [
+          "headphones",
+          "sunglasses"
+        ],
+        "load": -2,
+        "energy": 0,
+        "requires": {
+          "anyItem": [
+            "headphones",
+            "sunglasses"
+          ]
+        }
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "saveReception"
+        },
+        "override": {
+          "choiceId": "ask-steward",
+          "result": "你找到了适合自己的回家方式——手机里还存着 24 小时前台电话，心里更踏实。",
+          "load": -2
+        }
+      }
+    ],
+    "events": [
+      {
+        "at": 1400,
+        "audio": "crowdMurmur",
+        "caption": "附近的人群交谈声"
+      },
+      {
+        "at": 2800,
+        "audio": "crowdShout",
+        "caption": "周围：嘈杂的人群交谈与呼喊声"
+      }
+    ],
+    "helpCard": {
+      "title": "身边的人可以怎么做",
+      "items": [
+        "准时下课，尤其是在比赛日。",
+        "引导人流时给出清楚、具体的说明。"
+      ],
+      "source": "指南 · 给教职员工和其他学生"
+    },
+    "whatIf": {
+      "label": "换个环境",
+      "narration": "工作人员清楚、平静地说明还要等多久，让人不用猜。",
+      "dialogue": "工作人员：“请在这里稍等一下，一会儿就会放行。”"
+    },
+    "factIds": [
+      "matchday-stop-go",
+      "matchday-crowds",
+      "matchday-other-stations"
+    ],
+    "miniModes": [
+      "matchday"
+    ],
+    "dramaticHint": {
+      "audioProfile": "matchdayPeakWall",
+      "peakClimax": true,
+      "soundWall": true,
+      "whistle": true,
+      "doubleVision": "strong",
+      "sway": true,
+      "bodyFocus": [
+        "headThrob",
+        "bloodshot",
+        "handTremor",
+        "somaticRelief"
+      ]
+    }
+  }
+]

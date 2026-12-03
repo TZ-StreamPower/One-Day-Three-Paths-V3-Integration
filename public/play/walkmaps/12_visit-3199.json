@@ -1,0 +1,259 @@
+{
+  "sceneId": "12_visit-3199",
+  "id": "visit-3199",
+  "order": 16,
+  "image": "12_visit-3199.jpg",
+  "horizonY": 810,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 480,
+    "yFar": 890,
+    "hFar": 135
+  },
+  "walkable": [
+    [
+      [
+        0,
+        882
+      ],
+      [
+        54,
+        882
+      ],
+      [
+        56,
+        908
+      ],
+      [
+        228,
+        1012
+      ],
+      [
+        810,
+        1374
+      ],
+      [
+        930,
+        1472
+      ],
+      [
+        1024,
+        1452
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "cafe-counter-zone",
+      "poly": [
+        [
+          55,
+          845
+        ],
+        [
+          1024,
+          845
+        ],
+        [
+          1024,
+          1448
+        ],
+        [
+          932,
+          1468
+        ],
+        [
+          814,
+          1370
+        ],
+        [
+          230,
+          1008
+        ],
+        [
+          55,
+          904
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "counter-front-edge",
+      "line": [
+        [
+          55,
+          905
+        ],
+        [
+          230,
+          1009
+        ],
+        [
+          814,
+          1371
+        ],
+        [
+          932,
+          1469
+        ],
+        [
+          1024,
+          1449
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "left-aisle",
+      "points": [
+        [
+          -40,
+          1095
+        ],
+        [
+          100,
+          1185
+        ],
+        [
+          225,
+          1320
+        ],
+        [
+          338,
+          1480
+        ],
+        [
+          385,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 62,
+      "width": 58
+    },
+    {
+      "id": "near-pass",
+      "points": [
+        [
+          -40,
+          1442
+        ],
+        [
+          215,
+          1455
+        ],
+        [
+          435,
+          1495
+        ],
+        [
+          585,
+          1565
+        ]
+      ],
+      "dir": "both",
+      "speed": 64,
+      "width": 60
+    }
+  ],
+  "anchors": [
+    {
+      "id": "queue-1",
+      "type": "queue",
+      "pos": [
+        635,
+        1345
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "queue"
+    },
+    {
+      "id": "queue-2",
+      "type": "queue",
+      "pos": [
+        512,
+        1274
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "queue"
+    },
+    {
+      "id": "queue-3",
+      "type": "queue",
+      "pos": [
+        388,
+        1196
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "queue"
+    },
+    {
+      "id": "queue-4",
+      "type": "queue",
+      "pos": [
+        266,
+        1118
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "queue"
+    },
+    {
+      "id": "queue-5",
+      "type": "queue",
+      "pos": [
+        155,
+        1048
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "queue"
+    },
+    {
+      "id": "staff-serve",
+      "type": "work",
+      "pos": [
+        635,
+        895
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "staff-serve",
+      "height": 185
+    },
+    {
+      "id": "staff-till",
+      "type": "work",
+      "pos": [
+        345,
+        890
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "staff-till",
+      "height": 165
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 3,
+    "busy": 5
+  },
+  "notes": "Marshgate cafe counter (Game 2). Diagonal right counter blocked/barriered; 5 ordered queue anchors parallel to counter; 2 behind-counter staff work anchors marked onFurniture."
+}

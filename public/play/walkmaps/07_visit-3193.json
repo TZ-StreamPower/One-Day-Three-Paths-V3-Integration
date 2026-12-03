@@ -1,0 +1,282 @@
+{
+  "sceneId": "07_visit-3193",
+  "id": "visit-3193",
+  "order": 11,
+  "image": "07_visit-3193.jpg",
+  "horizonY": 812,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 440,
+    "yFar": 828,
+    "hFar": 55
+  },
+  "walkable": [
+    [
+      [
+        0,
+        864
+      ],
+      [
+        232,
+        864
+      ],
+      [
+        352,
+        840
+      ],
+      [
+        462,
+        826
+      ],
+      [
+        616,
+        826
+      ],
+      [
+        664,
+        848
+      ],
+      [
+        836,
+        848
+      ],
+      [
+        932,
+        864
+      ],
+      [
+        1024,
+        868
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "lamp-post-left-1",
+      "poly": [
+        [
+          254,
+          864
+        ],
+        [
+          284,
+          864
+        ],
+        [
+          284,
+          888
+        ],
+        [
+          254,
+          888
+        ]
+      ]
+    },
+    {
+      "id": "lamp-post-left-2",
+      "poly": [
+        [
+          316,
+          840
+        ],
+        [
+          344,
+          840
+        ],
+        [
+          344,
+          862
+        ],
+        [
+          316,
+          862
+        ]
+      ]
+    },
+    {
+      "id": "right-orange-tree",
+      "poly": [
+        [
+          622,
+          836
+        ],
+        [
+          656,
+          836
+        ],
+        [
+          656,
+          856
+        ],
+        [
+          622,
+          856
+        ]
+      ]
+    },
+    {
+      "id": "right-benches",
+      "poly": [
+        [
+          838,
+          828
+        ],
+        [
+          902,
+          828
+        ],
+        [
+          902,
+          856
+        ],
+        [
+          838,
+          856
+        ]
+      ]
+    },
+    {
+      "id": "right-monument-base",
+      "poly": [
+        [
+          934,
+          825
+        ],
+        [
+          1024,
+          825
+        ],
+        [
+          1024,
+          864
+        ],
+        [
+          934,
+          864
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "left-low-rail",
+      "line": [
+        [
+          0,
+          862
+        ],
+        [
+          228,
+          860
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "plaza-diagonal-1",
+      "points": [
+        [
+          -40,
+          1175
+        ],
+        [
+          480,
+          1045
+        ],
+        [
+          1064,
+          965
+        ]
+      ],
+      "dir": "both",
+      "speed": 74,
+      "width": 85
+    },
+    {
+      "id": "plaza-near-cross",
+      "points": [
+        [
+          -40,
+          1345
+        ],
+        [
+          512,
+          1355
+        ],
+        [
+          1064,
+          1320
+        ]
+      ],
+      "dir": "both",
+      "speed": 75,
+      "width": 90
+    },
+    {
+      "id": "plaza-far-path",
+      "points": [
+        [
+          515,
+          850
+        ],
+        [
+          492,
+          1020
+        ],
+        [
+          462,
+          1245
+        ],
+        [
+          430,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 65,
+      "width": 65
+    }
+  ],
+  "anchors": [
+    {
+      "id": "chat-group",
+      "type": "stand",
+      "pos": [
+        735,
+        1075
+      ],
+      "facing": "left",
+      "capacity": 3,
+      "activity": "chat"
+    },
+    {
+      "id": "bench-sit",
+      "type": "sit",
+      "pos": [
+        868,
+        842
+      ],
+      "facing": "left",
+      "capacity": 2,
+      "onFurniture": true,
+      "activity": "rest",
+      "height": 90
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Open leaf-strewn campus plaza. Two left lamp posts, right orange tree trunk, concrete benches and far-right monument base blocked."
+}

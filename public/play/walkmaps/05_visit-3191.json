@@ -1,0 +1,319 @@
+{
+  "sceneId": "05_visit-3191",
+  "id": "visit-3191",
+  "order": 9,
+  "image": "05_visit-3191.jpg",
+  "horizonY": 720,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 460,
+    "yFar": 755,
+    "hFar": 90
+  },
+  "walkable": [
+    [
+      [
+        0,
+        926
+      ],
+      [
+        260,
+        860
+      ],
+      [
+        515,
+        794
+      ],
+      [
+        638,
+        754
+      ],
+      [
+        704,
+        754
+      ],
+      [
+        728,
+        804
+      ],
+      [
+        782,
+        948
+      ],
+      [
+        1024,
+        1320
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "bollard-1",
+      "poly": [
+        [
+          144,
+          872
+        ],
+        [
+          202,
+          872
+        ],
+        [
+          202,
+          914
+        ],
+        [
+          144,
+          914
+        ]
+      ]
+    },
+    {
+      "id": "bollard-2",
+      "poly": [
+        [
+          284,
+          878
+        ],
+        [
+          342,
+          878
+        ],
+        [
+          342,
+          920
+        ],
+        [
+          284,
+          920
+        ]
+      ]
+    },
+    {
+      "id": "bollard-3",
+      "poly": [
+        [
+          426,
+          882
+        ],
+        [
+          484,
+          882
+        ],
+        [
+          484,
+          924
+        ],
+        [
+          426,
+          924
+        ]
+      ]
+    },
+    {
+      "id": "bollard-4",
+      "poly": [
+        [
+          556,
+          888
+        ],
+        [
+          616,
+          888
+        ],
+        [
+          616,
+          930
+        ],
+        [
+          556,
+          930
+        ]
+      ]
+    },
+    {
+      "id": "left-glass-rail-area",
+      "poly": [
+        [
+          0,
+          730
+        ],
+        [
+          638,
+          730
+        ],
+        [
+          638,
+          752
+        ],
+        [
+          515,
+          792
+        ],
+        [
+          260,
+          858
+        ],
+        [
+          0,
+          924
+        ]
+      ]
+    },
+    {
+      "id": "right-glass-rail-area",
+      "poly": [
+        [
+          706,
+          730
+        ],
+        [
+          1024,
+          730
+        ],
+        [
+          1024,
+          1318
+        ],
+        [
+          784,
+          946
+        ],
+        [
+          730,
+          802
+        ],
+        [
+          706,
+          752
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "left-glass-railing",
+      "line": [
+        [
+          0,
+          924
+        ],
+        [
+          260,
+          858
+        ],
+        [
+          515,
+          792
+        ],
+        [
+          638,
+          752
+        ]
+      ]
+    },
+    {
+      "id": "right-glass-railing",
+      "line": [
+        [
+          705,
+          752
+        ],
+        [
+          729,
+          802
+        ],
+        [
+          783,
+          947
+        ],
+        [
+          1024,
+          1319
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "bridge-right-pass",
+      "points": [
+        [
+          672,
+          766
+        ],
+        [
+          685,
+          908
+        ],
+        [
+          650,
+          1120
+        ],
+        [
+          565,
+          1380
+        ],
+        [
+          520,
+          1565
+        ]
+      ],
+      "dir": "both",
+      "speed": 68,
+      "width": 55
+    },
+    {
+      "id": "foreground-cross",
+      "points": [
+        [
+          -40,
+          1280
+        ],
+        [
+          450,
+          1265
+        ],
+        [
+          815,
+          1355
+        ],
+        [
+          1064,
+          1455
+        ]
+      ],
+      "dir": "both",
+      "speed": 70,
+      "width": 70
+    }
+  ],
+  "anchors": [
+    {
+      "id": "canal-pause",
+      "type": "stand",
+      "pos": [
+        235,
+        1085
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "rest"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Visual audit caught 4 metal bollards (not 3) plus teal glass railings on BOTH left and right sides. All 4 bollards individually blocked; main lane threads the wide gap between bollard-4 (x=616) and right railing (x=780)."
+}

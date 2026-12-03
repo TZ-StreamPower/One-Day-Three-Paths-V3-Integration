@@ -1,0 +1,109 @@
+{
+  "sceneId": "11_visit-3196",
+  "id": "visit-3196",
+  "order": 15,
+  "image": "11_visit-3196.jpg",
+  "horizonY": 20,
+  "entities": "low",
+  "scale": {
+    "yNear": 230,
+    "hNear": 92,
+    "yFar": 70,
+    "hFar": 52
+  },
+  "walkable": [
+    [
+      [
+        0,
+        55
+      ],
+      [
+        1024,
+        55
+      ],
+      [
+        1024,
+        225
+      ],
+      [
+        0,
+        225
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "speed-gates-foreground",
+      "poly": [
+        [
+          0,
+          248
+        ],
+        [
+          1024,
+          248
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          0,
+          1536
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "turnstile-line",
+      "line": [
+        [
+          0,
+          244
+        ],
+        [
+          1024,
+          244
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "far-lobby-pass",
+      "points": [
+        [
+          -40,
+          112
+        ],
+        [
+          1064,
+          112
+        ]
+      ],
+      "dir": "both",
+      "speed": 45,
+      "width": 36
+    }
+  ],
+  "anchors": [
+    {
+      "id": "far-lobby-stand",
+      "type": "stand",
+      "pos": [
+        265,
+        180
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "wait"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 1,
+    "busy": 2
+  },
+  "notes": "LOW ENTITY SCENE: Glass turnstile close-up. Only distant floor beyond gates (y=55..225) is walkable; entire turnstile area blocked/barriered so no pedestrian ever clips the glass gates."
+}

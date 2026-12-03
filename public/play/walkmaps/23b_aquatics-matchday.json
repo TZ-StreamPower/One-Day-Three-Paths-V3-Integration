@@ -1,0 +1,333 @@
+{
+  "sceneId": "23b_aquatics-matchday",
+  "id": "aquatics-matchday",
+  "order": 28,
+  "image": "03_aquatics.png",
+  "horizonY": 812,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 440,
+    "yFar": 830,
+    "hFar": 55
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1078
+      ],
+      [
+        154,
+        992
+      ],
+      [
+        212,
+        908
+      ],
+      [
+        284,
+        862
+      ],
+      [
+        362,
+        826
+      ],
+      [
+        438,
+        826
+      ],
+      [
+        556,
+        860
+      ],
+      [
+        810,
+        868
+      ],
+      [
+        1024,
+        896
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-planters",
+      "poly": [
+        [
+          0,
+          820
+        ],
+        [
+          360,
+          820
+        ],
+        [
+          282,
+          862
+        ],
+        [
+          210,
+          908
+        ],
+        [
+          152,
+          992
+        ],
+        [
+          0,
+          1076
+        ]
+      ]
+    },
+    {
+      "id": "right-planters",
+      "poly": [
+        [
+          810,
+          845
+        ],
+        [
+          1024,
+          845
+        ],
+        [
+          1024,
+          895
+        ],
+        [
+          810,
+          866
+        ]
+      ]
+    },
+    {
+      "id": "lamp-post-near",
+      "poly": [
+        [
+          766,
+          888
+        ],
+        [
+          804,
+          888
+        ],
+        [
+          804,
+          920
+        ],
+        [
+          766,
+          920
+        ]
+      ]
+    },
+    {
+      "id": "lamp-post-mid",
+      "poly": [
+        [
+          556,
+          854
+        ],
+        [
+          586,
+          854
+        ],
+        [
+          586,
+          878
+        ],
+        [
+          556,
+          878
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "left-planter-edge",
+      "line": [
+        [
+          0,
+          1076
+        ],
+        [
+          152,
+          992
+        ],
+        [
+          210,
+          908
+        ],
+        [
+          282,
+          862
+        ],
+        [
+          360,
+          824
+        ]
+      ]
+    },
+    {
+      "id": "right-building-edge",
+      "line": [
+        [
+          440,
+          824
+        ],
+        [
+          560,
+          858
+        ],
+        [
+          812,
+          866
+        ],
+        [
+          1024,
+          895
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "crowd-left",
+      "points": [
+        [
+          335,
+          888
+        ],
+        [
+          255,
+          995
+        ],
+        [
+          185,
+          1160
+        ],
+        [
+          135,
+          1350
+        ],
+        [
+          110,
+          1525
+        ]
+      ],
+      "dir": "forward",
+      "facing": "front",
+      "speed": 64,
+      "width": 65,
+      "activity": "matchday-front"
+    },
+    {
+      "id": "crowd-center-left",
+      "points": [
+        [
+          395,
+          855
+        ],
+        [
+          385,
+          985
+        ],
+        [
+          375,
+          1150
+        ],
+        [
+          365,
+          1345
+        ],
+        [
+          355,
+          1525
+        ]
+      ],
+      "dir": "forward",
+      "facing": "front",
+      "speed": 70,
+      "width": 75,
+      "activity": "matchday-front"
+    },
+    {
+      "id": "crowd-center-right",
+      "points": [
+        [
+          455,
+          858
+        ],
+        [
+          505,
+          985
+        ],
+        [
+          560,
+          1150
+        ],
+        [
+          595,
+          1345
+        ],
+        [
+          615,
+          1525
+        ]
+      ],
+      "dir": "forward",
+      "facing": "front",
+      "speed": 68,
+      "width": 75,
+      "activity": "matchday-front"
+    },
+    {
+      "id": "crowd-right",
+      "points": [
+        [
+          525,
+          888
+        ],
+        [
+          635,
+          995
+        ],
+        [
+          735,
+          1155
+        ],
+        [
+          815,
+          1345
+        ],
+        [
+          860,
+          1525
+        ]
+      ],
+      "dir": "forward",
+      "facing": "front",
+      "speed": 62,
+      "width": 70,
+      "activity": "matchday-front"
+    }
+  ],
+  "anchors": [],
+  "density": {
+    "quiet": 3,
+    "normal": 6,
+    "busy": 8
+  },
+  "notes": "London Aquatics Centre promenade (Chapter 5 matchday crowd). Left planters and right planters/building edge/lamp posts strictly blocked. Four forward one-way lanes bring 12-14 claret & sky-blue fans straight from London Stadium toward the camera."
+}

@@ -1,0 +1,266 @@
+{
+  "sceneId": "24_westfield",
+  "id": "westfield",
+  "order": 29,
+  "image": "24_westfield.png",
+  "horizonY": 885,
+  "entities": "normal",
+  "stopLineX": 500,
+  "scale": {
+    "yNear": 1460,
+    "hNear": 380,
+    "yFar": 935,
+    "hFar": 82
+  },
+  "walkable": [
+    [
+      [
+        0,
+        935
+      ],
+      [
+        1024,
+        935
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-facade",
+      "poly": [
+        [
+          0,
+          810
+        ],
+        [
+          285,
+          810
+        ],
+        [
+          285,
+          922
+        ],
+        [
+          0,
+          922
+        ]
+      ]
+    },
+    {
+      "id": "left-column",
+      "poly": [
+        [
+          60,
+          820
+        ],
+        [
+          142,
+          820
+        ],
+        [
+          142,
+          932
+        ],
+        [
+          60,
+          932
+        ]
+      ]
+    },
+    {
+      "id": "closed-mall-doors",
+      "poly": [
+        [
+          285,
+          810
+        ],
+        [
+          678,
+          810
+        ],
+        [
+          678,
+          922
+        ],
+        [
+          285,
+          922
+        ]
+      ]
+    },
+    {
+      "id": "right-column",
+      "poly": [
+        [
+          695,
+          820
+        ],
+        [
+          778,
+          820
+        ],
+        [
+          778,
+          930
+        ],
+        [
+          695,
+          930
+        ]
+      ]
+    },
+    {
+      "id": "right-facade",
+      "poly": [
+        [
+          678,
+          810
+        ],
+        [
+          1024,
+          810
+        ],
+        [
+          1024,
+          922
+        ],
+        [
+          678,
+          922
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "closed-mall-doors",
+      "line": [
+        [
+          285,
+          924
+        ],
+        [
+          678,
+          924
+        ]
+      ]
+    },
+    {
+      "id": "building-front-left",
+      "line": [
+        [
+          0,
+          928
+        ],
+        [
+          285,
+          924
+        ]
+      ]
+    },
+    {
+      "id": "building-front-right",
+      "line": [
+        [
+          678,
+          924
+        ],
+        [
+          1024,
+          922
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "crowd-far",
+      "points": [
+        [
+          -60,
+          1020
+        ],
+        [
+          1084,
+          1020
+        ]
+      ],
+      "dir": "forward",
+      "speed": 62,
+      "width": 65,
+      "activity": "matchday-crowd"
+    },
+    {
+      "id": "crowd-mid",
+      "points": [
+        [
+          -60,
+          1175
+        ],
+        [
+          1084,
+          1175
+        ]
+      ],
+      "dir": "forward",
+      "speed": 70,
+      "width": 85,
+      "activity": "matchday-crowd"
+    },
+    {
+      "id": "crowd-near",
+      "points": [
+        [
+          -60,
+          1365
+        ],
+        [
+          1084,
+          1365
+        ]
+      ],
+      "dir": "both",
+      "speed": 78,
+      "width": 95,
+      "activity": "matchday-crowd"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "steward-stop-go",
+      "type": "stand",
+      "pos": [
+        565,
+        1100
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "steward-stop-go"
+    },
+    {
+      "id": "wait-edge",
+      "type": "stand",
+      "pos": [
+        195,
+        1085
+      ],
+      "facing": "front",
+      "capacity": 2,
+      "activity": "wait"
+    }
+  ],
+  "density": {
+    "quiet": 2,
+    "normal": 4,
+    "busy": 5
+  },
+  "notes": "Westfield return plaza (matchday crowd). Closed mall doors, columns and storefronts blocked/barriered. 3 horizontal cross-traffic lanes regulated by stopLineX=500 and steward-stop-go stand anchor."
+}

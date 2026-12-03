@@ -1,0 +1,296 @@
+{
+  "sceneId": "02_construction-dog",
+  "id": "construction-dog",
+  "order": 6,
+  "image": "02_construction-dog.png",
+  "horizonY": 865,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 490,
+    "yFar": 890,
+    "hFar": 65
+  },
+  "walkable": [
+    [
+      [
+        172,
+        1536
+      ],
+      [
+        250,
+        1265
+      ],
+      [
+        276,
+        1142
+      ],
+      [
+        276,
+        982
+      ],
+      [
+        424,
+        875
+      ],
+      [
+        450,
+        875
+      ],
+      [
+        562,
+        1012
+      ],
+      [
+        634,
+        1102
+      ],
+      [
+        760,
+        1218
+      ],
+      [
+        922,
+        1358
+      ],
+      [
+        1024,
+        1432
+      ],
+      [
+        1024,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "cafe-seating",
+      "poly": [
+        [
+          0,
+          974
+        ],
+        [
+          274,
+          974
+        ],
+        [
+          274,
+          1142
+        ],
+        [
+          248,
+          1265
+        ],
+        [
+          168,
+          1536
+        ],
+        [
+          0,
+          1536
+        ]
+      ]
+    },
+    {
+      "id": "construction-zone",
+      "poly": [
+        [
+          452,
+          872
+        ],
+        [
+          1024,
+          872
+        ],
+        [
+          1024,
+          1430
+        ],
+        [
+          922,
+          1356
+        ],
+        [
+          760,
+          1216
+        ],
+        [
+          634,
+          1100
+        ],
+        [
+          562,
+          1010
+        ]
+      ]
+    },
+    {
+      "id": "left-trees",
+      "poly": [
+        [
+          0,
+          868
+        ],
+        [
+          422,
+          868
+        ],
+        [
+          274,
+          974
+        ],
+        [
+          0,
+          974
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "cafe-rope-barrier",
+      "line": [
+        [
+          135,
+          1485
+        ],
+        [
+          225,
+          1252
+        ],
+        [
+          260,
+          1138
+        ],
+        [
+          260,
+          978
+        ]
+      ]
+    },
+    {
+      "id": "construction-fence",
+      "line": [
+        [
+          452,
+          874
+        ],
+        [
+          562,
+          1010
+        ],
+        [
+          634,
+          1100
+        ],
+        [
+          760,
+          1216
+        ],
+        [
+          922,
+          1356
+        ],
+        [
+          1024,
+          1430
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "dog-walk-lane",
+      "points": [
+        [
+          468,
+          955
+        ],
+        [
+          526,
+          1085
+        ],
+        [
+          608,
+          1255
+        ],
+        [
+          708,
+          1445
+        ],
+        [
+          765,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 58,
+      "width": 55,
+      "activity": "dog-walk"
+    },
+    {
+      "id": "path-left-lane",
+      "points": [
+        [
+          390,
+          955
+        ],
+        [
+          358,
+          1085
+        ],
+        [
+          340,
+          1255
+        ],
+        [
+          322,
+          1445
+        ],
+        [
+          310,
+          1565
+        ]
+      ],
+      "dir": "backward",
+      "speed": 68,
+      "width": 60
+    }
+  ],
+  "anchors": [
+    {
+      "id": "cafe-sit-1",
+      "type": "sit",
+      "pos": [
+        55,
+        1140
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "cafe-sit",
+      "height": 280
+    },
+    {
+      "id": "cafe-sit-2",
+      "type": "sit",
+      "pos": [
+        108,
+        1065
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "cafe-sit",
+      "height": 240
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Chesnut Walk. Left outdoor cafe tables behind red rope panels (sit anchors with onFurniture); right metal fence + concrete blocks + yellow excavator blocked. Two central lanes including dedicated dog-walk lane."
+}

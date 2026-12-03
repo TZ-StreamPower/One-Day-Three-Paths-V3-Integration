@@ -1,0 +1,293 @@
+{
+  "sceneId": "09_visit-3195",
+  "id": "visit-3195",
+  "order": 13,
+  "image": "09_visit-3195.jpg",
+  "horizonY": 970,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 460,
+    "yFar": 1045,
+    "hFar": 135
+  },
+  "walkable": [
+    [
+      [
+        138,
+        1056
+      ],
+      [
+        730,
+        1056
+      ],
+      [
+        730,
+        1155
+      ],
+      [
+        816,
+        1220
+      ],
+      [
+        1024,
+        1220
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ],
+      [
+        0,
+        1230
+      ],
+      [
+        78,
+        1206
+      ],
+      [
+        138,
+        1156
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "scissor-lift-barriers",
+      "poly": [
+        [
+          240,
+          955
+        ],
+        [
+          570,
+          955
+        ],
+        [
+          570,
+          1055
+        ],
+        [
+          240,
+          1055
+        ]
+      ]
+    },
+    {
+      "id": "left-column",
+      "poly": [
+        [
+          172,
+          980
+        ],
+        [
+          272,
+          980
+        ],
+        [
+          272,
+          1055
+        ],
+        [
+          172,
+          1055
+        ]
+      ]
+    },
+    {
+      "id": "left-wall-sign",
+      "poly": [
+        [
+          0,
+          950
+        ],
+        [
+          136,
+          950
+        ],
+        [
+          136,
+          1155
+        ],
+        [
+          78,
+          1205
+        ],
+        [
+          0,
+          1228
+        ]
+      ]
+    },
+    {
+      "id": "right-wall",
+      "poly": [
+        [
+          732,
+          950
+        ],
+        [
+          1024,
+          950
+        ],
+        [
+          1024,
+          1218
+        ],
+        [
+          818,
+          1218
+        ],
+        [
+          732,
+          1155
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "safety-barriers",
+      "line": [
+        [
+          240,
+          1054
+        ],
+        [
+          570,
+          1052
+        ]
+      ]
+    },
+    {
+      "id": "left-wall-edge",
+      "line": [
+        [
+          0,
+          1228
+        ],
+        [
+          78,
+          1205
+        ],
+        [
+          136,
+          1155
+        ],
+        [
+          136,
+          1050
+        ]
+      ]
+    },
+    {
+      "id": "right-wall-edge",
+      "line": [
+        [
+          732,
+          1050
+        ],
+        [
+          732,
+          1155
+        ],
+        [
+          818,
+          1218
+        ],
+        [
+          1024,
+          1218
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "bypass-alcove",
+      "points": [
+        [
+          654,
+          1092
+        ],
+        [
+          644,
+          1172
+        ],
+        [
+          585,
+          1245
+        ],
+        [
+          462,
+          1295
+        ],
+        [
+          255,
+          1322
+        ],
+        [
+          -40,
+          1332
+        ]
+      ],
+      "dir": "both",
+      "speed": 64,
+      "width": 54
+    },
+    {
+      "id": "foreground-cross",
+      "points": [
+        [
+          -40,
+          1442
+        ],
+        [
+          512,
+          1442
+        ],
+        [
+          1064,
+          1442
+        ]
+      ],
+      "dir": "both",
+      "speed": 70,
+      "width": 75
+    }
+  ],
+  "anchors": [
+    {
+      "id": "maintenance-staff",
+      "type": "stand",
+      "pos": [
+        495,
+        1112
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "activity": "hi-vis-staff"
+    },
+    {
+      "id": "student-phone",
+      "type": "stand",
+      "pos": [
+        215,
+        1165
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "activity": "phone"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Marshgate atrium under maintenance. Scissor lift + green/yellow/orange barriers and left thick column blocked/barriered; bypass lanes route around the front and through the right alcove corridor."
+}

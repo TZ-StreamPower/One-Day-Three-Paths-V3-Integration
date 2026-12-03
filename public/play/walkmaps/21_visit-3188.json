@@ -1,0 +1,379 @@
+{
+  "sceneId": "21_visit-3188",
+  "id": "visit-3188",
+  "order": 25,
+  "image": "21_visit-3188.jpg",
+  "horizonY": 620,
+  "entities": "low",
+  "scale": {
+    "yNear": 1350,
+    "hNear": 460,
+    "yFar": 655,
+    "hFar": 155
+  },
+  "walkable": [
+    [
+      [
+        648,
+        690
+      ],
+      [
+        706,
+        690
+      ],
+      [
+        706,
+        705
+      ],
+      [
+        758,
+        705
+      ],
+      [
+        758,
+        848
+      ],
+      [
+        1024,
+        848
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        806,
+        1536
+      ],
+      [
+        806,
+        1008
+      ],
+      [
+        726,
+        938
+      ],
+      [
+        634,
+        798
+      ],
+      [
+        648,
+        752
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "foreground-round-table",
+      "poly": [
+        [
+          0,
+          760
+        ],
+        [
+          455,
+          760
+        ],
+        [
+          632,
+          798
+        ],
+        [
+          724,
+          938
+        ],
+        [
+          804,
+          1008
+        ],
+        [
+          804,
+          1468
+        ],
+        [
+          610,
+          1536
+        ],
+        [
+          0,
+          1536
+        ]
+      ]
+    },
+    {
+      "id": "far-left-table",
+      "poly": [
+        [
+          25,
+          622
+        ],
+        [
+          250,
+          622
+        ],
+        [
+          250,
+          755
+        ],
+        [
+          25,
+          755
+        ]
+      ]
+    },
+    {
+      "id": "mid-left-table",
+      "poly": [
+        [
+          140,
+          650
+        ],
+        [
+          445,
+          650
+        ],
+        [
+          445,
+          818
+        ],
+        [
+          140,
+          818
+        ]
+      ]
+    },
+    {
+      "id": "center-back-table",
+      "poly": [
+        [
+          424,
+          615
+        ],
+        [
+          648,
+          615
+        ],
+        [
+          648,
+          750
+        ],
+        [
+          424,
+          750
+        ]
+      ]
+    },
+    {
+      "id": "mid-right-table",
+      "poly": [
+        [
+          760,
+          635
+        ],
+        [
+          1024,
+          635
+        ],
+        [
+          1024,
+          845
+        ],
+        [
+          760,
+          845
+        ]
+      ]
+    },
+    {
+      "id": "back-podium-left",
+      "poly": [
+        [
+          202,
+          595
+        ],
+        [
+          342,
+          595
+        ],
+        [
+          342,
+          665
+        ],
+        [
+          202,
+          665
+        ]
+      ]
+    },
+    {
+      "id": "back-podium-right",
+      "poly": [
+        [
+          708,
+          600
+        ],
+        [
+          840,
+          600
+        ],
+        [
+          840,
+          700
+        ],
+        [
+          708,
+          700
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "foreground-table-rim",
+      "line": [
+        [
+          0,
+          795
+        ],
+        [
+          455,
+          795
+        ],
+        [
+          632,
+          800
+        ],
+        [
+          724,
+          938
+        ],
+        [
+          802,
+          1010
+        ],
+        [
+          802,
+          1468
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "ta-aisle",
+      "points": [
+        [
+          692,
+          725
+        ],
+        [
+          705,
+          828
+        ],
+        [
+          762,
+          912
+        ],
+        [
+          898,
+          995
+        ],
+        [
+          1064,
+          1055
+        ]
+      ],
+      "dir": "forward",
+      "speed": 48,
+      "width": 44,
+      "activity": "ta-patrol"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "table-mid-left-1",
+      "type": "sit",
+      "pos": [
+        210,
+        745
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "seminar-discuss",
+      "height": 150
+    },
+    {
+      "id": "table-mid-left-2",
+      "type": "sit",
+      "pos": [
+        355,
+        750
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "seminar-discuss",
+      "height": 150
+    },
+    {
+      "id": "table-center-1",
+      "type": "sit",
+      "pos": [
+        505,
+        695
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "seminar-discuss",
+      "height": 135
+    },
+    {
+      "id": "table-center-2",
+      "type": "sit",
+      "pos": [
+        580,
+        695
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "seminar-discuss",
+      "height": 135
+    },
+    {
+      "id": "table-right-1",
+      "type": "sit",
+      "pos": [
+        825,
+        735
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "seminar-discuss",
+      "height": 155
+    },
+    {
+      "id": "table-right-2",
+      "type": "sit",
+      "pos": [
+        970,
+        745
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "seminar-discuss",
+      "height": 160
+    }
+  ],
+  "density": {
+    "quiet": 3,
+    "normal": 5,
+    "busy": 7
+  },
+  "notes": "LOW ENTITY SCENE: Seminar classroom (Game 5). Huge foreground round table strictly blocked (no foreground full-body people); seated discussion anchors at distant round tables plus TA walking lane in right aisle."
+}

@@ -1,0 +1,161 @@
+{
+  "sceneId": "01c_station-subway-corridor",
+  "id": "station-subway-corridor",
+  "order": 4,
+  "image": "01c_station-subway-corridor.png",
+  "horizonY": 880,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1500,
+    "hNear": 390,
+    "yFar": 920,
+    "hFar": 60
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1278
+      ],
+      [
+        510,
+        888
+      ],
+      [
+        626,
+        888
+      ],
+      [
+        992,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [],
+  "barriers": [
+    {
+      "id": "left-wall",
+      "line": [
+        [
+          0,
+          1274
+        ],
+        [
+          508,
+          886
+        ]
+      ]
+    },
+    {
+      "id": "right-wall",
+      "line": [
+        [
+          628,
+          886
+        ],
+        [
+          996,
+          1536
+        ]
+      ]
+    },
+    {
+      "id": "far-doors",
+      "line": [
+        [
+          508,
+          886
+        ],
+        [
+          628,
+          886
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "corridor-left-in",
+      "points": [
+        [
+          165,
+          1545
+        ],
+        [
+          292,
+          1310
+        ],
+        [
+          412,
+          1100
+        ],
+        [
+          512,
+          932
+        ]
+      ],
+      "dir": "forward",
+      "speed": 66,
+      "width": 55
+    },
+    {
+      "id": "corridor-center-in",
+      "points": [
+        [
+          448,
+          1545
+        ],
+        [
+          488,
+          1310
+        ],
+        [
+          528,
+          1100
+        ],
+        [
+          562,
+          958
+        ]
+      ],
+      "dir": "forward",
+      "speed": 58,
+      "width": 48
+    },
+    {
+      "id": "corridor-right-out",
+      "points": [
+        [
+          608,
+          932
+        ],
+        [
+          662,
+          1100
+        ],
+        [
+          732,
+          1310
+        ],
+        [
+          818,
+          1545
+        ]
+      ],
+      "dir": "forward",
+      "speed": 68,
+      "width": 55
+    }
+  ],
+  "anchors": [],
+  "density": {
+    "quiet": 2,
+    "normal": 6,
+    "busy": 8
+  },
+  "notes": "Rush-hour subway corridor with opposing keep-left/right depth lanes, center staggered flow, and foreground crossing inside the trapezoid floor."
+}

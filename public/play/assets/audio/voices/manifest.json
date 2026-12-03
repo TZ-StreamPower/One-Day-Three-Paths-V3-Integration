@@ -1,0 +1,3297 @@
+{
+  "version": "2.1.0",
+  "generatedAt": "2026-11-22T18:52:54.132Z",
+  "tool": "macOS say + ffmpeg (mono 24kHz AAC)",
+  "license": "macOS built-in system voices — coursework & internal prototype only; verify licensing or replace with real student recordings before public release",
+  "bitrate": "20k",
+  "totalLines": 320,
+  "totalBytes": 1934395,
+  "voices": {
+    "uk_m_daniel": {
+      "systemVoice": "Daniel",
+      "locale": "en_GB",
+      "desc": "British English male (clear)",
+      "baseRate": 178
+    },
+    "uk_f_shelley": {
+      "systemVoice": "Shelley (English (UK))",
+      "locale": "en_GB",
+      "desc": "British English female (announcement)",
+      "baseRate": 174
+    },
+    "uk_f_sandy": {
+      "systemVoice": "Sandy (English (UK))",
+      "locale": "en_GB",
+      "desc": "British English female (warm)",
+      "baseRate": 180
+    },
+    "uk_f_flo": {
+      "systemVoice": "Flo (English (UK))",
+      "locale": "en_GB",
+      "desc": "British English female (young)",
+      "baseRate": 185
+    },
+    "uk_m_eddy": {
+      "systemVoice": "Eddy (English (UK))",
+      "locale": "en_GB",
+      "desc": "British English male (student)",
+      "baseRate": 184
+    },
+    "uk_m_reed": {
+      "systemVoice": "Reed (English (UK))",
+      "locale": "en_GB",
+      "desc": "British English male (steady)",
+      "baseRate": 176
+    },
+    "uk_m_rocko": {
+      "systemVoice": "Rocko (English (UK))",
+      "locale": "en_GB",
+      "desc": "British English male (deep)",
+      "baseRate": 176
+    },
+    "uk_f_grandma": {
+      "systemVoice": "Grandma (English (UK))",
+      "locale": "en_GB",
+      "desc": "British English female (older)",
+      "baseRate": 172
+    },
+    "uk_m_grandpa": {
+      "systemVoice": "Grandpa (English (UK))",
+      "locale": "en_GB",
+      "desc": "British English male (older)",
+      "baseRate": 172
+    },
+    "ie_f_moira": {
+      "systemVoice": "Moira",
+      "locale": "en_IE",
+      "desc": "Irish English female",
+      "baseRate": 178
+    },
+    "au_f_karen": {
+      "systemVoice": "Karen",
+      "locale": "en_AU",
+      "desc": "Australian English female",
+      "baseRate": 178
+    },
+    "za_f_tessa": {
+      "systemVoice": "Tessa",
+      "locale": "en_ZA",
+      "desc": "South African English female",
+      "baseRate": 178
+    },
+    "in_m_rishi": {
+      "systemVoice": "Rishi",
+      "locale": "en_IN",
+      "desc": "Indian English male",
+      "baseRate": 178
+    },
+    "in_f_tara": {
+      "systemVoice": "Tara",
+      "locale": "en_IN",
+      "desc": "Indian English female (friend/staff)",
+      "baseRate": 176
+    }
+  },
+  "lines": {
+    "station/station-01": {
+      "sceneId": "station",
+      "lineId": "station-01",
+      "en": "Please keep your belongings with you at all times.",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 3.5,
+      "bytes": 8112,
+      "file": "assets/audio/voices/station/station-01.m4a"
+    },
+    "station/station-02": {
+      "sceneId": "station",
+      "lineId": "station-02",
+      "en": "Please stand on the right of the escalator.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 2.2,
+      "bytes": 6934,
+      "file": "assets/audio/voices/station/station-02.m4a"
+    },
+    "station/station-03": {
+      "sceneId": "station",
+      "lineId": "station-03",
+      "en": "Please keep the walkway clear.",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 2.31,
+      "bytes": 6257,
+      "file": "assets/audio/voices/station/station-03.m4a"
+    },
+    "station/station-04": {
+      "sceneId": "station",
+      "lineId": "station-04",
+      "en": "Sorry — is this the way out?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.89,
+      "bytes": 6017,
+      "file": "assets/audio/voices/station/station-04.m4a"
+    },
+    "station/station-05": {
+      "sceneId": "station",
+      "lineId": "station-05",
+      "en": "Yeah, follow the signs for the Park.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 2.2,
+      "bytes": 6803,
+      "file": "assets/audio/voices/station/station-05.m4a"
+    },
+    "station/station-06": {
+      "sceneId": "station",
+      "lineId": "station-06",
+      "en": "Mind your back, sorry!",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.03,
+      "bytes": 6096,
+      "file": "assets/audio/voices/station/station-06.m4a"
+    },
+    "station/station-07": {
+      "sceneId": "station",
+      "lineId": "station-07",
+      "en": "We're going to be late, come on.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.35,
+      "bytes": 7115,
+      "file": "assets/audio/voices/station/station-07.m4a"
+    },
+    "station/station-08": {
+      "sceneId": "station",
+      "lineId": "station-08",
+      "en": "Which exit was it again?",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 1.96,
+      "bytes": 5557,
+      "file": "assets/audio/voices/station/station-08.m4a"
+    },
+    "station/station-09": {
+      "sceneId": "station",
+      "lineId": "station-09",
+      "en": "Mum, can we get a drink?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.06,
+      "bytes": 6186,
+      "file": "assets/audio/voices/station/station-09.m4a"
+    },
+    "station/station-10": {
+      "sceneId": "station",
+      "lineId": "station-10",
+      "en": "I'm just coming out of the station. Two minutes.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 3.1,
+      "bytes": 9141,
+      "file": "assets/audio/voices/station/station-10.m4a"
+    },
+    "station/station-11": {
+      "sceneId": "station",
+      "lineId": "station-11",
+      "en": "You alright?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 0.85,
+      "bytes": 3273,
+      "file": "assets/audio/voices/station/station-11.m4a"
+    },
+    "station/station-12": {
+      "sceneId": "station",
+      "lineId": "station-12",
+      "en": "Excuse me. Sorry. Thanks.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 2.48,
+      "bytes": 7530,
+      "file": "assets/audio/voices/station/station-12.m4a"
+    },
+    "station-stairs/station-stairs-01": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-01",
+      "en": "Please hold the handrail on the stairs.",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 2.8,
+      "bytes": 7825,
+      "file": "assets/audio/voices/station-stairs/station-stairs-01.m4a"
+    },
+    "station-stairs/station-stairs-02": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-02",
+      "en": "Keep left on the steps, please.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 2.5,
+      "bytes": 8035,
+      "file": "assets/audio/voices/station-stairs/station-stairs-02.m4a"
+    },
+    "station-stairs/station-stairs-03": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-03",
+      "en": "Is there a lift up to the exit?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.79,
+      "bytes": 5798,
+      "file": "assets/audio/voices/station-stairs/station-stairs-03.m4a"
+    },
+    "station-stairs/station-stairs-04": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-04",
+      "en": "Yes, the Olympic Park exit has a lift.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.37,
+      "bytes": 7373,
+      "file": "assets/audio/voices/station-stairs/station-stairs-04.m4a"
+    },
+    "station-stairs/station-stairs-05": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-05",
+      "en": "Sorry, coming down!",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.55,
+      "bytes": 5126,
+      "file": "assets/audio/voices/station-stairs/station-stairs-05.m4a"
+    },
+    "station-stairs/station-stairs-06": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-06",
+      "en": "Take your time, no rush.",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 2.2,
+      "bytes": 6152,
+      "file": "assets/audio/voices/station-stairs/station-stairs-06.m4a"
+    },
+    "station-stairs/station-stairs-07": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-07",
+      "en": "Mind the top step.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.63,
+      "bytes": 5555,
+      "file": "assets/audio/voices/station-stairs/station-stairs-07.m4a"
+    },
+    "station-stairs/station-stairs-08": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-08",
+      "en": "I'm on the stairs now, see you upstairs.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.76,
+      "bytes": 8257,
+      "file": "assets/audio/voices/station-stairs/station-stairs-08.m4a"
+    },
+    "station-stairs/station-stairs-09": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-09",
+      "en": "Excuse me, thank you.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 2.15,
+      "bytes": 7472,
+      "file": "assets/audio/voices/station-stairs/station-stairs-09.m4a"
+    },
+    "station-stairs/station-stairs-10": {
+      "sceneId": "station-stairs",
+      "lineId": "station-stairs-10",
+      "en": "So many people this morning.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.72,
+      "bytes": 5660,
+      "file": "assets/audio/voices/station-stairs/station-stairs-10.m4a"
+    },
+    "station-subway-entry/station-subway-entry-01": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-01",
+      "en": "Follow yellow signs for the Olympic Park exit.",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 3.5,
+      "bytes": 9308,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-01.m4a"
+    },
+    "station-subway-entry/station-subway-entry-02": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-02",
+      "en": "Is this the subway to the Park?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.17,
+      "bytes": 5958,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-02.m4a"
+    },
+    "station-subway-entry/station-subway-entry-03": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-03",
+      "en": "Yeah, straight down this way.",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.17,
+      "bytes": 7306,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-03.m4a"
+    },
+    "station-subway-entry/station-subway-entry-04": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-04",
+      "en": "Keep moving through the tunnel, folks.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 2.24,
+      "bytes": 6911,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-04.m4a"
+    },
+    "station-subway-entry/station-subway-entry-05": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-05",
+      "en": "It echoes a lot down here.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.91,
+      "bytes": 6549,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-05.m4a"
+    },
+    "station-subway-entry/station-subway-entry-06": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-06",
+      "en": "Mind the buggy, sorry.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.96,
+      "bytes": 5599,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-06.m4a"
+    },
+    "station-subway-entry/station-subway-entry-07": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-07",
+      "en": "I'm entering the subway, signal might drop.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.22,
+      "bytes": 6844,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-07.m4a"
+    },
+    "station-subway-entry/station-subway-entry-08": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-08",
+      "en": "Listen to the echo!",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.53,
+      "bytes": 3972,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-08.m4a"
+    },
+    "station-subway-entry/station-subway-entry-09": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-09",
+      "en": "Stay right next to me.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.4,
+      "bytes": 4808,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-09.m4a"
+    },
+    "station-subway-entry/station-subway-entry-10": {
+      "sceneId": "station-subway-entry",
+      "lineId": "station-subway-entry-10",
+      "en": "Cheers, thanks.",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 1.67,
+      "bytes": 4712,
+      "file": "assets/audio/voices/station-subway-entry/station-subway-entry-10.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-01": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-01",
+      "en": "Please keep right and let others pass.",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 2.72,
+      "bytes": 6791,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-01.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-02": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-02",
+      "en": "Passing on your left, sorry.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 2.28,
+      "bytes": 6874,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-02.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-03": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-03",
+      "en": "How long is the walk from here?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.77,
+      "bytes": 5842,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-03.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-04": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-04",
+      "en": "About twenty minutes by the park path.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 2.55,
+      "bytes": 7713,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-04.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-05": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-05",
+      "en": "The lights in here are bright.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.4,
+      "bytes": 4695,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-05.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-06": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-06",
+      "en": "Quick, the next train is in two minutes.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.72,
+      "bytes": 8393,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-06.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-07": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-07",
+      "en": "Sorry, excuse me.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.53,
+      "bytes": 5037,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-07.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-08": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-08",
+      "en": "Almost at the ticket hall now.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.23,
+      "bytes": 6134,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-08.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-09": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-09",
+      "en": "You alright, mate?",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 1.69,
+      "bytes": 5256,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-09.m4a"
+    },
+    "station-subway-corridor/station-subway-corridor-10": {
+      "sceneId": "station-subway-corridor",
+      "lineId": "station-subway-corridor-10",
+      "en": "Not far to the exit now.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.63,
+      "bytes": 5351,
+      "file": "assets/audio/voices/station-subway-corridor/station-subway-corridor-10.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-01": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-01",
+      "en": "Please have your ticket or card ready.",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 2.84,
+      "bytes": 7449,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-01.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-02": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-02",
+      "en": "Wide gate is open on the side.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.64,
+      "bytes": 5443,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-02.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-03": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-03",
+      "en": "Need the wide gate? Just come through here.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 2.58,
+      "bytes": 8072,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-03.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-04": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-04",
+      "en": "Oops, wrong card — sorry!",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 2.04,
+      "bytes": 6465,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-04.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-05": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-05",
+      "en": "No worries, take your time.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.79,
+      "bytes": 5804,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-05.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-06": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-06",
+      "en": "Lift is right past the barriers.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.14,
+      "bytes": 5638,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-06.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-07": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-07",
+      "en": "My card would not tap.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.29,
+      "bytes": 4422,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-07.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-08": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-08",
+      "en": "After you.",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 1.08,
+      "bytes": 3206,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-08.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-09": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-09",
+      "en": "Just tapping out now, see you outside.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.98,
+      "bytes": 8414,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-09.m4a"
+    },
+    "station-ticket-hall/station-ticket-hall-10": {
+      "sceneId": "station-ticket-hall",
+      "lineId": "station-ticket-hall-10",
+      "en": "So bright out by the glass.",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.15,
+      "bytes": 6023,
+      "file": "assets/audio/voices/station-ticket-hall/station-ticket-hall-10.m4a"
+    },
+    "construction-dog/construction-dog-01": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-01",
+      "en": "Left a bit… stop. Stop there!",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 2.73,
+      "bytes": 9144,
+      "file": "assets/audio/voices/construction-dog/construction-dog-01.m4a"
+    },
+    "construction-dog/construction-dog-02": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-02",
+      "en": "Watch the fence, mate.",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 1.95,
+      "bytes": 5708,
+      "file": "assets/audio/voices/construction-dog/construction-dog-02.m4a"
+    },
+    "construction-dog/construction-dog-03": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-03",
+      "en": "Bailey, leave it! Come here.",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.49,
+      "bytes": 7279,
+      "file": "assets/audio/voices/construction-dog/construction-dog-03.m4a"
+    },
+    "construction-dog/construction-dog-04": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-04",
+      "en": "Sorry, he's friendly! He just gets excited.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 3.1,
+      "bytes": 9201,
+      "file": "assets/audio/voices/construction-dog/construction-dog-04.m4a"
+    },
+    "construction-dog/construction-dog-05": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-05",
+      "en": "Did you get the email about the seminar?",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.66,
+      "bytes": 7376,
+      "file": "assets/audio/voices/construction-dog/construction-dog-05.m4a"
+    },
+    "construction-dog/construction-dog-06": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-06",
+      "en": "Not yet. I'll check later.",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 2.33,
+      "bytes": 6123,
+      "file": "assets/audio/voices/construction-dog/construction-dog-06.m4a"
+    },
+    "construction-dog/construction-dog-07": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-07",
+      "en": "Two flat whites, please.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.72,
+      "bytes": 5578,
+      "file": "assets/audio/voices/construction-dog/construction-dog-07.m4a"
+    },
+    "construction-dog/construction-dog-08": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-08",
+      "en": "Coming right up.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 0.88,
+      "bytes": 3424,
+      "file": "assets/audio/voices/construction-dog/construction-dog-08.m4a"
+    },
+    "construction-dog/construction-dog-09": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-09",
+      "en": "Can you hear that siren?",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 1.96,
+      "bytes": 5344,
+      "file": "assets/audio/voices/construction-dog/construction-dog-09.m4a"
+    },
+    "construction-dog/construction-dog-10": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-10",
+      "en": "No, I'm on Chesnut Walk. Can you hear the digger?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 3.3,
+      "bytes": 9616,
+      "file": "assets/audio/voices/construction-dog/construction-dog-10.m4a"
+    },
+    "construction-dog/construction-dog-11": {
+      "sceneId": "construction-dog",
+      "lineId": "construction-dog-11",
+      "en": "Morning! Cold today, isn't it?",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 2.46,
+      "bytes": 7627,
+      "file": "assets/audio/voices/construction-dog/construction-dog-11.m4a"
+    },
+    "aquatics/aquatics-01": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-01",
+      "en": "Which way is the stadium?",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 1.87,
+      "bytes": 5146,
+      "file": "assets/audio/voices/aquatics/aquatics-01.m4a"
+    },
+    "aquatics/aquatics-02": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-02",
+      "en": "Straight ahead. You can't miss it.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 2.89,
+      "bytes": 8331,
+      "file": "assets/audio/voices/aquatics/aquatics-02.m4a"
+    },
+    "aquatics/aquatics-03": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-03",
+      "en": "Coming through, sorry!",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 1.81,
+      "bytes": 5320,
+      "file": "assets/audio/voices/aquatics/aquatics-03.m4a"
+    },
+    "aquatics/aquatics-04": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-04",
+      "en": "It's so quiet today.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.47,
+      "bytes": 4934,
+      "file": "assets/audio/voices/aquatics/aquatics-04.m4a"
+    },
+    "aquatics/aquatics-05": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-05",
+      "en": "Wait till match day.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.51,
+      "bytes": 4887,
+      "file": "assets/audio/voices/aquatics/aquatics-05.m4a"
+    },
+    "aquatics/aquatics-06": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-06",
+      "en": "Look, the roof!",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.34,
+      "bytes": 3970,
+      "file": "assets/audio/voices/aquatics/aquatics-06.m4a"
+    },
+    "aquatics/aquatics-07": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-07",
+      "en": "Shall we get lunch after this?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.72,
+      "bytes": 5575,
+      "file": "assets/audio/voices/aquatics/aquatics-07.m4a"
+    },
+    "aquatics/aquatics-08": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-08",
+      "en": "Yeah, I'll meet you at the bridge.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.17,
+      "bytes": 5931,
+      "file": "assets/audio/voices/aquatics/aquatics-08.m4a"
+    },
+    "aquatics/aquatics-09": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-09",
+      "en": "Lovely day for it.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 1.67,
+      "bytes": 4698,
+      "file": "assets/audio/voices/aquatics/aquatics-09.m4a"
+    },
+    "aquatics/aquatics-10": {
+      "sceneId": "aquatics",
+      "lineId": "aquatics-10",
+      "en": "Are you swimming later?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.47,
+      "bytes": 5031,
+      "file": "assets/audio/voices/aquatics/aquatics-10.m4a"
+    },
+    "visit-3189/visit-3189-01": {
+      "sceneId": "visit-3189",
+      "lineId": "visit-3189-01",
+      "en": "Sorry, do you know where Marshgate is?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.43,
+      "bytes": 7011,
+      "file": "assets/audio/voices/visit-3189/visit-3189-01.m4a"
+    },
+    "visit-3189/visit-3189-02": {
+      "sceneId": "visit-3189",
+      "lineId": "visit-3189-02",
+      "en": "Just keep going. It's not far.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.75,
+      "bytes": 9018,
+      "file": "assets/audio/voices/visit-3189/visit-3189-02.m4a"
+    },
+    "visit-3189/visit-3189-03": {
+      "sceneId": "visit-3189",
+      "lineId": "visit-3189-03",
+      "en": "Is it this way? I'll check the map.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 2.14,
+      "bytes": 6779,
+      "file": "assets/audio/voices/visit-3189/visit-3189-03.m4a"
+    },
+    "visit-3189/visit-3189-04": {
+      "sceneId": "visit-3189",
+      "lineId": "visit-3189-04",
+      "en": "I've got a lecture at two.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.57,
+      "bytes": 5156,
+      "file": "assets/audio/voices/visit-3189/visit-3189-04.m4a"
+    },
+    "visit-3189/visit-3189-05": {
+      "sceneId": "visit-3189",
+      "lineId": "visit-3189-05",
+      "en": "Same. Want to walk together?",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.57,
+      "bytes": 6580,
+      "file": "assets/audio/voices/visit-3189/visit-3189-05.m4a"
+    },
+    "visit-3189/visit-3189-06": {
+      "sceneId": "visit-3189",
+      "lineId": "visit-3189-06",
+      "en": "Wow, the sky's so big today.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.43,
+      "bytes": 7973,
+      "file": "assets/audio/voices/visit-3189/visit-3189-06.m4a"
+    },
+    "visit-3189/visit-3189-07": {
+      "sceneId": "visit-3189",
+      "lineId": "visit-3189-07",
+      "en": "I'm nearly there. Have you eaten yet?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.32,
+      "bytes": 7258,
+      "file": "assets/audio/voices/visit-3189/visit-3189-07.m4a"
+    },
+    "visit-3189/visit-3189-08": {
+      "sceneId": "visit-3189",
+      "lineId": "visit-3189-08",
+      "en": "Brr, it's chilly.",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 1.89,
+      "bytes": 5839,
+      "file": "assets/audio/voices/visit-3189/visit-3189-08.m4a"
+    },
+    "visit-3191/visit-3191-01": {
+      "sceneId": "visit-3191",
+      "lineId": "visit-3191-01",
+      "en": "Careful, it's slippery by the water.",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 2.68,
+      "bytes": 8298,
+      "file": "assets/audio/voices/visit-3191/visit-3191-01.m4a"
+    },
+    "visit-3191/visit-3191-02": {
+      "sceneId": "visit-3191",
+      "lineId": "visit-3191-02",
+      "en": "Look at the reflection!",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.77,
+      "bytes": 4590,
+      "file": "assets/audio/voices/visit-3191/visit-3191-02.m4a"
+    },
+    "visit-3191/visit-3191-03": {
+      "sceneId": "visit-3191",
+      "lineId": "visit-3191-03",
+      "en": "Excuse me, could you take our photo?",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.99,
+      "bytes": 10069,
+      "file": "assets/audio/voices/visit-3191/visit-3191-03.m4a"
+    },
+    "visit-3191/visit-3191-04": {
+      "sceneId": "visit-3191",
+      "lineId": "visit-3191-04",
+      "en": "Is that the canal?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.1,
+      "bytes": 3924,
+      "file": "assets/audio/voices/visit-3191/visit-3191-04.m4a"
+    },
+    "visit-3191/visit-3191-05": {
+      "sceneId": "visit-3191",
+      "lineId": "visit-3191-05",
+      "en": "Yeah, we cross the bridge in a sec.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.44,
+      "bytes": 8041,
+      "file": "assets/audio/voices/visit-3191/visit-3191-05.m4a"
+    },
+    "visit-3191/visit-3191-06": {
+      "sceneId": "visit-3191",
+      "lineId": "visit-3191-06",
+      "en": "Passing on your right!",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.52,
+      "bytes": 4307,
+      "file": "assets/audio/voices/visit-3191/visit-3191-06.m4a"
+    },
+    "visit-3191/visit-3191-07": {
+      "sceneId": "visit-3191",
+      "lineId": "visit-3191-07",
+      "en": "I can see you! Wave!",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.68,
+      "bytes": 5461,
+      "file": "assets/audio/voices/visit-3191/visit-3191-07.m4a"
+    },
+    "visit-3191/visit-3191-08": {
+      "sceneId": "visit-3191",
+      "lineId": "visit-3191-08",
+      "en": "The light's so bright on the glass.",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 2.23,
+      "bytes": 6138,
+      "file": "assets/audio/voices/visit-3191/visit-3191-08.m4a"
+    },
+    "visit-3192/visit-3192-01": {
+      "sceneId": "visit-3192",
+      "lineId": "visit-3192-01",
+      "en": "It's so pretty at this time of year.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.27,
+      "bytes": 5806,
+      "file": "assets/audio/voices/visit-3192/visit-3192-01.m4a"
+    },
+    "visit-3192/visit-3192-02": {
+      "sceneId": "visit-3192",
+      "lineId": "visit-3192-02",
+      "en": "Mind the leaves, they're slippery.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 2.55,
+      "bytes": 7905,
+      "file": "assets/audio/voices/visit-3192/visit-3192-02.m4a"
+    },
+    "visit-3192/visit-3192-03": {
+      "sceneId": "visit-3192",
+      "lineId": "visit-3192-03",
+      "en": "Did you see that squirrel?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.47,
+      "bytes": 5000,
+      "file": "assets/audio/voices/visit-3192/visit-3192-03.m4a"
+    },
+    "visit-3192/visit-3192-04": {
+      "sceneId": "visit-3192",
+      "lineId": "visit-3192-04",
+      "en": "Shall we sit for a minute?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.52,
+      "bytes": 5003,
+      "file": "assets/audio/voices/visit-3192/visit-3192-04.m4a"
+    },
+    "visit-3192/visit-3192-05": {
+      "sceneId": "visit-3192",
+      "lineId": "visit-3192-05",
+      "en": "It's so calm here.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.11,
+      "bytes": 3911,
+      "file": "assets/audio/voices/visit-3192/visit-3192-05.m4a"
+    },
+    "visit-3192/visit-3192-06": {
+      "sceneId": "visit-3192",
+      "lineId": "visit-3192-06",
+      "en": "No, take your time. I'm early.",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 2.91,
+      "bytes": 8031,
+      "file": "assets/audio/voices/visit-3192/visit-3192-06.m4a"
+    },
+    "visit-3192/visit-3192-07": {
+      "sceneId": "visit-3192",
+      "lineId": "visit-3192-07",
+      "en": "Autumn's my favourite.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.64,
+      "bytes": 4331,
+      "file": "assets/audio/voices/visit-3192/visit-3192-07.m4a"
+    },
+    "visit-3192/visit-3192-08": {
+      "sceneId": "visit-3192",
+      "lineId": "visit-3192-08",
+      "en": "Mm, lovely.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.59,
+      "bytes": 4739,
+      "file": "assets/audio/voices/visit-3192/visit-3192-08.m4a"
+    },
+    "visit-3193/visit-3193-01": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-01",
+      "en": "Where do we need to be?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.67,
+      "bytes": 4448,
+      "file": "assets/audio/voices/visit-3193/visit-3193-01.m4a"
+    },
+    "visit-3193/visit-3193-02": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-02",
+      "en": "It's on the timetable. Hang on.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.78,
+      "bytes": 7749,
+      "file": "assets/audio/voices/visit-3193/visit-3193-02.m4a"
+    },
+    "visit-3193/visit-3193-03": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-03",
+      "en": "It's so windy out here!",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.62,
+      "bytes": 5390,
+      "file": "assets/audio/voices/visit-3193/visit-3193-03.m4a"
+    },
+    "visit-3193/visit-3193-04": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-04",
+      "en": "Is that the main entrance?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.52,
+      "bytes": 5020,
+      "file": "assets/audio/voices/visit-3193/visit-3193-04.m4a"
+    },
+    "visit-3193/visit-3193-05": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-05",
+      "en": "I think so.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.19,
+      "bytes": 3437,
+      "file": "assets/audio/voices/visit-3193/visit-3193-05.m4a"
+    },
+    "visit-3193/visit-3193-06": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-06",
+      "en": "No way! You didn't!",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 2.01,
+      "bytes": 5607,
+      "file": "assets/audio/voices/visit-3193/visit-3193-06.m4a"
+    },
+    "visit-3193/visit-3193-07": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-07",
+      "en": "I'm outside. Where are you?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.77,
+      "bytes": 5695,
+      "file": "assets/audio/voices/visit-3193/visit-3193-07.m4a"
+    },
+    "visit-3193/visit-3193-08": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-08",
+      "en": "Do you want to grab a coffee first?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.44,
+      "bytes": 6567,
+      "file": "assets/audio/voices/visit-3193/visit-3193-08.m4a"
+    },
+    "visit-3193/visit-3193-09": {
+      "sceneId": "visit-3193",
+      "lineId": "visit-3193-09",
+      "en": "Have you got your ID?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.75,
+      "bytes": 4678,
+      "file": "assets/audio/voices/visit-3193/visit-3193-09.m4a"
+    },
+    "visit-3194/visit-3194-01": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-01",
+      "en": "Smile! Everyone look at me!",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 2.6,
+      "bytes": 7568,
+      "file": "assets/audio/voices/visit-3194/visit-3194-01.m4a"
+    },
+    "visit-3194/visit-3194-02": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-02",
+      "en": "Take another one, I blinked!",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 2.39,
+      "bytes": 8505,
+      "file": "assets/audio/voices/visit-3194/visit-3194-02.m4a"
+    },
+    "visit-3194/visit-3194-03": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-03",
+      "en": "Higher! Get the whole tower in!",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.76,
+      "bytes": 7564,
+      "file": "assets/audio/voices/visit-3194/visit-3194-03.m4a"
+    },
+    "visit-3194/visit-3194-04": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-04",
+      "en": "Ha ha ha! No way!",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.73,
+      "bytes": 5677,
+      "file": "assets/audio/voices/visit-3194/visit-3194-04.m4a"
+    },
+    "visit-3194/visit-3194-05": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-05",
+      "en": "Okay everyone, stay together, please!",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 2.87,
+      "bytes": 8620,
+      "file": "assets/audio/voices/visit-3194/visit-3194-05.m4a"
+    },
+    "visit-3194/visit-3194-06": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-06",
+      "en": "How tall is it?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.29,
+      "bytes": 3687,
+      "file": "assets/audio/voices/visit-3194/visit-3194-06.m4a"
+    },
+    "visit-3194/visit-3194-07": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-07",
+      "en": "Really tall.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.11,
+      "bytes": 3182,
+      "file": "assets/audio/voices/visit-3194/visit-3194-07.m4a"
+    },
+    "visit-3194/visit-3194-08": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-08",
+      "en": "Excuse me, could you take our photo?",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 2.99,
+      "bytes": 9663,
+      "file": "assets/audio/voices/visit-3194/visit-3194-08.m4a"
+    },
+    "visit-3194/visit-3194-09": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-09",
+      "en": "Can I have an ice cream?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.72,
+      "bytes": 4499,
+      "file": "assets/audio/voices/visit-3194/visit-3194-09.m4a"
+    },
+    "visit-3194/visit-3194-10": {
+      "sceneId": "visit-3194",
+      "lineId": "visit-3194-10",
+      "en": "I'm starving. Where's lunch?",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.41,
+      "bytes": 6721,
+      "file": "assets/audio/voices/visit-3194/visit-3194-10.m4a"
+    },
+    "visit-3195/visit-3195-01": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-01",
+      "en": "Mind your head, please. Lift in operation.",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 3.8,
+      "bytes": 11554,
+      "file": "assets/audio/voices/visit-3195/visit-3195-01.m4a"
+    },
+    "visit-3195/visit-3195-02": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-02",
+      "en": "Keep behind the barriers, thank you.",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.82,
+      "bytes": 8745,
+      "file": "assets/audio/voices/visit-3195/visit-3195-02.m4a"
+    },
+    "visit-3195/visit-3195-03": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-03",
+      "en": "Right, bring it down slowly.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.27,
+      "bytes": 7518,
+      "file": "assets/audio/voices/visit-3195/visit-3195-03.m4a"
+    },
+    "visit-3195/visit-3195-04": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-04",
+      "en": "Sorry, is this blocked off?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.96,
+      "bytes": 6149,
+      "file": "assets/audio/voices/visit-3195/visit-3195-04.m4a"
+    },
+    "visit-3195/visit-3195-05": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-05",
+      "en": "Yeah, go round the side.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.19,
+      "bytes": 6835,
+      "file": "assets/audio/voices/visit-3195/visit-3195-05.m4a"
+    },
+    "visit-3195/visit-3195-06": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-06",
+      "en": "My shoes are so squeaky on this floor.",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 2.67,
+      "bytes": 7145,
+      "file": "assets/audio/voices/visit-3195/visit-3195-06.m4a"
+    },
+    "visit-3195/visit-3195-07": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-07",
+      "en": "It echoes in here, doesn't it?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.58,
+      "bytes": 5161,
+      "file": "assets/audio/voices/visit-3195/visit-3195-07.m4a"
+    },
+    "visit-3195/visit-3195-08": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-08",
+      "en": "I'm in the atrium. I can see reception.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 3.3,
+      "bytes": 8709,
+      "file": "assets/audio/voices/visit-3195/visit-3195-08.m4a"
+    },
+    "visit-3195/visit-3195-09": {
+      "sceneId": "visit-3195",
+      "lineId": "visit-3195-09",
+      "en": "Morning.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 0.94,
+      "bytes": 2681,
+      "file": "assets/audio/voices/visit-3195/visit-3195-09.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-01": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-01",
+      "en": "Good morning, reception. How can I help?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 3.6,
+      "bytes": 10164,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-01.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-02": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-02",
+      "en": "Hello, can I help you with anything?",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 2.08,
+      "bytes": 6568,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-02.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-03": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-03",
+      "en": "Go up the stairs, then turn left.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 2.34,
+      "bytes": 7328,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-03.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-04": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-04",
+      "en": "Sorry, where's the lift?",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.58,
+      "bytes": 5252,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-04.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-05": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-05",
+      "en": "It's just over there.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.45,
+      "bytes": 4197,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-05.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-06": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-06",
+      "en": "Where?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 0.7,
+      "bytes": 2018,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-06.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-07": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-07",
+      "en": "There. You'll see it.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.48,
+      "bytes": 4921,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-07.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-08": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-08",
+      "en": "Hi, I'm here to see Dr Patel.",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 2.76,
+      "bytes": 9183,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-08.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-09": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-09",
+      "en": "Take a seat. I'll let them know.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.13,
+      "bytes": 6589,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-09.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-10": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-10",
+      "en": "I'm on the mezzanine. Come up.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 2.11,
+      "bytes": 6744,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-10.m4a"
+    },
+    "visit-atrium-lobby/visit-atrium-lobby-11": {
+      "sceneId": "visit-atrium-lobby",
+      "lineId": "visit-atrium-lobby-11",
+      "en": "Have you got a charger I can borrow?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 2.28,
+      "bytes": 7135,
+      "file": "assets/audio/voices/visit-atrium-lobby/visit-atrium-lobby-11.m4a"
+    },
+    "visit-3196/visit-3196-01": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-01",
+      "en": "Please wait for the gate to open.",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 2.4,
+      "bytes": 6679,
+      "file": "assets/audio/voices/visit-3196/visit-3196-01.m4a"
+    },
+    "visit-3196/visit-3196-02": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-02",
+      "en": "Oh, sorry, I'm holding everyone up.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.94,
+      "bytes": 8769,
+      "file": "assets/audio/voices/visit-3196/visit-3196-02.m4a"
+    },
+    "visit-3196/visit-3196-03": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-03",
+      "en": "No rush, you're fine.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.72,
+      "bytes": 5695,
+      "file": "assets/audio/voices/visit-3196/visit-3196-03.m4a"
+    },
+    "visit-3196/visit-3196-04": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-04",
+      "en": "After you.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 0.86,
+      "bytes": 3302,
+      "file": "assets/audio/voices/visit-3196/visit-3196-04.m4a"
+    },
+    "visit-3196/visit-3196-05": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-05",
+      "en": "Sorry, can I just get past?",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.41,
+      "bytes": 7081,
+      "file": "assets/audio/voices/visit-3196/visit-3196-05.m4a"
+    },
+    "visit-3196/visit-3196-06": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-06",
+      "en": "Hold the door!",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.27,
+      "bytes": 3489,
+      "file": "assets/audio/voices/visit-3196/visit-3196-06.m4a"
+    },
+    "visit-3196/visit-3196-07": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-07",
+      "en": "Take your time.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 0.83,
+      "bytes": 3245,
+      "file": "assets/audio/voices/visit-3196/visit-3196-07.m4a"
+    },
+    "visit-3196/visit-3196-08": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-08",
+      "en": "I'm at the gates. Come and meet me.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.67,
+      "bytes": 7502,
+      "file": "assets/audio/voices/visit-3196/visit-3196-08.m4a"
+    },
+    "visit-3196/visit-3196-09": {
+      "sceneId": "visit-3196",
+      "lineId": "visit-3196-09",
+      "en": "It's not working. Try again.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.62,
+      "bytes": 6701,
+      "file": "assets/audio/voices/visit-3196/visit-3196-09.m4a"
+    },
+    "visit-3199/visit-3199-01": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-01",
+      "en": "Hi, what can I get you?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 2.05,
+      "bytes": 6012,
+      "file": "assets/audio/voices/visit-3199/visit-3199-01.m4a"
+    },
+    "visit-3199/visit-3199-02": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-02",
+      "en": "Eat in or take away?",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.22,
+      "bytes": 4251,
+      "file": "assets/audio/voices/visit-3199/visit-3199-02.m4a"
+    },
+    "visit-3199/visit-3199-03": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-03",
+      "en": "Anything else?",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 0.99,
+      "bytes": 3835,
+      "file": "assets/audio/voices/visit-3199/visit-3199-03.m4a"
+    },
+    "visit-3199/visit-3199-04": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-04",
+      "en": "That's three pounds, please.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.51,
+      "bytes": 5026,
+      "file": "assets/audio/voices/visit-3199/visit-3199-04.m4a"
+    },
+    "visit-3199/visit-3199-05": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-05",
+      "en": "Card or cash?",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 0.97,
+      "bytes": 3571,
+      "file": "assets/audio/voices/visit-3199/visit-3199-05.m4a"
+    },
+    "visit-3199/visit-3199-06": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-06",
+      "en": "Do you need a receipt?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.62,
+      "bytes": 4486,
+      "file": "assets/audio/voices/visit-3199/visit-3199-06.m4a"
+    },
+    "visit-3199/visit-3199-07": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-07",
+      "en": "Next, please!",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.24,
+      "bytes": 4332,
+      "file": "assets/audio/voices/visit-3199/visit-3199-07.m4a"
+    },
+    "visit-3199/visit-3199-08": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-08",
+      "en": "No rush. Take your time.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 2.12,
+      "bytes": 6934,
+      "file": "assets/audio/voices/visit-3199/visit-3199-08.m4a"
+    },
+    "visit-3199/visit-3199-09": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-09",
+      "en": "Three pounds. Card or cash?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.05,
+      "bytes": 6374,
+      "file": "assets/audio/voices/visit-3199/visit-3199-09.m4a"
+    },
+    "visit-3199/visit-3199-10": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-10",
+      "en": "Would you like a receipt? Yes or no is fine.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 2.94,
+      "bytes": 8742,
+      "file": "assets/audio/voices/visit-3199/visit-3199-10.m4a"
+    },
+    "visit-3199/visit-3199-11": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-11",
+      "en": "Two lattes, one flat white, one hot chocolate.",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 3.6,
+      "bytes": 10860,
+      "file": "assets/audio/voices/visit-3199/visit-3199-11.m4a"
+    },
+    "visit-3199/visit-3199-12": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-12",
+      "en": "Oat milk latte for Priya?",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.41,
+      "bytes": 4916,
+      "file": "assets/audio/voices/visit-3199/visit-3199-12.m4a"
+    },
+    "visit-3199/visit-3199-13": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-13",
+      "en": "Order for table four!",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 1.35,
+      "bytes": 4833,
+      "file": "assets/audio/voices/visit-3199/visit-3199-13.m4a"
+    },
+    "visit-3199/visit-3199-14": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-14",
+      "en": "Can I get a toastie and a tea?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.51,
+      "bytes": 5033,
+      "file": "assets/audio/voices/visit-3199/visit-3199-14.m4a"
+    },
+    "visit-3199/visit-3199-15": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-15",
+      "en": "Sure. That's four fifty.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.77,
+      "bytes": 5691,
+      "file": "assets/audio/voices/visit-3199/visit-3199-15.m4a"
+    },
+    "visit-3199/visit-3199-16": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-16",
+      "en": "Sorry, are you in the queue?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.9,
+      "bytes": 5494,
+      "file": "assets/audio/voices/visit-3199/visit-3199-16.m4a"
+    },
+    "visit-3199/visit-3199-17": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-17",
+      "en": "Can I pay by card?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.28,
+      "bytes": 4370,
+      "file": "assets/audio/voices/visit-3199/visit-3199-17.m4a"
+    },
+    "visit-3199/visit-3199-18": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-18",
+      "en": "Yeah, tap here.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 1.36,
+      "bytes": 4903,
+      "file": "assets/audio/voices/visit-3199/visit-3199-18.m4a"
+    },
+    "visit-3199/visit-3199-19": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-19",
+      "en": "Have you got any veggie options?",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.31,
+      "bytes": 6034,
+      "file": "assets/audio/voices/visit-3199/visit-3199-19.m4a"
+    },
+    "visit-3199/visit-3199-20": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-20",
+      "en": "I'll grab us a table.",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.75,
+      "bytes": 4801,
+      "file": "assets/audio/voices/visit-3199/visit-3199-20.m4a"
+    },
+    "visit-3199/visit-3199-21": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-21",
+      "en": "Sorry, I didn't catch that.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.74,
+      "bytes": 5684,
+      "file": "assets/audio/voices/visit-3199/visit-3199-21.m4a"
+    },
+    "visit-3199/visit-3199-22": {
+      "sceneId": "visit-3199",
+      "lineId": "visit-3199-22",
+      "en": "Is this seat taken?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.5,
+      "bytes": 4110,
+      "file": "assets/audio/voices/visit-3199/visit-3199-22.m4a"
+    },
+    "visit-3200/visit-3200-01": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-01",
+      "en": "What would you like?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.42,
+      "bytes": 3573,
+      "file": "assets/audio/voices/visit-3200/visit-3200-01.m4a"
+    },
+    "visit-3200/visit-3200-02": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-02",
+      "en": "Rice or chips?",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.03,
+      "bytes": 3722,
+      "file": "assets/audio/voices/visit-3200/visit-3200-02.m4a"
+    },
+    "visit-3200/visit-3200-03": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-03",
+      "en": "Hot or mild?",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 0.89,
+      "bytes": 3579,
+      "file": "assets/audio/voices/visit-3200/visit-3200-03.m4a"
+    },
+    "visit-3200/visit-3200-04": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-04",
+      "en": "Mind the plate, it's hot.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.54,
+      "bytes": 5238,
+      "file": "assets/audio/voices/visit-3200/visit-3200-04.m4a"
+    },
+    "visit-3200/visit-3200-05": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-05",
+      "en": "That's six pounds fifty.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.52,
+      "bytes": 5040,
+      "file": "assets/audio/voices/visit-3200/visit-3200-05.m4a"
+    },
+    "visit-3200/visit-3200-06": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-06",
+      "en": "Do you need a receipt?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.62,
+      "bytes": 4486,
+      "file": "assets/audio/voices/visit-3200/visit-3200-06.m4a"
+    },
+    "visit-3200/visit-3200-07": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-07",
+      "en": "Rice or chips? Rice is fine.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 2.46,
+      "bytes": 7598,
+      "file": "assets/audio/voices/visit-3200/visit-3200-07.m4a"
+    },
+    "visit-3200/visit-3200-08": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-08",
+      "en": "Two portions, going out!",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.26,
+      "bytes": 7016,
+      "file": "assets/audio/voices/visit-3200/visit-3200-08.m4a"
+    },
+    "visit-3200/visit-3200-09": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-09",
+      "en": "Behind! Hot!",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.86,
+      "bytes": 6004,
+      "file": "assets/audio/voices/visit-3200/visit-3200-09.m4a"
+    },
+    "visit-3200/visit-3200-10": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-10",
+      "en": "Trays are over there.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.1,
+      "bytes": 3933,
+      "file": "assets/audio/voices/visit-3200/visit-3200-10.m4a"
+    },
+    "visit-3200/visit-3200-11": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-11",
+      "en": "Can I have extra sauce?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.69,
+      "bytes": 5490,
+      "file": "assets/audio/voices/visit-3200/visit-3200-11.m4a"
+    },
+    "visit-3200/visit-3200-12": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-12",
+      "en": "Is that gluten-free?",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.63,
+      "bytes": 4355,
+      "file": "assets/audio/voices/visit-3200/visit-3200-12.m4a"
+    },
+    "visit-3200/visit-3200-13": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-13",
+      "en": "Let me check for you.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 1.38,
+      "bytes": 4902,
+      "file": "assets/audio/voices/visit-3200/visit-3200-13.m4a"
+    },
+    "visit-3200/visit-3200-14": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-14",
+      "en": "I'm so hungry.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.09,
+      "bytes": 3946,
+      "file": "assets/audio/voices/visit-3200/visit-3200-14.m4a"
+    },
+    "visit-3200/visit-3200-15": {
+      "sceneId": "visit-3200",
+      "lineId": "visit-3200-15",
+      "en": "Next, please!",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.32,
+      "bytes": 4480,
+      "file": "assets/audio/voices/visit-3200/visit-3200-15.m4a"
+    },
+    "visit-3201/visit-3201-01": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-01",
+      "en": "Did you finish the problem set?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.06,
+      "bytes": 5753,
+      "file": "assets/audio/voices/visit-3201/visit-3201-01.m4a"
+    },
+    "visit-3201/visit-3201-02": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-02",
+      "en": "I can't believe it's already week eight.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.62,
+      "bytes": 6821,
+      "file": "assets/audio/voices/visit-3201/visit-3201-02.m4a"
+    },
+    "visit-3201/visit-3201-03": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-03",
+      "en": "Pass the salt?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 0.95,
+      "bytes": 3619,
+      "file": "assets/audio/voices/visit-3201/visit-3201-03.m4a"
+    },
+    "visit-3201/visit-3201-04": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-04",
+      "en": "Can I sit here?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.15,
+      "bytes": 4074,
+      "file": "assets/audio/voices/visit-3201/visit-3201-04.m4a"
+    },
+    "visit-3201/visit-3201-05": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-05",
+      "en": "Yeah, go for it.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.61,
+      "bytes": 5215,
+      "file": "assets/audio/voices/visit-3201/visit-3201-05.m4a"
+    },
+    "visit-3201/visit-3201-06": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-06",
+      "en": "Are you going to the talk at three?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 2.27,
+      "bytes": 6057,
+      "file": "assets/audio/voices/visit-3201/visit-3201-06.m4a"
+    },
+    "visit-3201/visit-3201-07": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-07",
+      "en": "Ha ha, stop it!",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 0.99,
+      "bytes": 3778,
+      "file": "assets/audio/voices/visit-3201/visit-3201-07.m4a"
+    },
+    "visit-3201/visit-3201-08": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-08",
+      "en": "Mind your bag, please.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.09,
+      "bytes": 5963,
+      "file": "assets/audio/voices/visit-3201/visit-3201-08.m4a"
+    },
+    "visit-3201/visit-3201-09": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-09",
+      "en": "Where did you get that?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.58,
+      "bytes": 4455,
+      "file": "assets/audio/voices/visit-3201/visit-3201-09.m4a"
+    },
+    "visit-3201/visit-3201-10": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-10",
+      "en": "The counter by the window.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.47,
+      "bytes": 5094,
+      "file": "assets/audio/voices/visit-3201/visit-3201-10.m4a"
+    },
+    "visit-3201/visit-3201-11": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-11",
+      "en": "Let's find a bigger table.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.72,
+      "bytes": 5424,
+      "file": "assets/audio/voices/visit-3201/visit-3201-11.m4a"
+    },
+    "visit-3201/visit-3201-12": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-12",
+      "en": "Please put your trays on the trolley. Thank you.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 2.66,
+      "bytes": 8035,
+      "file": "assets/audio/voices/visit-3201/visit-3201-12.m4a"
+    },
+    "visit-3201/visit-3201-13": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-13",
+      "en": "Wait, which deadline is it?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 2.07,
+      "bytes": 5852,
+      "file": "assets/audio/voices/visit-3201/visit-3201-13.m4a"
+    },
+    "visit-3201/visit-3201-14": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-14",
+      "en": "Shh, I'm on a call.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.11,
+      "bytes": 3927,
+      "file": "assets/audio/voices/visit-3201/visit-3201-14.m4a"
+    },
+    "visit-3201/visit-3201-15": {
+      "sceneId": "visit-3201",
+      "lineId": "visit-3201-15",
+      "en": "Cheers.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 0.84,
+      "bytes": 2271,
+      "file": "assets/audio/voices/visit-3201/visit-3201-15.m4a"
+    },
+    "visit-3202/visit-3202-01": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-01",
+      "en": "Hey! Come and sit with us!",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.45,
+      "bytes": 6600,
+      "file": "assets/audio/voices/visit-3202/visit-3202-01.m4a"
+    },
+    "visit-3202/visit-3202-02": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-02",
+      "en": "No worries, maybe next time.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.59,
+      "bytes": 7636,
+      "file": "assets/audio/voices/visit-3202/visit-3202-02.m4a"
+    },
+    "visit-3202/visit-3202-03": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-03",
+      "en": "You alright?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 0.85,
+      "bytes": 3285,
+      "file": "assets/audio/voices/visit-3202/visit-3202-03.m4a"
+    },
+    "visit-3202/visit-3202-04": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-04",
+      "en": "Is anyone using this plug?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.73,
+      "bytes": 5693,
+      "file": "assets/audio/voices/visit-3202/visit-3202-04.m4a"
+    },
+    "visit-3202/visit-3202-05": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-05",
+      "en": "I've got a group meeting at four.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.2,
+      "bytes": 5927,
+      "file": "assets/audio/voices/visit-3202/visit-3202-05.m4a"
+    },
+    "visit-3202/visit-3202-06": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-06",
+      "en": "Can you proofread this for me?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.94,
+      "bytes": 4985,
+      "file": "assets/audio/voices/visit-3202/visit-3202-06.m4a"
+    },
+    "visit-3202/visit-3202-07": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-07",
+      "en": "Don't forget to recycle.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.49,
+      "bytes": 5019,
+      "file": "assets/audio/voices/visit-3202/visit-3202-07.m4a"
+    },
+    "visit-3202/visit-3202-08": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-08",
+      "en": "I'm so tired. Is it Friday yet?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.78,
+      "bytes": 7332,
+      "file": "assets/audio/voices/visit-3202/visit-3202-08.m4a"
+    },
+    "visit-3202/visit-3202-09": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-09",
+      "en": "Sorry, I'm just taking this call.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.6,
+      "bytes": 8082,
+      "file": "assets/audio/voices/visit-3202/visit-3202-09.m4a"
+    },
+    "visit-3202/visit-3202-10": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-10",
+      "en": "Cheers, mate.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.04,
+      "bytes": 3821,
+      "file": "assets/audio/voices/visit-3202/visit-3202-10.m4a"
+    },
+    "visit-3202/visit-3202-11": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-11",
+      "en": "No problem.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 0.89,
+      "bytes": 3367,
+      "file": "assets/audio/voices/visit-3202/visit-3202-11.m4a"
+    },
+    "visit-3202/visit-3202-12": {
+      "sceneId": "visit-3202",
+      "lineId": "visit-3202-12",
+      "en": "Shall we study together?",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.71,
+      "bytes": 4818,
+      "file": "assets/audio/voices/visit-3202/visit-3202-12.m4a"
+    },
+    "visit-3203/visit-3203-01": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-01",
+      "en": "Which locker was mine?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.63,
+      "bytes": 4226,
+      "file": "assets/audio/voices/visit-3203/visit-3203-01.m4a"
+    },
+    "visit-3203/visit-3203-02": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-02",
+      "en": "Twenty-three.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.25,
+      "bytes": 3591,
+      "file": "assets/audio/voices/visit-3203/visit-3203-02.m4a"
+    },
+    "visit-3203/visit-3203-03": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-03",
+      "en": "Ugh, it's stuck.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.34,
+      "bytes": 4621,
+      "file": "assets/audio/voices/visit-3203/visit-3203-03.m4a"
+    },
+    "visit-3203/visit-3203-04": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-04",
+      "en": "Sorry! Didn't see you there.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.93,
+      "bytes": 6205,
+      "file": "assets/audio/voices/visit-3203/visit-3203-04.m4a"
+    },
+    "visit-3203/visit-3203-05": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-05",
+      "en": "Wait for me!",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.1,
+      "bytes": 3063,
+      "file": "assets/audio/voices/visit-3203/visit-3203-05.m4a"
+    },
+    "visit-3203/visit-3203-06": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-06",
+      "en": "Have you got the room number?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.81,
+      "bytes": 4671,
+      "file": "assets/audio/voices/visit-3203/visit-3203-06.m4a"
+    },
+    "visit-3203/visit-3203-07": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-07",
+      "en": "It's on the timetable.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.07,
+      "bytes": 4025,
+      "file": "assets/audio/voices/visit-3203/visit-3203-07.m4a"
+    },
+    "visit-3203/visit-3203-08": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-08",
+      "en": "Quick, we're late.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.38,
+      "bytes": 4419,
+      "file": "assets/audio/voices/visit-3203/visit-3203-08.m4a"
+    },
+    "visit-3203/visit-3203-09": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-09",
+      "en": "Excuse me, please keep the corridor clear.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.48,
+      "bytes": 7606,
+      "file": "assets/audio/voices/visit-3203/visit-3203-09.m4a"
+    },
+    "visit-3203/visit-3203-10": {
+      "sceneId": "visit-3203",
+      "lineId": "visit-3203-10",
+      "en": "Yeah, I'll text you when I'm out.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 2.32,
+      "bytes": 7178,
+      "file": "assets/audio/voices/visit-3203/visit-3203-10.m4a"
+    },
+    "visit-3204/visit-3204-01": {
+      "sceneId": "visit-3204",
+      "lineId": "visit-3204-01",
+      "en": "Is anyone sitting here?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.75,
+      "bytes": 4757,
+      "file": "assets/audio/voices/visit-3204/visit-3204-01.m4a"
+    },
+    "visit-3204/visit-3204-02": {
+      "sceneId": "visit-3204",
+      "lineId": "visit-3204-02",
+      "en": "Shh, I'm trying to concentrate.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 3.3,
+      "bytes": 9630,
+      "file": "assets/audio/voices/visit-3204/visit-3204-02.m4a"
+    },
+    "visit-3204/visit-3204-03": {
+      "sceneId": "visit-3204",
+      "lineId": "visit-3204-03",
+      "en": "Sorry, can I borrow a pen?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.96,
+      "bytes": 6228,
+      "file": "assets/audio/voices/visit-3204/visit-3204-03.m4a"
+    },
+    "visit-3204/visit-3204-04": {
+      "sceneId": "visit-3204",
+      "lineId": "visit-3204-04",
+      "en": "Do you want to go over chapter three?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 2.39,
+      "bytes": 7359,
+      "file": "assets/audio/voices/visit-3204/visit-3204-04.m4a"
+    },
+    "visit-3204/visit-3204-05": {
+      "sceneId": "visit-3204",
+      "lineId": "visit-3204-05",
+      "en": "I'll call you back in ten.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.14,
+      "bytes": 5641,
+      "file": "assets/audio/voices/visit-3204/visit-3204-05.m4a"
+    },
+    "visit-3204/visit-3204-06": {
+      "sceneId": "visit-3204",
+      "lineId": "visit-3204-06",
+      "en": "Sorry, sorry.",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.48,
+      "bytes": 4300,
+      "file": "assets/audio/voices/visit-3204/visit-3204-06.m4a"
+    },
+    "visit-3204/visit-3204-07": {
+      "sceneId": "visit-3204",
+      "lineId": "visit-3204-07",
+      "en": "Thanks.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 0.44,
+      "bytes": 2327,
+      "file": "assets/audio/voices/visit-3204/visit-3204-07.m4a"
+    },
+    "visit-3204/visit-3204-08": {
+      "sceneId": "visit-3204",
+      "lineId": "visit-3204-08",
+      "en": "Almost done.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.42,
+      "bytes": 4227,
+      "file": "assets/audio/voices/visit-3204/visit-3204-08.m4a"
+    },
+    "visit-3205/visit-3205-01": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-01",
+      "en": "The Wi-Fi's down again.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.88,
+      "bytes": 5100,
+      "file": "assets/audio/voices/visit-3205/visit-3205-01.m4a"
+    },
+    "visit-3205/visit-3205-02": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-02",
+      "en": "Try eduroam instead.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.88,
+      "bytes": 5179,
+      "file": "assets/audio/voices/visit-3205/visit-3205-02.m4a"
+    },
+    "visit-3205/visit-3205-03": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-03",
+      "en": "Have you tried turning it off and on again?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 2.51,
+      "bytes": 7705,
+      "file": "assets/audio/voices/visit-3205/visit-3205-03.m4a"
+    },
+    "visit-3205/visit-3205-04": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-04",
+      "en": "Want me to come with you to the IT desk?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.12,
+      "bytes": 6752,
+      "file": "assets/audio/voices/visit-3205/visit-3205-04.m4a"
+    },
+    "visit-3205/visit-3205-05": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-05",
+      "en": "I've been waiting for it to load for ages.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.78,
+      "bytes": 7435,
+      "file": "assets/audio/voices/visit-3205/visit-3205-05.m4a"
+    },
+    "visit-3205/visit-3205-06": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-06",
+      "en": "Can I charge my phone here?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.99,
+      "bytes": 5061,
+      "file": "assets/audio/voices/visit-3205/visit-3205-06.m4a"
+    },
+    "visit-3205/visit-3205-07": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-07",
+      "en": "The group chat's blowing up.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.51,
+      "bytes": 5021,
+      "file": "assets/audio/voices/visit-3205/visit-3205-07.m4a"
+    },
+    "visit-3205/visit-3205-08": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-08",
+      "en": "Yeah, I'm in the study area. Can you hear me?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 3.4,
+      "bytes": 8970,
+      "file": "assets/audio/voices/visit-3205/visit-3205-08.m4a"
+    },
+    "visit-3205/visit-3205-09": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-09",
+      "en": "If you're stuck, the IT desk is on level two.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.55,
+      "bytes": 7492,
+      "file": "assets/audio/voices/visit-3205/visit-3205-09.m4a"
+    },
+    "visit-3205/visit-3205-10": {
+      "sceneId": "visit-3205",
+      "lineId": "visit-3205-10",
+      "en": "Is this seat free?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.04,
+      "bytes": 3874,
+      "file": "assets/audio/voices/visit-3205/visit-3205-10.m4a"
+    },
+    "visit-3208/visit-3208-01": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-01",
+      "en": "Wait, wait, let me finish — and then he…",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.78,
+      "bytes": 8995,
+      "file": "assets/audio/voices/visit-3208/visit-3208-01.m4a"
+    },
+    "visit-3208/visit-3208-02": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-02",
+      "en": "Sorry, can I get through?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.95,
+      "bytes": 5610,
+      "file": "assets/audio/voices/visit-3208/visit-3208-02.m4a"
+    },
+    "visit-3208/visit-3208-03": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-03",
+      "en": "Oh, sorry! Go ahead.",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.92,
+      "bytes": 6199,
+      "file": "assets/audio/voices/visit-3208/visit-3208-03.m4a"
+    },
+    "visit-3208/visit-3208-04": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-04",
+      "en": "Did you see that poster for the society thing?",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 2.87,
+      "bytes": 8580,
+      "file": "assets/audio/voices/visit-3208/visit-3208-04.m4a"
+    },
+    "visit-3208/visit-3208-05": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-05",
+      "en": "I'm thinking of joining.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.77,
+      "bytes": 4804,
+      "file": "assets/audio/voices/visit-3208/visit-3208-05.m4a"
+    },
+    "visit-3208/visit-3208-06": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-06",
+      "en": "Hey, are you going to the two o'clock? Want to walk together?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 4.5,
+      "bytes": 12796,
+      "file": "assets/audio/voices/visit-3208/visit-3208-06.m4a"
+    },
+    "visit-3208/visit-3208-07": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-07",
+      "en": "No worries, see you there.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.54,
+      "bytes": 5087,
+      "file": "assets/audio/voices/visit-3208/visit-3208-07.m4a"
+    },
+    "visit-3208/visit-3208-08": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-08",
+      "en": "Excuse me. Sorry.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.06,
+      "bytes": 5131,
+      "file": "assets/audio/voices/visit-3208/visit-3208-08.m4a"
+    },
+    "visit-3208/visit-3208-09": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-09",
+      "en": "Mind the door!",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.32,
+      "bytes": 3596,
+      "file": "assets/audio/voices/visit-3208/visit-3208-09.m4a"
+    },
+    "visit-3208/visit-3208-10": {
+      "sceneId": "visit-3208",
+      "lineId": "visit-3208-10",
+      "en": "Is this the right way?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.14,
+      "bytes": 4130,
+      "file": "assets/audio/voices/visit-3208/visit-3208-10.m4a"
+    },
+    "visit-3210/visit-3210-01": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-01",
+      "en": "Right, let's get started. Can everyone settle down, please?",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 4.6,
+      "bytes": 13073,
+      "file": "assets/audio/voices/visit-3210/visit-3210-01.m4a"
+    },
+    "visit-3210/visit-3210-02": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-02",
+      "en": "Can you hear me at the back?",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 1.97,
+      "bytes": 5388,
+      "file": "assets/audio/voices/visit-3210/visit-3210-02.m4a"
+    },
+    "visit-3210/visit-3210-03": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-03",
+      "en": "Today we'll look at three key ideas.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 2,
+      "bytes": 6233,
+      "file": "assets/audio/voices/visit-3210/visit-3210-03.m4a"
+    },
+    "visit-3210/visit-3210-04": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-04",
+      "en": "Any questions so far?",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 1.44,
+      "bytes": 5012,
+      "file": "assets/audio/voices/visit-3210/visit-3210-04.m4a"
+    },
+    "visit-3210/visit-3210-05": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-05",
+      "en": "Good question.",
+      "voice": "uk_f_shelley",
+      "systemVoice": "Shelley (English (UK))",
+      "durationSec": 1.48,
+      "bytes": 3729,
+      "file": "assets/audio/voices/visit-3210/visit-3210-05.m4a"
+    },
+    "visit-3210/visit-3210-06": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-06",
+      "en": "Is this on the exam?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.67,
+      "bytes": 4481,
+      "file": "assets/audio/voices/visit-3210/visit-3210-06.m4a"
+    },
+    "visit-3210/visit-3210-07": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-07",
+      "en": "Did you get that last slide?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.45,
+      "bytes": 4811,
+      "file": "assets/audio/voices/visit-3210/visit-3210-07.m4a"
+    },
+    "visit-3210/visit-3210-08": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-08",
+      "en": "Can you send me the notes?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.92,
+      "bytes": 5142,
+      "file": "assets/audio/voices/visit-3210/visit-3210-08.m4a"
+    },
+    "visit-3210/visit-3210-09": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-09",
+      "en": "Sorry.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 0.89,
+      "bytes": 2495,
+      "file": "assets/audio/voices/visit-3210/visit-3210-09.m4a"
+    },
+    "visit-3210/visit-3210-10": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-10",
+      "en": "If you need to step out, just go. No need to ask.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 3.6,
+      "bytes": 10483,
+      "file": "assets/audio/voices/visit-3210/visit-3210-10.m4a"
+    },
+    "visit-3210/visit-3210-11": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-11",
+      "en": "I need the loo.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 0.98,
+      "bytes": 3593,
+      "file": "assets/audio/voices/visit-3210/visit-3210-11.m4a"
+    },
+    "visit-3210/visit-3210-12": {
+      "sceneId": "visit-3210",
+      "lineId": "visit-3210-12",
+      "en": "Just go, it's fine.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.99,
+      "bytes": 5951,
+      "file": "assets/audio/voices/visit-3210/visit-3210-12.m4a"
+    },
+    "visit-3188/visit-3188-01": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-01",
+      "en": "Right, in your groups, discuss question two.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 3.2,
+      "bytes": 9563,
+      "file": "assets/audio/voices/visit-3188/visit-3188-01.m4a"
+    },
+    "visit-3188/visit-3188-02": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-02",
+      "en": "I think the main point is…",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.69,
+      "bytes": 5242,
+      "file": "assets/audio/voices/visit-3188/visit-3188-02.m4a"
+    },
+    "visit-3188/visit-3188-03": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-03",
+      "en": "But what about the second study?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.97,
+      "bytes": 6293,
+      "file": "assets/audio/voices/visit-3188/visit-3188-03.m4a"
+    },
+    "visit-3188/visit-3188-04": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-04",
+      "en": "Exactly, that's what I meant.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 2.1,
+      "bytes": 6573,
+      "file": "assets/audio/voices/visit-3188/visit-3188-04.m4a"
+    },
+    "visit-3188/visit-3188-05": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-05",
+      "en": "Sorry, go on.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.56,
+      "bytes": 4887,
+      "file": "assets/audio/voices/visit-3188/visit-3188-05.m4a"
+    },
+    "visit-3188/visit-3188-06": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-06",
+      "en": "Can I just add something?",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.88,
+      "bytes": 5209,
+      "file": "assets/audio/voices/visit-3188/visit-3188-06.m4a"
+    },
+    "visit-3188/visit-3188-07": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-07",
+      "en": "Does anyone want to start?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.44,
+      "bytes": 4852,
+      "file": "assets/audio/voices/visit-3188/visit-3188-07.m4a"
+    },
+    "visit-3188/visit-3188-08": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-08",
+      "en": "Hmm, I disagree a little.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.05,
+      "bytes": 6418,
+      "file": "assets/audio/voices/visit-3188/visit-3188-08.m4a"
+    },
+    "visit-3188/visit-3188-09": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-09",
+      "en": "Sorry, I didn't catch that. Could you repeat?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 3.6,
+      "bytes": 10630,
+      "file": "assets/audio/voices/visit-3188/visit-3188-09.m4a"
+    },
+    "visit-3188/visit-3188-10": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-10",
+      "en": "Who's taking notes?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.23,
+      "bytes": 4394,
+      "file": "assets/audio/voices/visit-3188/visit-3188-10.m4a"
+    },
+    "visit-3188/visit-3188-11": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-11",
+      "en": "Mm-hm. Right.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.53,
+      "bytes": 5040,
+      "file": "assets/audio/voices/visit-3188/visit-3188-11.m4a"
+    },
+    "visit-3188/visit-3188-12": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-12",
+      "en": "We're going round in circles.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.07,
+      "bytes": 5641,
+      "file": "assets/audio/voices/visit-3188/visit-3188-12.m4a"
+    },
+    "visit-3188/visit-3188-13": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-13",
+      "en": "Time check — five minutes left.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 2.25,
+      "bytes": 6967,
+      "file": "assets/audio/voices/visit-3188/visit-3188-13.m4a"
+    },
+    "visit-3188/visit-3188-14": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-14",
+      "en": "Ha ha, fair enough.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.31,
+      "bytes": 4547,
+      "file": "assets/audio/voices/visit-3188/visit-3188-14.m4a"
+    },
+    "visit-3188/visit-3188-15": {
+      "sceneId": "visit-3188",
+      "lineId": "visit-3188-15",
+      "en": "Take a minute to think. Write ideas in the chat too.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 2.97,
+      "bytes": 8910,
+      "file": "assets/audio/voices/visit-3188/visit-3188-15.m4a"
+    },
+    "visit-3206/visit-3206-01": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-01",
+      "en": "Careful, the stairs are busy.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.15,
+      "bytes": 6326,
+      "file": "assets/audio/voices/visit-3206/visit-3206-01.m4a"
+    },
+    "visit-3206/visit-3206-02": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-02",
+      "en": "The lecture ran over again.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.06,
+      "bytes": 5573,
+      "file": "assets/audio/voices/visit-3206/visit-3206-02.m4a"
+    },
+    "visit-3206/visit-3206-03": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-03",
+      "en": "Is there a match on tonight?",
+      "voice": "in_m_rishi",
+      "systemVoice": "Rishi",
+      "durationSec": 1.57,
+      "bytes": 5242,
+      "file": "assets/audio/voices/visit-3206/visit-3206-03.m4a"
+    },
+    "visit-3206/visit-3206-04": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-04",
+      "en": "Yeah, it'll be rammed.",
+      "voice": "za_f_tessa",
+      "systemVoice": "Tessa",
+      "durationSec": 1.72,
+      "bytes": 5578,
+      "file": "assets/audio/voices/visit-3206/visit-3206-04.m4a"
+    },
+    "visit-3206/visit-3206-05": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-05",
+      "en": "Shall we wait it out?",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 1.55,
+      "bytes": 4293,
+      "file": "assets/audio/voices/visit-3206/visit-3206-05.m4a"
+    },
+    "visit-3206/visit-3206-06": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-06",
+      "en": "Hold the handrail.",
+      "voice": "uk_f_sandy",
+      "systemVoice": "Sandy (English (UK))",
+      "durationSec": 1.59,
+      "bytes": 4340,
+      "file": "assets/audio/voices/visit-3206/visit-3206-06.m4a"
+    },
+    "visit-3206/visit-3206-07": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-07",
+      "en": "I'm going to grab a drink before the train.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.35,
+      "bytes": 7269,
+      "file": "assets/audio/voices/visit-3206/visit-3206-07.m4a"
+    },
+    "visit-3206/visit-3206-08": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-08",
+      "en": "Please hold the handrail.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 1.41,
+      "bytes": 4951,
+      "file": "assets/audio/voices/visit-3206/visit-3206-08.m4a"
+    },
+    "visit-3206/visit-3206-09": {
+      "sceneId": "visit-3206",
+      "lineId": "visit-3206-09",
+      "en": "Sorry, can I squeeze past?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.27,
+      "bytes": 7246,
+      "file": "assets/audio/voices/visit-3206/visit-3206-09.m4a"
+    },
+    "visit-3207/visit-3207-01": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-01",
+      "en": "Come on, we'll miss kick-off!",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 2.26,
+      "bytes": 7394,
+      "file": "assets/audio/voices/visit-3207/visit-3207-01.m4a"
+    },
+    "visit-3207/visit-3207-02": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-02",
+      "en": "Evening. Busy out there tonight.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.97,
+      "bytes": 6250,
+      "file": "assets/audio/voices/visit-3207/visit-3207-02.m4a"
+    },
+    "visit-3207/visit-3207-03": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-03",
+      "en": "You can wait inside if you'd like.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 1.84,
+      "bytes": 6030,
+      "file": "assets/audio/voices/visit-3207/visit-3207-03.m4a"
+    },
+    "visit-3207/visit-3207-04": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-04",
+      "en": "Have you got the tickets?",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.37,
+      "bytes": 4613,
+      "file": "assets/audio/voices/visit-3207/visit-3207-04.m4a"
+    },
+    "visit-3207/visit-3207-05": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-05",
+      "en": "It's freezing out there.",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 1.16,
+      "bytes": 4225,
+      "file": "assets/audio/voices/visit-3207/visit-3207-05.m4a"
+    },
+    "visit-3207/visit-3207-06": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-06",
+      "en": "We're just leaving now. See you at the ground.",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 3.5,
+      "bytes": 9404,
+      "file": "assets/audio/voices/visit-3207/visit-3207-06.m4a"
+    },
+    "visit-3207/visit-3207-07": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-07",
+      "en": "Do you want to wait until it quietens down?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.43,
+      "bytes": 7566,
+      "file": "assets/audio/voices/visit-3207/visit-3207-07.m4a"
+    },
+    "visit-3207/visit-3207-08": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-08",
+      "en": "Want to wait here for a bit?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.42,
+      "bytes": 4914,
+      "file": "assets/audio/voices/visit-3207/visit-3207-08.m4a"
+    },
+    "visit-3207/visit-3207-09": {
+      "sceneId": "visit-3207",
+      "lineId": "visit-3207-09",
+      "en": "Door's open. Go ahead.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 1.71,
+      "bytes": 5631,
+      "file": "assets/audio/voices/visit-3207/visit-3207-09.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-01": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-01",
+      "en": "Keep to the left for the station, please.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 2.4,
+      "bytes": 7392,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-01.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-02": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-02",
+      "en": "What a match! Crowd is huge tonight.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 3.2,
+      "bytes": 8708,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-02.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-03": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-03",
+      "en": "Wait up, stay together by the bridge!",
+      "voice": "uk_m_grandpa",
+      "systemVoice": "Grandpa (English (UK))",
+      "durationSec": 2.89,
+      "bytes": 8524,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-03.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-04": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-04",
+      "en": "Right behind you!",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.01,
+      "bytes": 3689,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-04.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-05": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-05",
+      "en": "So many people walking towards us.",
+      "voice": "uk_m_reed",
+      "systemVoice": "Reed (English (UK))",
+      "durationSec": 2.67,
+      "bytes": 7326,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-05.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-06": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-06",
+      "en": "Excuse me, sorry, coming through!",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 2.83,
+      "bytes": 9387,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-06.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-07": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-07",
+      "en": "Dad, can we get chips on the way?",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 2.47,
+      "bytes": 6834,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-07.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-08": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-08",
+      "en": "Hold my hand first, it is busy.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 2.32,
+      "bytes": 7220,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-08.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-09": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-09",
+      "en": "We are by the Aquatics Centre now.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 2.6,
+      "bytes": 7195,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-09.m4a"
+    },
+    "aquatics-matchday/aquatics-matchday-10": {
+      "sceneId": "aquatics-matchday",
+      "lineId": "aquatics-matchday-10",
+      "en": "Want to pause by the planters for a minute?",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.3,
+      "bytes": 7241,
+      "file": "assets/audio/voices/aquatics-matchday/aquatics-matchday-10.m4a"
+    },
+    "westfield/westfield-01": {
+      "sceneId": "westfield",
+      "lineId": "westfield-01",
+      "en": "Please stop here for a moment.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 1.67,
+      "bytes": 5440,
+      "file": "assets/audio/voices/westfield/westfield-01.m4a"
+    },
+    "westfield/westfield-02": {
+      "sceneId": "westfield",
+      "lineId": "westfield-02",
+      "en": "Thank you. You can go now, slowly please.",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 3.9,
+      "bytes": 11739,
+      "file": "assets/audio/voices/westfield/westfield-02.m4a"
+    },
+    "westfield/westfield-03": {
+      "sceneId": "westfield",
+      "lineId": "westfield-03",
+      "en": "Please follow the stewards' directions.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 2.24,
+      "bytes": 6908,
+      "file": "assets/audio/voices/westfield/westfield-03.m4a"
+    },
+    "westfield/westfield-04": {
+      "sceneId": "westfield",
+      "lineId": "westfield-04",
+      "en": "Keep moving, please.",
+      "voice": "uk_m_daniel",
+      "systemVoice": "Daniel",
+      "durationSec": 1.51,
+      "bytes": 5123,
+      "file": "assets/audio/voices/westfield/westfield-04.m4a"
+    },
+    "westfield/westfield-05": {
+      "sceneId": "westfield",
+      "lineId": "westfield-05",
+      "en": "You alright there? Station's just ahead.",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 3.3,
+      "bytes": 8841,
+      "file": "assets/audio/voices/westfield/westfield-05.m4a"
+    },
+    "westfield/westfield-06": {
+      "sceneId": "westfield",
+      "lineId": "westfield-06",
+      "en": "Station. Straight ahead.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.85,
+      "bytes": 5918,
+      "file": "assets/audio/voices/westfield/westfield-06.m4a"
+    },
+    "westfield/westfield-07": {
+      "sceneId": "westfield",
+      "lineId": "westfield-07",
+      "en": "Come on, we'll be late!",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.86,
+      "bytes": 5654,
+      "file": "assets/audio/voices/westfield/westfield-07.m4a"
+    },
+    "westfield/westfield-08": {
+      "sceneId": "westfield",
+      "lineId": "westfield-08",
+      "en": "Where's Dan? Has anyone seen Dan?",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 3.1,
+      "bytes": 9281,
+      "file": "assets/audio/voices/westfield/westfield-08.m4a"
+    },
+    "westfield/westfield-09": {
+      "sceneId": "westfield",
+      "lineId": "westfield-09",
+      "en": "Mum, I can't see!",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.79,
+      "bytes": 4973,
+      "file": "assets/audio/voices/westfield/westfield-09.m4a"
+    },
+    "westfield/westfield-10": {
+      "sceneId": "westfield",
+      "lineId": "westfield-10",
+      "en": "Hold my hand, okay?",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 2.38,
+      "bytes": 7306,
+      "file": "assets/audio/voices/westfield/westfield-10.m4a"
+    },
+    "westfield/westfield-11": {
+      "sceneId": "westfield",
+      "lineId": "westfield-11",
+      "en": "Excuse me, sorry, excuse me!",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 2.5,
+      "bytes": 7730,
+      "file": "assets/audio/voices/westfield/westfield-11.m4a"
+    },
+    "westfield/westfield-12": {
+      "sceneId": "westfield",
+      "lineId": "westfield-12",
+      "en": "Don't push!",
+      "voice": "au_f_karen",
+      "systemVoice": "Karen",
+      "durationSec": 0.71,
+      "bytes": 3002,
+      "file": "assets/audio/voices/westfield/westfield-12.m4a"
+    },
+    "westfield/westfield-13": {
+      "sceneId": "westfield",
+      "lineId": "westfield-13",
+      "en": "Is that the station?",
+      "voice": "uk_m_eddy",
+      "systemVoice": "Eddy (English (UK))",
+      "durationSec": 1.53,
+      "bytes": 3932,
+      "file": "assets/audio/voices/westfield/westfield-13.m4a"
+    },
+    "westfield/westfield-14": {
+      "sceneId": "westfield",
+      "lineId": "westfield-14",
+      "en": "Yeah, just there.",
+      "voice": "uk_f_flo",
+      "systemVoice": "Flo (English (UK))",
+      "durationSec": 1.47,
+      "bytes": 4214,
+      "file": "assets/audio/voices/westfield/westfield-14.m4a"
+    },
+    "westfield/westfield-15": {
+      "sceneId": "westfield",
+      "lineId": "westfield-15",
+      "en": "I can't hear you, it's too loud!",
+      "voice": "uk_m_rocko",
+      "systemVoice": "Rocko (English (UK))",
+      "durationSec": 2.63,
+      "bytes": 8354,
+      "file": "assets/audio/voices/westfield/westfield-15.m4a"
+    },
+    "westfield/westfield-16": {
+      "sceneId": "westfield",
+      "lineId": "westfield-16",
+      "en": "I'm starving.",
+      "voice": "uk_f_grandma",
+      "systemVoice": "Grandma (English (UK))",
+      "durationSec": 1.29,
+      "bytes": 3575,
+      "file": "assets/audio/voices/westfield/westfield-16.m4a"
+    },
+    "westfield/westfield-17": {
+      "sceneId": "westfield",
+      "lineId": "westfield-17",
+      "en": "I'm here. Just tell me when you want to go.",
+      "voice": "in_f_tara",
+      "systemVoice": "Tara",
+      "durationSec": 2.61,
+      "bytes": 7948,
+      "file": "assets/audio/voices/westfield/westfield-17.m4a"
+    },
+    "westfield/westfield-18": {
+      "sceneId": "westfield",
+      "lineId": "westfield-18",
+      "en": "Thank you. Have a safe journey.",
+      "voice": "ie_f_moira",
+      "systemVoice": "Moira",
+      "durationSec": 1.99,
+      "bytes": 6381,
+      "file": "assets/audio/voices/westfield/westfield-18.m4a"
+    }
+  }
+}

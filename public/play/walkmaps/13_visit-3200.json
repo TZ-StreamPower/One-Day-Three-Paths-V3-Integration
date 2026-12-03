@@ -1,0 +1,111 @@
+{
+  "sceneId": "13_visit-3200",
+  "id": "visit-3200",
+  "order": 17,
+  "image": "13_visit-3200.jpg",
+  "horizonY": 780,
+  "entities": "low",
+  "scale": {
+    "yNear": 1350,
+    "hNear": 480,
+    "yFar": 830,
+    "hFar": 305
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1278
+      ],
+      [
+        956,
+        1435
+      ],
+      [
+        956,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "hot-food-counter",
+      "poly": [
+        [
+          0,
+          700
+        ],
+        [
+          1024,
+          700
+        ],
+        [
+          1024,
+          1432
+        ],
+        [
+          958,
+          1430
+        ],
+        [
+          0,
+          1270
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "counter-front",
+      "line": [
+        [
+          0,
+          1270
+        ],
+        [
+          958,
+          1430
+        ]
+      ]
+    }
+  ],
+  "lanes": [],
+  "anchors": [
+    {
+      "id": "staff-hot-1",
+      "type": "work",
+      "pos": [
+        355,
+        920
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "staff-serve",
+      "height": 245
+    },
+    {
+      "id": "staff-hot-2",
+      "type": "work",
+      "pos": [
+        665,
+        930
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "staff-serve",
+      "height": 245
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 1,
+    "busy": 2
+  },
+  "notes": "LOW ENTITY SCENE: Hot food counter close-up. Zero foreground pedestrians (lanes empty); only behind-counter staff work anchors marked onFurniture."
+}

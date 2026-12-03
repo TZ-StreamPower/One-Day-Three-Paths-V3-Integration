@@ -1,0 +1,261 @@
+{
+  "sceneId": "06_visit-3192",
+  "id": "visit-3192",
+  "order": 10,
+  "image": "06_visit-3192.jpg",
+  "horizonY": 768,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 460,
+    "yFar": 785,
+    "hFar": 48
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1004
+      ],
+      [
+        210,
+        998
+      ],
+      [
+        268,
+        874
+      ],
+      [
+        364,
+        838
+      ],
+      [
+        436,
+        780
+      ],
+      [
+        520,
+        780
+      ],
+      [
+        646,
+        838
+      ],
+      [
+        788,
+        886
+      ],
+      [
+        870,
+        950
+      ],
+      [
+        1024,
+        968
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "pink-barrier",
+      "poly": [
+        [
+          0,
+          938
+        ],
+        [
+          208,
+          938
+        ],
+        [
+          208,
+          1002
+        ],
+        [
+          0,
+          1002
+        ]
+      ]
+    },
+    {
+      "id": "left-trees-benches",
+      "poly": [
+        [
+          0,
+          770
+        ],
+        [
+          434,
+          770
+        ],
+        [
+          362,
+          838
+        ],
+        [
+          266,
+          874
+        ],
+        [
+          208,
+          938
+        ],
+        [
+          0,
+          938
+        ]
+      ]
+    },
+    {
+      "id": "right-trees-benches",
+      "poly": [
+        [
+          522,
+          770
+        ],
+        [
+          1024,
+          770
+        ],
+        [
+          1024,
+          966
+        ],
+        [
+          872,
+          948
+        ],
+        [
+          790,
+          884
+        ],
+        [
+          648,
+          836
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "pink-barrier-front",
+      "line": [
+        [
+          0,
+          1002
+        ],
+        [
+          206,
+          996
+        ],
+        [
+          206,
+          940
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "avenue-left",
+      "points": [
+        [
+          450,
+          814
+        ],
+        [
+          424,
+          958
+        ],
+        [
+          390,
+          1200
+        ],
+        [
+          345,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 52,
+      "width": 55
+    },
+    {
+      "id": "avenue-right",
+      "points": [
+        [
+          516,
+          814
+        ],
+        [
+          568,
+          958
+        ],
+        [
+          642,
+          1200
+        ],
+        [
+          715,
+          1565
+        ]
+      ],
+      "dir": "backward",
+      "speed": 52,
+      "width": 55
+    }
+  ],
+  "anchors": [
+    {
+      "id": "bench-sit-right",
+      "type": "sit",
+      "pos": [
+        682,
+        825
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "rest",
+      "height": 115
+    },
+    {
+      "id": "bench-sit-left",
+      "type": "sit",
+      "pos": [
+        332,
+        825
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "rest",
+      "height": 115
+    },
+    {
+      "id": "calm-pause",
+      "type": "stand",
+      "pos": [
+        785,
+        1050
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "rest"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 1,
+    "busy": 2
+  },
+  "notes": "Autumn tree avenue (recovery scene). Left pink barrier, tree trunks, silver poles and benches blocked; distant benches carry sit anchors."
+}

@@ -1,0 +1,363 @@
+{
+  "sceneId": "18_visit-3205",
+  "id": "visit-3205",
+  "order": 22,
+  "image": "18_visit-3205.jpg",
+  "horizonY": 845,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 470,
+    "yFar": 968,
+    "hFar": 205
+  },
+  "walkable": [
+    [
+      [
+        500,
+        972
+      ],
+      [
+        656,
+        972
+      ],
+      [
+        656,
+        1035
+      ],
+      [
+        674,
+        1148
+      ],
+      [
+        710,
+        1152
+      ],
+      [
+        710,
+        1268
+      ],
+      [
+        795,
+        1422
+      ],
+      [
+        848,
+        1536
+      ],
+      [
+        0,
+        1536
+      ],
+      [
+        0,
+        1142
+      ],
+      [
+        174,
+        1142
+      ],
+      [
+        174,
+        1298
+      ],
+      [
+        332,
+        1298
+      ],
+      [
+        410,
+        1248
+      ],
+      [
+        492,
+        1108
+      ],
+      [
+        498,
+        1086
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-armchairs",
+      "poly": [
+        [
+          0,
+          925
+        ],
+        [
+          256,
+          925
+        ],
+        [
+          256,
+          1118
+        ],
+        [
+          0,
+          1135
+        ]
+      ]
+    },
+    {
+      "id": "front-planter",
+      "poly": [
+        [
+          178,
+          1030
+        ],
+        [
+          328,
+          1030
+        ],
+        [
+          328,
+          1294
+        ],
+        [
+          178,
+          1294
+        ]
+      ]
+    },
+    {
+      "id": "yellow-sofa",
+      "poly": [
+        [
+          318,
+          965
+        ],
+        [
+          486,
+          965
+        ],
+        [
+          486,
+          1105
+        ],
+        [
+          405,
+          1245
+        ],
+        [
+          318,
+          1245
+        ]
+      ]
+    },
+    {
+      "id": "rear-planter-bench",
+      "poly": [
+        [
+          280,
+          915
+        ],
+        [
+          495,
+          915
+        ],
+        [
+          495,
+          1085
+        ],
+        [
+          412,
+          1085
+        ],
+        [
+          412,
+          975
+        ],
+        [
+          280,
+          975
+        ]
+      ]
+    },
+    {
+      "id": "right-back-table",
+      "poly": [
+        [
+          660,
+          925
+        ],
+        [
+          952,
+          925
+        ],
+        [
+          952,
+          1142
+        ],
+        [
+          678,
+          1142
+        ],
+        [
+          660,
+          1030
+        ]
+      ]
+    },
+    {
+      "id": "right-front-table",
+      "poly": [
+        [
+          712,
+          1048
+        ],
+        [
+          1024,
+          1048
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          852,
+          1536
+        ],
+        [
+          798,
+          1418
+        ],
+        [
+          712,
+          1265
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "back-glass-door",
+      "line": [
+        [
+          520,
+          968
+        ],
+        [
+          658,
+          968
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "center-aisle",
+      "points": [
+        [
+          578,
+          1014
+        ],
+        [
+          574,
+          1168
+        ],
+        [
+          552,
+          1355
+        ],
+        [
+          515,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 55,
+      "width": 50
+    },
+    {
+      "id": "foreground-cross",
+      "points": [
+        [
+          -40,
+          1405
+        ],
+        [
+          260,
+          1408
+        ],
+        [
+          472,
+          1442
+        ],
+        [
+          615,
+          1502
+        ],
+        [
+          678,
+          1565
+        ]
+      ],
+      "dir": "both",
+      "speed": 58,
+      "width": 60
+    }
+  ],
+  "anchors": [
+    {
+      "id": "sofa-sit-1",
+      "type": "sit",
+      "pos": [
+        385,
+        1085
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "laptop",
+      "height": 270
+    },
+    {
+      "id": "armchair-sit",
+      "type": "sit",
+      "pos": [
+        185,
+        1015
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "phone",
+      "height": 235
+    },
+    {
+      "id": "table-sit-back",
+      "type": "sit",
+      "pos": [
+        755,
+        1035
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "laptop",
+      "height": 245
+    },
+    {
+      "id": "table-sit-near",
+      "type": "sit",
+      "pos": [
+        775,
+        1145
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "study",
+      "height": 245
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Study commons (Game 6: app won't load). Planters, yellow sofa, armchairs and right study tables blocked with onFurniture sit anchors; clear central walkway to back glass door."
+}

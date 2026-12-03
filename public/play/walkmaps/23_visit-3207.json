@@ -1,0 +1,171 @@
+{
+  "sceneId": "23_visit-3207",
+  "id": "visit-3207",
+  "order": 27,
+  "image": "23_visit-3207.jpg",
+  "horizonY": 960,
+  "entities": "low",
+  "scale": {
+    "yNear": 1260,
+    "hNear": 255,
+    "yFar": 1045,
+    "hFar": 165
+  },
+  "walkable": [
+    [
+      [
+        425,
+        1046
+      ],
+      [
+        768,
+        1046
+      ],
+      [
+        768,
+        1255
+      ],
+      [
+        425,
+        1255
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-partition-bench",
+      "poly": [
+        [
+          0,
+          885
+        ],
+        [
+          312,
+          885
+        ],
+        [
+          312,
+          1468
+        ],
+        [
+          0,
+          1536
+        ]
+      ]
+    },
+    {
+      "id": "right-bench-frame",
+      "poly": [
+        [
+          805,
+          885
+        ],
+        [
+          1024,
+          885
+        ],
+        [
+          1024,
+          1475
+        ],
+        [
+          805,
+          1475
+        ]
+      ]
+    },
+    {
+      "id": "door-threshold-zone",
+      "poly": [
+        [
+          312,
+          1385
+        ],
+        [
+          818,
+          1385
+        ],
+        [
+          818,
+          1536
+        ],
+        [
+          312,
+          1536
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "door-threshold",
+      "line": [
+        [
+          395,
+          1495
+        ],
+        [
+          815,
+          1395
+        ]
+      ]
+    },
+    {
+      "id": "door-jamb-left",
+      "line": [
+        [
+          395,
+          900
+        ],
+        [
+          395,
+          1495
+        ]
+      ]
+    },
+    {
+      "id": "door-jamb-right",
+      "line": [
+        [
+          785,
+          900
+        ],
+        [
+          785,
+          1395
+        ]
+      ]
+    }
+  ],
+  "lanes": [],
+  "anchors": [
+    {
+      "id": "far-hall-stand-1",
+      "type": "stand",
+      "pos": [
+        565,
+        1105
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "wait"
+    },
+    {
+      "id": "far-hall-stand-2",
+      "type": "stand",
+      "pos": [
+        672,
+        1138
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "chat"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 2
+  },
+  "notes": "LOW ENTITY SCENE: Glass exit door with Earth globe. Door frame & threshold barriered; only 2 distant stand anchors in the hall visible beyond the glass (clear of brass handle at x=415..468), zero people crossing the door."
+}

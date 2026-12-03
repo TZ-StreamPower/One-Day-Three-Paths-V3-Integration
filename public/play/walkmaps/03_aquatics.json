@@ -1,0 +1,293 @@
+{
+  "sceneId": "03_aquatics",
+  "id": "aquatics",
+  "order": 7,
+  "image": "03_aquatics.png",
+  "horizonY": 812,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 440,
+    "yFar": 830,
+    "hFar": 55
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1078
+      ],
+      [
+        154,
+        992
+      ],
+      [
+        212,
+        908
+      ],
+      [
+        284,
+        862
+      ],
+      [
+        362,
+        826
+      ],
+      [
+        438,
+        826
+      ],
+      [
+        556,
+        860
+      ],
+      [
+        810,
+        868
+      ],
+      [
+        1024,
+        896
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-planters",
+      "poly": [
+        [
+          0,
+          820
+        ],
+        [
+          360,
+          820
+        ],
+        [
+          282,
+          862
+        ],
+        [
+          210,
+          908
+        ],
+        [
+          152,
+          992
+        ],
+        [
+          0,
+          1076
+        ]
+      ]
+    },
+    {
+      "id": "right-planters",
+      "poly": [
+        [
+          810,
+          845
+        ],
+        [
+          1024,
+          845
+        ],
+        [
+          1024,
+          895
+        ],
+        [
+          810,
+          866
+        ]
+      ]
+    },
+    {
+      "id": "lamp-post-near",
+      "poly": [
+        [
+          766,
+          888
+        ],
+        [
+          804,
+          888
+        ],
+        [
+          804,
+          920
+        ],
+        [
+          766,
+          920
+        ]
+      ]
+    },
+    {
+      "id": "lamp-post-mid",
+      "poly": [
+        [
+          556,
+          854
+        ],
+        [
+          586,
+          854
+        ],
+        [
+          586,
+          878
+        ],
+        [
+          556,
+          878
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "left-planter-edge",
+      "line": [
+        [
+          0,
+          1076
+        ],
+        [
+          152,
+          992
+        ],
+        [
+          210,
+          908
+        ],
+        [
+          282,
+          862
+        ],
+        [
+          360,
+          824
+        ]
+      ]
+    },
+    {
+      "id": "right-building-edge",
+      "line": [
+        [
+          440,
+          824
+        ],
+        [
+          560,
+          858
+        ],
+        [
+          812,
+          866
+        ],
+        [
+          1024,
+          895
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "jogger-center",
+      "points": [
+        [
+          402,
+          854
+        ],
+        [
+          422,
+          1025
+        ],
+        [
+          452,
+          1280
+        ],
+        [
+          485,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 118,
+      "width": 60,
+      "activity": "jog"
+    },
+    {
+      "id": "near-cross",
+      "points": [
+        [
+          -40,
+          1320
+        ],
+        [
+          1064,
+          1320
+        ]
+      ],
+      "dir": "both",
+      "speed": 75,
+      "width": 85
+    },
+    {
+      "id": "mid-cross",
+      "points": [
+        [
+          -40,
+          1125
+        ],
+        [
+          1064,
+          1110
+        ]
+      ],
+      "dir": "both",
+      "speed": 65,
+      "width": 75
+    }
+  ],
+  "anchors": [
+    {
+      "id": "planter-pause",
+      "type": "stand",
+      "pos": [
+        195,
+        1045
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "rest"
+    },
+    {
+      "id": "stadium-look",
+      "type": "stand",
+      "pos": [
+        650,
+        1015
+      ],
+      "facing": "back",
+      "capacity": 2,
+      "activity": "look-landmark"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "London Aquatics Centre promenade. Left planters and right planters/lamp posts (notably near post at x=785,y=905) blocked. Includes central jogger lane and cross lanes."
+}

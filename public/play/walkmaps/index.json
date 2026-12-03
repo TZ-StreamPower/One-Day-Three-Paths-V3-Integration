@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "plane": {
+    "width": 1024,
+    "height": 1536
+  },
+  "count": 29,
+  "byId": {
+    "station": "01_station.json",
+    "01_station": "01_station.json",
+    "construction-dog": "02_construction-dog.json",
+    "02_construction-dog": "02_construction-dog.json",
+    "aquatics": "03_aquatics.json",
+    "03_aquatics": "03_aquatics.json",
+    "visit-3189": "04_visit-3189.json",
+    "04_visit-3189": "04_visit-3189.json",
+    "visit-3191": "05_visit-3191.json",
+    "05_visit-3191": "05_visit-3191.json",
+    "visit-3192": "06_visit-3192.json",
+    "06_visit-3192": "06_visit-3192.json",
+    "visit-3193": "07_visit-3193.json",
+    "07_visit-3193": "07_visit-3193.json",
+    "visit-3194": "08_visit-3194.json",
+    "08_visit-3194": "08_visit-3194.json",
+    "visit-3195": "09_visit-3195.json",
+    "09_visit-3195": "09_visit-3195.json",
+    "visit-atrium-lobby": "10_visit-atrium-lobby.json",
+    "10_visit-atrium-lobby": "10_visit-atrium-lobby.json",
+    "visit-3196": "11_visit-3196.json",
+    "11_visit-3196": "11_visit-3196.json",
+    "visit-3199": "12_visit-3199.json",
+    "12_visit-3199": "12_visit-3199.json",
+    "visit-3200": "13_visit-3200.json",
+    "13_visit-3200": "13_visit-3200.json",
+    "visit-3201": "14_visit-3201.json",
+    "14_visit-3201": "14_visit-3201.json",
+    "visit-3202": "15_visit-3202.json",
+    "15_visit-3202": "15_visit-3202.json",
+    "visit-3203": "16_visit-3203.json",
+    "16_visit-3203": "16_visit-3203.json",
+    "visit-3204": "17_visit-3204.json",
+    "17_visit-3204": "17_visit-3204.json",
+    "visit-3205": "18_visit-3205.json",
+    "18_visit-3205": "18_visit-3205.json",
+    "visit-3208": "19_visit-3208.json",
+    "19_visit-3208": "19_visit-3208.json",
+    "visit-3210": "20_visit-3210.json",
+    "20_visit-3210": "20_visit-3210.json",
+    "visit-3188": "21_visit-3188.json",
+    "21_visit-3188": "21_visit-3188.json",
+    "visit-3206": "22_visit-3206.json",
+    "22_visit-3206": "22_visit-3206.json",
+    "visit-3207": "23_visit-3207.json",
+    "23_visit-3207": "23_visit-3207.json",
+    "aquatics-matchday": "23b_aquatics-matchday.json",
+    "23b_aquatics-matchday": "23b_aquatics-matchday.json",
+    "westfield": "24_westfield.json",
+    "24_westfield": "24_westfield.json",
+    "station-stairs": "01a_station-stairs.json",
+    "01a_station-stairs": "01a_station-stairs.json",
+    "station-subway-entry": "01b_station-subway-entry.json",
+    "01b_station-subway-entry": "01b_station-subway-entry.json",
+    "station-subway-corridor": "01c_station-subway-corridor.json",
+    "01c_station-subway-corridor": "01c_station-subway-corridor.json",
+    "station-ticket-hall": "01d_station-ticket-hall.json",
+    "01d_station-ticket-hall": "01d_station-ticket-hall.json"
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "id": "station",
+      "sceneId": "01_station",
+      "file": "01_station.json",
+      "image": "01_station.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 2,
+        "normal": 6,
+        "busy": 8
+      },
+      "notes": "Stratford Station concourse (rush-hour). Right glass balustrade, stairs and elevator doors blocked/barriered; commuters fill main concourse and yellow tunnel floor."
+    },
+    {
+      "order": 2,
+      "id": "station-stairs",
+      "sceneId": "01a_station-stairs",
+      "image": "01a_station-stairs.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 2,
+        "normal": 6,
+        "busy": 8
+      },
+      "notes": "Stratford Station stairs with dedicated up/down stairSlope lanes on the wide right staircase, lower hall crossing, and upper glass bridge walkers. Blue handrails strictly blocked/barriered.",
+      "file": "01a_station-stairs.json"
+    },
+    {
+      "order": 3,
+      "id": "station-subway-entry",
+      "sceneId": "01b_station-subway-entry",
+      "image": "01b_station-subway-entry.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 2,
+        "normal": 6,
+        "busy": 8
+      },
+      "notes": "Rush-hour subway entry concourse: 4 depth and cross lanes across open tiled floor, clear of the left blue pillar and right poster walls.",
+      "file": "01b_station-subway-entry.json"
+    },
+    {
+      "order": 4,
+      "id": "station-subway-corridor",
+      "sceneId": "01c_station-subway-corridor",
+      "image": "01c_station-subway-corridor.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 2,
+        "normal": 6,
+        "busy": 8
+      },
+      "notes": "Rush-hour subway corridor with opposing keep-left/right depth lanes, center staggered flow, and foreground crossing inside the trapezoid floor.",
+      "file": "01c_station-subway-corridor.json"
+    },
+    {
+      "order": 5,
+      "id": "station-ticket-hall",
+      "sceneId": "01d_station-ticket-hall",
+      "image": "01d_station-ticket-hall.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 2,
+        "normal": 6,
+        "busy": 8
+      },
+      "notes": "Rush-hour ticket hall concourse: 5 multi-depth horizontal and gate-approach lanes strictly in front of the ticket barrier line.",
+      "file": "01d_station-ticket-hall.json"
+    },
+    {
+      "order": 6,
+      "id": "construction-dog",
+      "sceneId": "02_construction-dog",
+      "file": "02_construction-dog.json",
+      "image": "02_construction-dog.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Chesnut Walk. Left outdoor cafe tables behind red rope panels (sit anchors with onFurniture); right metal fence + concrete blocks + yellow excavator blocked. Two central lanes including dedicated dog-walk lane."
+    },
+    {
+      "order": 7,
+      "id": "aquatics",
+      "sceneId": "03_aquatics",
+      "file": "03_aquatics.json",
+      "image": "03_aquatics.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "London Aquatics Centre promenade. Left planters and right planters/lamp posts (notably near post at x=785,y=905) blocked. Includes central jogger lane and cross lanes."
+    },
+    {
+      "order": 8,
+      "id": "visit-3189",
+      "sceneId": "04_visit-3189",
+      "file": "04_visit-3189.json",
+      "image": "04_visit-3189.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 1,
+        "busy": 2
+      },
+      "notes": "Open curved approach path. A-frame info board, left shrub curb, back pine planter + lamp post, and right curved grass island blocked."
+    },
+    {
+      "order": 9,
+      "id": "visit-3191",
+      "sceneId": "05_visit-3191",
+      "file": "05_visit-3191.json",
+      "image": "05_visit-3191.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Visual audit caught 4 metal bollards (not 3) plus teal glass railings on BOTH left and right sides. All 4 bollards individually blocked; main lane threads the wide gap between bollard-4 (x=616) and right railing (x=780)."
+    },
+    {
+      "order": 10,
+      "id": "visit-3192",
+      "sceneId": "06_visit-3192",
+      "file": "06_visit-3192.json",
+      "image": "06_visit-3192.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 1,
+        "busy": 2
+      },
+      "notes": "Autumn tree avenue (recovery scene). Left pink barrier, tree trunks, silver poles and benches blocked; distant benches carry sit anchors."
+    },
+    {
+      "order": 11,
+      "id": "visit-3193",
+      "sceneId": "07_visit-3193",
+      "file": "07_visit-3193.json",
+      "image": "07_visit-3193.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Open leaf-strewn campus plaza. Two left lamp posts, right orange tree trunk, concrete benches and far-right monument base blocked."
+    },
+    {
+      "order": 12,
+      "id": "visit-3194",
+      "sceneId": "08_visit-3194",
+      "file": "08_visit-3194.json",
+      "image": "08_visit-3194.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 2,
+        "normal": 3,
+        "busy": 4
+      },
+      "notes": "Orbit sculpture plaza. Parked green van (x=646..780) is static obstacle; central curved-bench tree island blocked; tourist stand anchors placed in open area facing the red Orbit tower."
+    },
+    {
+      "order": 13,
+      "id": "visit-3195",
+      "sceneId": "09_visit-3195",
+      "file": "09_visit-3195.json",
+      "image": "09_visit-3195.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Marshgate atrium under maintenance. Scissor lift + green/yellow/orange barriers and left thick column blocked/barriered; bypass lanes route around the front and through the right alcove corridor."
+    },
+    {
+      "order": 14,
+      "id": "visit-atrium-lobby",
+      "sceneId": "10_visit-atrium-lobby",
+      "file": "10_visit-atrium-lobby.json",
+      "image": "10_visit-atrium-lobby.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Atrium lobby (note: reception desk is on LEFT in artwork). Curved desk, both potted plants and right arrow sign blocked; staff work anchor behind desk and 2 mezzanine armchair sit anchors marked onFurniture."
+    },
+    {
+      "order": 15,
+      "id": "visit-3196",
+      "sceneId": "11_visit-3196",
+      "file": "11_visit-3196.json",
+      "image": "11_visit-3196.jpg",
+      "entities": "low",
+      "density": {
+        "quiet": 1,
+        "normal": 1,
+        "busy": 2
+      },
+      "notes": "LOW ENTITY SCENE: Glass turnstile close-up. Only distant floor beyond gates (y=55..225) is walkable; entire turnstile area blocked/barriered so no pedestrian ever clips the glass gates."
+    },
+    {
+      "order": 16,
+      "id": "visit-3199",
+      "sceneId": "12_visit-3199",
+      "file": "12_visit-3199.json",
+      "image": "12_visit-3199.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 3,
+        "busy": 5
+      },
+      "notes": "Marshgate cafe counter (Game 2). Diagonal right counter blocked/barriered; 5 ordered queue anchors parallel to counter; 2 behind-counter staff work anchors marked onFurniture."
+    },
+    {
+      "order": 17,
+      "id": "visit-3200",
+      "sceneId": "13_visit-3200",
+      "file": "13_visit-3200.json",
+      "image": "13_visit-3200.jpg",
+      "entities": "low",
+      "density": {
+        "quiet": 1,
+        "normal": 1,
+        "busy": 2
+      },
+      "notes": "LOW ENTITY SCENE: Hot food counter close-up. Zero foreground pedestrians (lanes empty); only behind-counter staff work anchors marked onFurniture."
+    },
+    {
+      "order": 18,
+      "id": "visit-3201",
+      "sceneId": "14_visit-3201",
+      "file": "14_visit-3201.json",
+      "image": "14_visit-3201.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 3,
+        "busy": 4
+      },
+      "notes": "Dining hall. All table+chair clusters blocked with onFurniture sit anchors; clear foreground and left aisles for tray-carrying walkers."
+    },
+    {
+      "order": 19,
+      "id": "visit-3202",
+      "sceneId": "15_visit-3202",
+      "file": "15_visit-3202.json",
+      "image": "15_visit-3202.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Student commons. Purple partition, thick column, 4-color recycling bin and mid-ground seating tables blocked; sunlit foreground open for crossing and friend-wave anchor."
+    },
+    {
+      "order": 20,
+      "id": "visit-3203",
+      "sceneId": "16_visit-3203",
+      "file": "16_visit-3203.json",
+      "image": "16_visit-3203.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Locker corridor. Left yellow lockers and right teal glass wall blocked/barriered; end glass doors barriered. Keep-left/right opposing lanes plus locker-opening stand anchor."
+    },
+    {
+      "order": 21,
+      "id": "visit-3204",
+      "sceneId": "17_visit-3204",
+      "file": "17_visit-3204.json",
+      "image": "17_visit-3204.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 1,
+        "busy": 2
+      },
+      "notes": "Quiet hall seating refuge. Left desk rows blocked with quiet study sit anchors; white bin, alcove counter and right wooden wall blocked."
+    },
+    {
+      "order": 22,
+      "id": "visit-3205",
+      "sceneId": "18_visit-3205",
+      "file": "18_visit-3205.json",
+      "image": "18_visit-3205.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Study commons (Game 6: app won't load). Planters, yellow sofa, armchairs and right study tables blocked with onFurniture sit anchors; clear central walkway to back glass door."
+    },
+    {
+      "order": 23,
+      "id": "visit-3208",
+      "sceneId": "19_visit-3208",
+      "file": "19_visit-3208.json",
+      "image": "19_visit-3208.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 3
+      },
+      "notes": "Corridor lobby with noticeboard. Left noticeboard wall + green cabinet and right columns/tables/corner desk blocked. Noticeboard readers on left, chatting group on right-mid edge leaving passage open."
+    },
+    {
+      "order": 24,
+      "id": "visit-3210",
+      "sceneId": "20_visit-3210",
+      "file": "20_visit-3210.json",
+      "image": "20_visit-3210.jpg",
+      "entities": "normal",
+      "density": {
+        "quiet": 4,
+        "normal": 7,
+        "busy": 10
+      },
+      "notes": "Lecture theatre (Game 4: stepping out). No ambient walkers in aisle during lecture; seated students rendered as head/shoulders onFurniture facing whiteboard, plus small lecturer at front lectern."
+    },
+    {
+      "order": 25,
+      "id": "visit-3188",
+      "sceneId": "21_visit-3188",
+      "file": "21_visit-3188.json",
+      "image": "21_visit-3188.jpg",
+      "entities": "low",
+      "density": {
+        "quiet": 3,
+        "normal": 5,
+        "busy": 7
+      },
+      "notes": "LOW ENTITY SCENE: Seminar classroom (Game 5). Huge foreground round table strictly blocked (no foreground full-body people); seated discussion anchors at distant round tables plus TA walking lane in right aisle."
+    },
+    {
+      "order": 26,
+      "id": "visit-3206",
+      "sceneId": "22_visit-3206",
+      "file": "22_visit-3206.json",
+      "image": "22_visit-3206.jpg",
+      "entities": "low",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 2
+      },
+      "notes": "LOW ENTITY SCENE: Staircase. Zero walking on stairs (lanes empty); upper and lower flights strictly blocked/barriered; only 2 stand anchors on the flat tiled mid-landing."
+    },
+    {
+      "order": 27,
+      "id": "visit-3207",
+      "sceneId": "23_visit-3207",
+      "file": "23_visit-3207.json",
+      "image": "23_visit-3207.jpg",
+      "entities": "low",
+      "density": {
+        "quiet": 1,
+        "normal": 2,
+        "busy": 2
+      },
+      "notes": "LOW ENTITY SCENE: Glass exit door with Earth globe. Door frame & threshold barriered; only 2 distant stand anchors in the hall visible beyond the glass (clear of brass handle at x=415..468), zero people crossing the door."
+    },
+    {
+      "order": 28,
+      "id": "aquatics-matchday",
+      "sceneId": "23b_aquatics-matchday",
+      "file": "23b_aquatics-matchday.json",
+      "image": "03_aquatics.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 3,
+        "normal": 6,
+        "busy": 8
+      },
+      "notes": "London Aquatics Centre promenade (Chapter 5 matchday crowd). Left planters and right planters/building edge/lamp posts blocked. Four forward one-way lanes bring 12-14 claret & sky-blue fans straight from London Stadium toward the camera."
+    },
+    {
+      "order": 29,
+      "id": "westfield",
+      "sceneId": "24_westfield",
+      "file": "24_westfield.json",
+      "image": "24_westfield.png",
+      "entities": "normal",
+      "density": {
+        "quiet": 2,
+        "normal": 4,
+        "busy": 5
+      },
+      "notes": "Westfield return plaza (matchday crowd). Closed mall doors, columns and storefronts blocked/barriered. 3 horizontal cross-traffic lanes regulated by stopLineX=500 and steward-stop-go stand anchor.",
+      "stopLineX": 500
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "sceneId": "10_visit-atrium-lobby",
+  "id": "visit-atrium-lobby",
+  "order": 14,
+  "image": "10_visit-atrium-lobby.png",
+  "horizonY": 650,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 480,
+    "yFar": 668,
+    "hFar": 132
+  },
+  "walkable": [
+    [
+      [
+        354,
+        738
+      ],
+      [
+        615,
+        738
+      ],
+      [
+        615,
+        668
+      ],
+      [
+        666,
+        668
+      ],
+      [
+        764,
+        745
+      ],
+      [
+        764,
+        996
+      ],
+      [
+        810,
+        1006
+      ],
+      [
+        810,
+        1042
+      ],
+      [
+        954,
+        1104
+      ],
+      [
+        1024,
+        1104
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ],
+      [
+        0,
+        1098
+      ],
+      [
+        150,
+        1086
+      ],
+      [
+        282,
+        1048
+      ],
+      [
+        354,
+        988
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "reception-desk",
+      "poly": [
+        [
+          0,
+          735
+        ],
+        [
+          352,
+          735
+        ],
+        [
+          352,
+          986
+        ],
+        [
+          280,
+          1046
+        ],
+        [
+          148,
+          1084
+        ],
+        [
+          0,
+          1096
+        ]
+      ]
+    },
+    {
+      "id": "plant-back-left",
+      "poly": [
+        [
+          274,
+          688
+        ],
+        [
+          344,
+          688
+        ],
+        [
+          344,
+          754
+        ],
+        [
+          274,
+          754
+        ]
+      ]
+    },
+    {
+      "id": "plant-right",
+      "poly": [
+        [
+          766,
+          935
+        ],
+        [
+          836,
+          935
+        ],
+        [
+          836,
+          998
+        ],
+        [
+          766,
+          998
+        ]
+      ]
+    },
+    {
+      "id": "wayfinding-sign",
+      "poly": [
+        [
+          812,
+          980
+        ],
+        [
+          1024,
+          980
+        ],
+        [
+          1024,
+          1102
+        ],
+        [
+          952,
+          1102
+        ],
+        [
+          812,
+          1040
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "reception-front",
+      "line": [
+        [
+          0,
+          1096
+        ],
+        [
+          148,
+          1084
+        ],
+        [
+          280,
+          1046
+        ],
+        [
+          352,
+          986
+        ],
+        [
+          352,
+          780
+        ]
+      ]
+    },
+    {
+      "id": "elevator-doors",
+      "line": [
+        [
+          372,
+          734
+        ],
+        [
+          468,
+          734
+        ]
+      ]
+    },
+    {
+      "id": "stairs-opening",
+      "line": [
+        [
+          508,
+          734
+        ],
+        [
+          592,
+          734
+        ]
+      ]
+    },
+    {
+      "id": "right-glass-wall",
+      "line": [
+        [
+          666,
+          666
+        ],
+        [
+          814,
+          765
+        ],
+        [
+          814,
+          980
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "hall-to-foreground",
+      "points": [
+        [
+          652,
+          718
+        ],
+        [
+          670,
+          865
+        ],
+        [
+          648,
+          1120
+        ],
+        [
+          600,
+          1380
+        ],
+        [
+          562,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 64,
+      "width": 60
+    },
+    {
+      "id": "lobby-to-stairs",
+      "points": [
+        [
+          362,
+          1565
+        ],
+        [
+          428,
+          1295
+        ],
+        [
+          496,
+          1035
+        ],
+        [
+          552,
+          782
+        ]
+      ],
+      "dir": "forward",
+      "speed": 60,
+      "width": 55
+    },
+    {
+      "id": "lobby-cross",
+      "points": [
+        [
+          -40,
+          1315
+        ],
+        [
+          512,
+          1300
+        ],
+        [
+          1064,
+          1295
+        ]
+      ],
+      "dir": "both",
+      "speed": 70,
+      "width": 76
+    }
+  ],
+  "anchors": [
+    {
+      "id": "reception-staff",
+      "type": "work",
+      "pos": [
+        80,
+        760
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "staff-desk",
+      "height": 205
+    },
+    {
+      "id": "elevator-wait",
+      "type": "stand",
+      "pos": [
+        432,
+        782
+      ],
+      "facing": "back",
+      "capacity": 2,
+      "activity": "wait-elevator"
+    },
+    {
+      "id": "mezzanine-left",
+      "type": "sit",
+      "pos": [
+        455,
+        362
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "mezzanine-sit",
+      "height": 115
+    },
+    {
+      "id": "mezzanine-right",
+      "type": "sit",
+      "pos": [
+        645,
+        362
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "mezzanine-sit",
+      "height": 115
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Atrium lobby (note: reception desk is on LEFT in artwork). Curved desk, both potted plants and right arrow sign blocked; staff work anchor behind desk and 2 mezzanine armchair sit anchors marked onFurniture."
+}

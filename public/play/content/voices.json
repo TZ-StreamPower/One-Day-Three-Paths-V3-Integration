@@ -1,0 +1,6081 @@
+{
+  "station": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "station-01",
+        "role": "pa",
+        "kind": "pa",
+        "en": "Please keep your belongings with you at all times.",
+        "zh": "请随身携带好您的物品。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "station-02",
+        "role": "pa",
+        "kind": "pa",
+        "en": "Please stand on the right of the escalator.",
+        "zh": "乘自动扶梯请靠右站立。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "station-03",
+        "role": "pa",
+        "kind": "pa",
+        "en": "Please keep the walkway clear.",
+        "zh": "请保持通道畅通。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "station-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry — is this the way out?",
+        "zh": "不好意思，这是出口吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "station-05"
+      },
+      {
+        "id": "station-05",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Yeah, follow the signs for the Park.",
+        "zh": "对，跟着公园的指示牌走。",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "station-04"
+      },
+      {
+        "id": "station-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Mind your back, sorry!",
+        "zh": "小心背后，抱歉！",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-07",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "We're going to be late, come on.",
+        "zh": "要迟到了，快点。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-08",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Which exit was it again?",
+        "zh": "是哪个出口来着？",
+        "tags": [],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-09",
+        "role": "kid",
+        "kind": "kid",
+        "en": "Mum, can we get a drink?",
+        "zh": "妈妈，我们能买杯喝的吗？",
+        "tags": [
+          "kid"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:kid",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-10",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'm just coming out of the station. Two minutes.",
+        "zh": "我刚出站，两分钟。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "in_m_rishi",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-11",
+        "role": "student",
+        "kind": "bg",
+        "en": "You alright?",
+        "zh": "你还好吗？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "这是打招呼，不一定在问你是否有事。常见回应：Yeah, you?（示例）"
+      },
+      {
+        "id": "station-12",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Excuse me. Sorry. Thanks.",
+        "zh": "借过。抱歉。谢谢。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "在人多处礼貌通过的简短连词。"
+      }
+    ]
+  },
+  "station-stairs": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "stairs",
+    "lines": [
+      {
+        "id": "station-stairs-01",
+        "role": "pa",
+        "kind": "pa",
+        "en": "Please hold the handrail on the stairs.",
+        "zh": "上下楼梯请扶好扶手。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "station-stairs-02",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Keep left on the steps, please.",
+        "zh": "走楼梯请靠左。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "伦敦车站楼梯常分流通行，靠一侧走更从容。"
+      },
+      {
+        "id": "station-stairs-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is there a lift up to the exit?",
+        "zh": "有通往出口的电梯吗？",
+        "tags": [
+          "pair",
+          "fact"
+        ],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "fact_ref": "route-shuttle-stopped",
+        "pairWith": "station-stairs-04"
+      },
+      {
+        "id": "station-stairs-04",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Yes, the Olympic Park exit has a lift.",
+        "zh": "有的，奥林匹克公园出口配有电梯。",
+        "tags": [
+          "fact"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "station-stairs-03",
+        "fact_ref": "route-shuttle-stopped"
+      },
+      {
+        "id": "station-stairs-05",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Sorry, coming down!",
+        "zh": "抱歉，往下走借过！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-stairs-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Take your time, no rush.",
+        "zh": "慢慢来，不着急。",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-stairs-07",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Mind the top step.",
+        "zh": "小心最上面那级台阶。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-stairs-08",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'm on the stairs now, see you upstairs.",
+        "zh": "我刚上楼梯，楼上见。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_flo",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-stairs-09",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Excuse me, thank you.",
+        "zh": "借过一下，谢谢。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-stairs-10",
+        "role": "student",
+        "kind": "bg",
+        "en": "So many people this morning.",
+        "zh": "今天早上人真多。",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "station-subway-entry": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "station-subway-entry-01",
+        "role": "pa",
+        "kind": "pa",
+        "en": "Follow yellow signs for the Olympic Park exit.",
+        "zh": "请跟随黄色指示牌前往奥林匹克公园出口。",
+        "tags": [
+          "pa",
+          "fact"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1,
+        "fact_ref": "route-ucl-main"
+      },
+      {
+        "id": "station-subway-entry-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is this the subway to the Park?",
+        "zh": "这是去公园的地下通道吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "station-subway-entry-03"
+      },
+      {
+        "id": "station-subway-entry-03",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Yeah, straight down this way.",
+        "zh": "对，顺着这边直走。",
+        "tags": [],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "station-subway-entry-02"
+      },
+      {
+        "id": "station-subway-entry-04",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Keep moving through the tunnel, folks.",
+        "zh": "大家顺着通道往前走。",
+        "tags": [
+          "loud"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-entry-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "It echoes a lot down here.",
+        "zh": "这下面回声好大。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-entry-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Mind the buggy, sorry.",
+        "zh": "小心婴儿车，抱歉。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "buggy = 婴儿推车（英式常用词）。"
+      },
+      {
+        "id": "station-subway-entry-07",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'm entering the subway, signal might drop.",
+        "zh": "我刚进地下通道，信号可能变弱。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "in_f_tara",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-entry-08",
+        "role": "kid",
+        "kind": "kid",
+        "en": "Listen to the echo!",
+        "zh": "听，有回声！",
+        "tags": [
+          "kid",
+          "pair"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:kid",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "station-subway-entry-09"
+      },
+      {
+        "id": "station-subway-entry-09",
+        "role": "parent",
+        "kind": "bg",
+        "en": "Stay right next to me.",
+        "zh": "紧挨着我走。",
+        "tags": [],
+        "voice": "ie_f_moira",
+        "source": "entity:parent",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "station-subway-entry-08"
+      },
+      {
+        "id": "station-subway-entry-10",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Cheers, thanks.",
+        "zh": "谢啦，谢谢。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "cheers 在英国日常口语里常表示“谢谢”。"
+      }
+    ]
+  },
+  "station-subway-corridor": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "corridor",
+    "lines": [
+      {
+        "id": "station-subway-corridor-01",
+        "role": "pa",
+        "kind": "pa",
+        "en": "Please keep right and let others pass.",
+        "zh": "请靠右通行，方便他人通过。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-corridor-02",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Passing on your left, sorry.",
+        "zh": "从你左边过，抱歉。",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-corridor-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "How long is the walk from here?",
+        "zh": "从这儿走到学校要多久？",
+        "tags": [
+          "pair",
+          "fact"
+        ],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "fact_ref": "route-ucl-main",
+        "pairWith": "station-subway-corridor-04"
+      },
+      {
+        "id": "station-subway-corridor-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "About twenty minutes by the park path.",
+        "zh": "走公园步道大约二十分钟。",
+        "tags": [
+          "fact"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "station-subway-corridor-03",
+        "fact_ref": "route-ucl-main"
+      },
+      {
+        "id": "station-subway-corridor-05",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "The lights in here are bright.",
+        "zh": "这里的灯真亮。",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-corridor-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Quick, the next train is in two minutes.",
+        "zh": "快点，下一班车两分钟后到。",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-corridor-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, excuse me.",
+        "zh": "抱歉，借过一下。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-corridor-08",
+        "role": "student",
+        "kind": "ph",
+        "en": "Almost at the ticket hall now.",
+        "zh": "快走到售票大厅了。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_flo",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-subway-corridor-09",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "You alright, mate?",
+        "zh": "你好啊，伙计？",
+        "tags": [
+          "unw",
+          "slang"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "日常打招呼，简单点头或说 Yeah, you? 即可。"
+      },
+      {
+        "id": "station-subway-corridor-10",
+        "role": "student",
+        "kind": "bg",
+        "en": "Not far to the exit now.",
+        "zh": "离出口不远了。",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "station-ticket-hall": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "station-ticket-hall-01",
+        "role": "pa",
+        "kind": "pa",
+        "en": "Please have your ticket or card ready.",
+        "zh": "请提前准备好您的车票或交通卡。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "station-ticket-hall-02",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Wide gate is open on the side.",
+        "zh": "侧面的宽通道闸机开着。",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-ticket-hall-03",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Need the wide gate? Just come through here.",
+        "zh": "需要走宽闸机吗？直接从这边过就行。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "No rush. Use the wide gate here.",
+          "zh": "不着急，走这边宽闸机就好。"
+        },
+        "replies": [
+          {
+            "en": "Thank you.",
+            "zh": "谢谢。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "You are welcome. Have a good day.",
+              "zh": "不客气，祝你今天顺利。"
+            }
+          },
+          {
+            "en": "Yes, please.",
+            "zh": "好的，谢谢。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Right this way, take your time.",
+              "zh": "这边请，慢慢来。"
+            }
+          },
+          {
+            "en": "(Nod and tap card)",
+            "zh": "（点点头，刷卡通过）",
+            "tag": "point",
+            "staffReply": {
+              "en": "All sorted.",
+              "zh": "好了，请过。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "station-ticket-hall-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Oops, wrong card — sorry!",
+        "zh": "哎呀，刷错卡了——抱歉！",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "station-ticket-hall-05"
+      },
+      {
+        "id": "station-ticket-hall-05",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "No worries, take your time.",
+        "zh": "没关系，慢慢来。",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "station-ticket-hall-04"
+      },
+      {
+        "id": "station-ticket-hall-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Lift is right past the barriers.",
+        "zh": "过了闸机就是电梯。",
+        "tags": [
+          "fact"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "fact_ref": "route-shuttle-stopped"
+      },
+      {
+        "id": "station-ticket-hall-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "My card would not tap.",
+        "zh": "我的卡刚才没刷上。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-ticket-hall-08",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "After you.",
+        "zh": "您先请。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-ticket-hall-09",
+        "role": "student",
+        "kind": "ph",
+        "en": "Just tapping out now, see you outside.",
+        "zh": "我刚出闸机，外面见。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "station-ticket-hall-10",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "So bright out by the glass.",
+        "zh": "玻璃那边好亮。",
+        "tags": [],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "construction-dog": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "construction-dog-01",
+        "role": "worker",
+        "kind": "bg",
+        "en": "Left a bit… stop. Stop there!",
+        "zh": "往左一点……停！停在那儿！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:worker",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "construction-dog-02",
+        "role": "worker",
+        "kind": "bg",
+        "en": "Watch the fence, mate.",
+        "zh": "小心围栏，伙计。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_m_grandpa",
+        "source": "entity:worker",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "mate = 伙计/朋友（英式常见称呼）。"
+      },
+      {
+        "id": "construction-dog-03",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Bailey, leave it! Come here.",
+        "zh": "贝利，别碰！过来。",
+        "tags": [],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "construction-dog-04",
+        "role": "visitor",
+        "kind": "dir",
+        "en": "Sorry, he's friendly! He just gets excited.",
+        "zh": "抱歉，他很友好！只是容易兴奋。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Sorry! He's friendly, don't worry.",
+          "zh": "抱歉！他很友好，别担心。"
+        },
+        "replies": [
+          {
+            "en": "It's okay.",
+            "zh": "没关系。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Thanks, have a nice day!",
+              "zh": "谢谢，祝你今天愉快！"
+            }
+          },
+          {
+            "en": "No problem.",
+            "zh": "没事。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Cheers, come on Bailey.",
+              "zh": "谢啦，走吧贝利。"
+            }
+          },
+          {
+            "en": "(Nod and keep walking)",
+            "zh": "（点点头，继续往前走）",
+            "tag": "quiet",
+            "staffReply": {
+              "en": "Have a good one!",
+              "zh": "祝你顺利！"
+            }
+          }
+        ]
+      },
+      {
+        "id": "construction-dog-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Did you get the email about the seminar?",
+        "zh": "你收到研讨课的邮件了吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "construction-dog-06"
+      },
+      {
+        "id": "construction-dog-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Not yet. I'll check later.",
+        "zh": "还没有，我晚点看。",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "construction-dog-05"
+      },
+      {
+        "id": "construction-dog-07",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Two flat whites, please.",
+        "zh": "两杯小白咖啡，谢谢。",
+        "tags": [
+          "pair"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "example": true,
+        "pairWith": "construction-dog-08"
+      },
+      {
+        "id": "construction-dog-08",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Coming right up.",
+        "zh": "马上来。",
+        "tags": [],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "construction-dog-07",
+        "example": true
+      },
+      {
+        "id": "construction-dog-09",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Can you hear that siren?",
+        "zh": "你听到警笛声了吗？",
+        "tags": [],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "construction-dog-10",
+        "role": "student",
+        "kind": "ph",
+        "en": "No, I'm on Chesnut Walk. Can you hear the digger?",
+        "zh": "不，我在 Chesnut Walk。你听得到挖掘机吗？",
+        "tags": [
+          "ph"
+        ],
+        "voice": "in_m_rishi",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "construction-dog-11",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Morning! Cold today, isn't it?",
+        "zh": "早！今天真冷，是吧？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "寒暄，随口说说，不需要认真回答。"
+      }
+    ]
+  },
+  "aquatics": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "aquatics-01",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Which way is the stadium?",
+        "zh": "体育场往哪走？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "aquatics-02"
+      },
+      {
+        "id": "aquatics-02",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Straight ahead. You can't miss it.",
+        "zh": "一直走，不会错过。",
+        "tags": [],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "aquatics-01"
+      },
+      {
+        "id": "aquatics-03",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Coming through, sorry!",
+        "zh": "借过，抱歉！",
+        "tags": [],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "It's so quiet today.",
+        "zh": "今天好安静。",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "aquatics-05"
+      },
+      {
+        "id": "aquatics-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Wait till match day.",
+        "zh": "等到比赛日你就知道了。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "aquatics-04"
+      },
+      {
+        "id": "aquatics-06",
+        "role": "kid",
+        "kind": "kid",
+        "en": "Look, the roof!",
+        "zh": "看，屋顶！",
+        "tags": [
+          "kid"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:kid",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "Shall we get lunch after this?",
+        "zh": "这之后去吃午饭吗？",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-08",
+        "role": "student",
+        "kind": "ph",
+        "en": "Yeah, I'll meet you at the bridge.",
+        "zh": "好，我在桥那儿等你。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_flo",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-09",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Lovely day for it.",
+        "zh": "今天天气真好。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "英式日常寒暄语，夸赞天气适合出门。"
+      },
+      {
+        "id": "aquatics-10",
+        "role": "student",
+        "kind": "bg",
+        "en": "Are you swimming later?",
+        "zh": "你晚点去游泳吗？",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3189": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 3
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "visit-3189-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, do you know where Marshgate is?",
+        "zh": "请问 Marshgate 在哪？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3189-02"
+      },
+      {
+        "id": "visit-3189-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "Just keep going. It's not far.",
+        "zh": "一直走，不远。",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3189-01"
+      },
+      {
+        "id": "visit-3189-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is it this way? I'll check the map.",
+        "zh": "是这边吗？我看看地图。",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3189-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "I've got a lecture at two.",
+        "zh": "我两点有课。",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3189-05"
+      },
+      {
+        "id": "visit-3189-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Same. Want to walk together?",
+        "zh": "我也是。一起走吗？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3189-04",
+        "note_zh": "这是邀请同行，可以接受，也可以说“不用了，谢谢”。"
+      },
+      {
+        "id": "visit-3189-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Wow, the sky's so big today.",
+        "zh": "哇，今天天空好大。",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3189-07",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'm nearly there. Have you eaten yet?",
+        "zh": "我快到了。你吃了吗？",
+        "tags": [
+          "ph"
+        ],
+        "voice": "in_f_tara",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3189-08",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Brr, it's chilly.",
+        "zh": "哎，好冷。",
+        "tags": [],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3191": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "visit-3191-01",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Careful, it's slippery by the water.",
+        "zh": "小心，水边路滑。",
+        "tags": [],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3191-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "Look at the reflection!",
+        "zh": "看倒影！",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3191-03",
+        "role": "visitor",
+        "kind": "dir",
+        "en": "Excuse me, could you take our photo?",
+        "zh": "打扰一下，能帮我们拍张照吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Could you take a quick photo for us?",
+          "zh": "方便帮我们拍张照吗？不方便也没关系。"
+        },
+        "replies": [
+          {
+            "en": "Sure.",
+            "zh": "好的。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Thanks so much!",
+              "zh": "太感谢了！"
+            }
+          },
+          {
+            "en": "Sorry, I can't right now.",
+            "zh": "抱歉，我现在不太方便。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "No worries at all.",
+              "zh": "完全没关系。"
+            }
+          },
+          {
+            "en": "(Shake head gently and keep walking)",
+            "zh": "（轻轻摆手，继续往前走）",
+            "tag": "quiet",
+            "staffReply": {
+              "en": "No problem!",
+              "zh": "没事！"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3191-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is that the canal?",
+        "zh": "那是运河吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3191-05"
+      },
+      {
+        "id": "visit-3191-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Yeah, we cross the bridge in a sec.",
+        "zh": "对，马上过桥。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3191-04"
+      },
+      {
+        "id": "visit-3191-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Passing on your right!",
+        "zh": "从你右边过！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3191-07",
+        "role": "student",
+        "kind": "ph",
+        "en": "I can see you! Wave!",
+        "zh": "我看到你了！挥手！",
+        "tags": [
+          "ph"
+        ],
+        "voice": "in_f_tara",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3191-08",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "The light's so bright on the glass.",
+        "zh": "玻璃上的光好亮。",
+        "tags": [],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3192": {
+    "density": {
+      "calm": 1,
+      "busy": 1,
+      "overload": 2
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "visit-3192-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "It's so pretty at this time of year.",
+        "zh": "每年这个时候都好漂亮。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3192-02",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Mind the leaves, they're slippery.",
+        "zh": "小心落叶，很滑。",
+        "tags": [],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3192-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Did you see that squirrel?",
+        "zh": "你看到那只松鼠了吗？",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3192-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Shall we sit for a minute?",
+        "zh": "我们坐一会儿吧？",
+        "tags": [],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3192-05",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "It's so calm here.",
+        "zh": "这里好安静。",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3192-06",
+        "role": "student",
+        "kind": "ph",
+        "en": "No, take your time. I'm early.",
+        "zh": "不，慢慢来，我早到了。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3192-07",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Autumn's my favourite.",
+        "zh": "我最喜欢秋天。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3192-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "Mm, lovely.",
+        "zh": "嗯，真好。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3193": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "visit-3193-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "Where do we need to be?",
+        "zh": "我们要去哪里？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3193-02"
+      },
+      {
+        "id": "visit-3193-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "It's on the timetable. Hang on.",
+        "zh": "课表上有，等一下。",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3193-01"
+      },
+      {
+        "id": "visit-3193-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "It's so windy out here!",
+        "zh": "这里风好大！",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3193-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is that the main entrance?",
+        "zh": "那是主入口吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3193-05"
+      },
+      {
+        "id": "visit-3193-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "I think so.",
+        "zh": "我觉得是。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3193-04"
+      },
+      {
+        "id": "visit-3193-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "No way! You didn't!",
+        "zh": "不会吧！你没有！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3193-07",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'm outside. Where are you?",
+        "zh": "我到外面了，你在哪？",
+        "tags": [
+          "ph"
+        ],
+        "voice": "in_f_tara",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3193-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "Do you want to grab a coffee first?",
+        "zh": "先喝杯咖啡吗？",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "grab = 顺便去买/拿一杯。"
+      },
+      {
+        "id": "visit-3193-09",
+        "role": "student",
+        "kind": "bg",
+        "en": "Have you got your ID?",
+        "zh": "你带学生证了吗？",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3194": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "visit-3194-01",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Smile! Everyone look at me!",
+        "zh": "笑一个！都看我！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3194-02",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Take another one, I blinked!",
+        "zh": "再拍一张，我眨眼了！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3194-03",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Higher! Get the whole tower in!",
+        "zh": "再高一点，把整座塔拍进去！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3194-04",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Ha ha ha! No way!",
+        "zh": "哈哈哈！不可能！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3194-05",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Okay everyone, stay together, please!",
+        "zh": "大家请跟紧，别走散！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3194-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "How tall is it?",
+        "zh": "它有多高？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3194-07"
+      },
+      {
+        "id": "visit-3194-07",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Really tall.",
+        "zh": "非常高。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3194-06"
+      },
+      {
+        "id": "visit-3194-08",
+        "role": "visitor",
+        "kind": "dir",
+        "en": "Excuse me, could you take our photo?",
+        "zh": "打扰一下，能帮我们拍张照吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Could you take a quick photo for us?",
+          "zh": "方便帮我们拍张照吗？不方便也没关系。"
+        },
+        "replies": [
+          {
+            "en": "Sure.",
+            "zh": "好的。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Thanks so much!",
+              "zh": "太感谢了！"
+            }
+          },
+          {
+            "en": "Sorry, I can't right now.",
+            "zh": "抱歉，我现在不太方便。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "No worries at all.",
+              "zh": "完全没关系。"
+            }
+          },
+          {
+            "en": "(Shake head gently and keep walking)",
+            "zh": "（轻轻摆手，继续往前走）",
+            "tag": "quiet",
+            "staffReply": {
+              "en": "No problem!",
+              "zh": "没事！"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3194-09",
+        "role": "kid",
+        "kind": "kid",
+        "en": "Can I have an ice cream?",
+        "zh": "我能吃冰淇淋吗？",
+        "tags": [
+          "kid"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:kid",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3194-10",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "I'm starving. Where's lunch?",
+        "zh": "我饿死了，午饭在哪？",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "starving = 非常饿（口语夸张用法）。"
+      }
+    ]
+  },
+  "visit-3195": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "visit-3195-01",
+        "role": "worker",
+        "kind": "bg",
+        "en": "Mind your head, please. Lift in operation.",
+        "zh": "请小心头顶，升降机正在运行。",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:worker",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3195-02",
+        "role": "worker",
+        "kind": "dir",
+        "en": "Keep behind the barriers, thank you.",
+        "zh": "请站在围挡后面，谢谢。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_m_grandpa",
+        "source": "entity:worker",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Please walk around the barriers.",
+          "zh": "请从围挡旁边绕过去。"
+        },
+        "replies": [
+          {
+            "en": "Okay, thanks.",
+            "zh": "好的，谢谢。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Cheers, walk round the side.",
+              "zh": "谢啦，从旁边走。"
+            }
+          },
+          {
+            "en": "(Nod and walk around)",
+            "zh": "（点点头，绕过围挡）",
+            "tag": "quiet",
+            "staffReply": {
+              "en": "Thanks very much.",
+              "zh": "多谢配合。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3195-03",
+        "role": "worker",
+        "kind": "bg",
+        "en": "Right, bring it down slowly.",
+        "zh": "好，慢慢放下来。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:worker",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3195-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, is this blocked off?",
+        "zh": "不好意思，这里封了吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3195-05"
+      },
+      {
+        "id": "visit-3195-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Yeah, go round the side.",
+        "zh": "对，从旁边绕。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3195-04"
+      },
+      {
+        "id": "visit-3195-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "My shoes are so squeaky on this floor.",
+        "zh": "我的鞋在这地板上吱吱响。",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3195-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "It echoes in here, doesn't it?",
+        "zh": "这里有回声，是吧？",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3195-08",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'm in the atrium. I can see reception.",
+        "zh": "我在中庭，看得到前台。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_flo",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3195-09",
+        "role": "student",
+        "kind": "bg",
+        "en": "Morning.",
+        "zh": "早。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "简短的早上问候，点头或回一句 Morning 即可。"
+      }
+    ]
+  },
+  "visit-atrium-lobby": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "visit-atrium-lobby-01",
+        "role": "staff",
+        "kind": "ph",
+        "en": "Good morning, reception. How can I help?",
+        "zh": "早上好，前台。有什么可以帮您？",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-atrium-lobby-02",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Hello, can I help you with anything?",
+        "zh": "你好，需要帮忙吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Hello. Take your time — how can I help?",
+          "zh": "你好，不着急——有什么可以帮你？"
+        },
+        "replies": [
+          {
+            "en": "Could you tell me how to get to my room?",
+            "zh": "请问我的教室怎么走？",
+            "tag": "phrase",
+            "nextLineId": "visit-atrium-lobby-03"
+          },
+          {
+            "en": "(Show timetable on phone screen)",
+            "zh": "（出示手机屏幕上的课表）",
+            "tag": "note",
+            "nextLineId": "visit-atrium-lobby-03"
+          },
+          {
+            "en": "(Hand over a written note)",
+            "zh": "（递上写好的纸条）",
+            "tag": "note",
+            "nextLineId": "visit-atrium-lobby-03"
+          },
+          {
+            "en": "No, thank you — I'll check the signs.",
+            "zh": "不用了，谢谢——我自己看指示牌。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "No problem at all. We are here if you need us.",
+              "zh": "完全没问题，有需要随时来找我们。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-atrium-lobby-03",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Go up the stairs, then turn left.",
+        "zh": "上楼梯后左转。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Go up the stairs first. Then turn left.",
+          "zh": "先上楼梯，然后左转。（示例对话，不代表真实指路）"
+        },
+        "replies": [
+          {
+            "en": "Thank you.",
+            "zh": "谢谢。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "You are welcome!",
+              "zh": "不客气！"
+            }
+          },
+          {
+            "en": "(Nod and head towards the stairs)",
+            "zh": "（点点头，走向楼梯）",
+            "tag": "quiet",
+            "staffReply": {
+              "en": "Have a good class!",
+              "zh": "祝上课顺利！"
+            }
+          }
+        ],
+        "note_zh": "示例对话，不代表真实指路。",
+        "example": true
+      },
+      {
+        "id": "visit-atrium-lobby-04",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Sorry, where's the lift?",
+        "zh": "请问电梯在哪？",
+        "tags": [
+          "pair",
+          "unw"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "模糊指路的反例：清晰具体的方向会更有帮助。",
+        "pairWith": "visit-atrium-lobby-05"
+      },
+      {
+        "id": "visit-atrium-lobby-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "It's just over there.",
+        "zh": "就在那边。",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-atrium-lobby-04",
+        "pairWith": "visit-atrium-lobby-06"
+      },
+      {
+        "id": "visit-atrium-lobby-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Where?",
+        "zh": "哪边？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-atrium-lobby-05",
+        "pairWith": "visit-atrium-lobby-07"
+      },
+      {
+        "id": "visit-atrium-lobby-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "There. You'll see it.",
+        "zh": "那边，你会看到的。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-atrium-lobby-06"
+      },
+      {
+        "id": "visit-atrium-lobby-08",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Hi, I'm here to see Dr Patel.",
+        "zh": "你好，我来找帕特尔博士。",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-atrium-lobby-09"
+      },
+      {
+        "id": "visit-atrium-lobby-09",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Take a seat. I'll let them know.",
+        "zh": "请坐，我通知他。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-atrium-lobby-08"
+      },
+      {
+        "id": "visit-atrium-lobby-10",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'm on the mezzanine. Come up.",
+        "zh": "我在夹层，上来。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "in_m_rishi",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-atrium-lobby-11",
+        "role": "student",
+        "kind": "bg",
+        "en": "Have you got a charger I can borrow?",
+        "zh": "有充电器能借我吗？",
+        "tags": [],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3196": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "visit-3196-01",
+        "role": "pa",
+        "kind": "pa",
+        "en": "Please wait for the gate to open.",
+        "zh": "请等闸机打开。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "visit-3196-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "Oh, sorry, I'm holding everyone up.",
+        "zh": "啊，抱歉，我耽误大家了。",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3196-03"
+      },
+      {
+        "id": "visit-3196-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "No rush, you're fine.",
+        "zh": "不着急，没事。",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3196-02"
+      },
+      {
+        "id": "visit-3196-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "After you.",
+        "zh": "您先请。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "礼貌让行用语，说声 Thanks 过去即可。"
+      },
+      {
+        "id": "visit-3196-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, can I just get past?",
+        "zh": "不好意思，我能过一下吗？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3196-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Hold the door!",
+        "zh": "帮忙扶一下门！",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3196-07",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Take your time.",
+        "zh": "慢慢来。",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3196-08",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'm at the gates. Come and meet me.",
+        "zh": "我在闸机这儿，来找我。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_flo",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3196-09",
+        "role": "student",
+        "kind": "bg",
+        "en": "It's not working. Try again.",
+        "zh": "不行，再试一次。",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3199": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 6
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "visit-3199-01",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Hi, what can I get you?",
+        "zh": "你好，想要点什么？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "visit-3199-08",
+        "replies": [
+          {
+            "en": "A pasta, please.",
+            "zh": "请给我一份意面。",
+            "tag": "phrase",
+            "nextLineId": "visit-3199-02"
+          },
+          {
+            "en": "(Point to the menu)",
+            "zh": "（用手指指菜单）",
+            "tag": "point",
+            "nextLineId": "visit-3199-02"
+          },
+          {
+            "en": "(Show phone screen or note)",
+            "zh": "（出示手机屏幕或纸条）",
+            "tag": "note",
+            "nextLineId": "visit-3199-02"
+          },
+          {
+            "en": "(Ask Jo to order for you)",
+            "zh": "（请朋友 Jo 代你点餐）",
+            "tag": "friend",
+            "nextLineId": "visit-3199-02"
+          }
+        ]
+      },
+      {
+        "id": "visit-3199-02",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Eat in or take away?",
+        "zh": "堂食还是外带？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "visit-3199-08",
+        "replies": [
+          {
+            "en": "Eat in, please.",
+            "zh": "堂食，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3199-03"
+          },
+          {
+            "en": "Take away, please.",
+            "zh": "外带，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3199-03"
+          },
+          {
+            "en": "(Point towards the seating area)",
+            "zh": "（指一下座位区）",
+            "tag": "point",
+            "nextLineId": "visit-3199-03"
+          }
+        ]
+      },
+      {
+        "id": "visit-3199-03",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Anything else?",
+        "zh": "还要别的吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "visit-3199-08",
+        "replies": [
+          {
+            "en": "No, that's all, thanks.",
+            "zh": "不用了，就这些，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3199-04"
+          },
+          {
+            "en": "(Shake head gently)",
+            "zh": "（轻轻摇头）",
+            "tag": "point",
+            "nextLineId": "visit-3199-04"
+          }
+        ]
+      },
+      {
+        "id": "visit-3199-04",
+        "role": "staff",
+        "kind": "dir",
+        "en": "That's three pounds, please.",
+        "zh": "一共三英镑。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "visit-3199-09",
+        "replies": [
+          {
+            "en": "Card, please.",
+            "zh": "刷卡，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3199-05"
+          },
+          {
+            "en": "(Hold up bank card)",
+            "zh": "（举起银行卡示意）",
+            "tag": "point",
+            "nextLineId": "visit-3199-05"
+          }
+        ],
+        "example": true
+      },
+      {
+        "id": "visit-3199-05",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Card or cash?",
+        "zh": "刷卡还是现金？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "visit-3199-09",
+        "replies": [
+          {
+            "en": "Card, please.",
+            "zh": "刷卡，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3199-06"
+          },
+          {
+            "en": "(Tap card on reader)",
+            "zh": "（直接轻触刷卡机）",
+            "tag": "point",
+            "nextLineId": "visit-3199-06"
+          }
+        ]
+      },
+      {
+        "id": "visit-3199-06",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Do you need a receipt?",
+        "zh": "需要小票吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "visit-3199-10",
+        "replies": [
+          {
+            "en": "No receipt, thanks.",
+            "zh": "不用小票，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3199-07"
+          },
+          {
+            "en": "Yes, a receipt please.",
+            "zh": "要的，请给我小票。",
+            "tag": "phrase",
+            "nextLineId": "visit-3199-07"
+          },
+          {
+            "en": "(Nod or shake head)",
+            "zh": "（点头或摇头示意）",
+            "tag": "point",
+            "nextLineId": "visit-3199-07"
+          }
+        ]
+      },
+      {
+        "id": "visit-3199-07",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Next, please!",
+        "zh": "下一位！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3199-08",
+        "role": "staff",
+        "kind": "repeat",
+        "en": "No rush. Take your time.",
+        "zh": "不着急，慢慢来。",
+        "tags": [],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 0.1
+      },
+      {
+        "id": "visit-3199-09",
+        "role": "staff",
+        "kind": "repeat",
+        "en": "Three pounds. Card or cash?",
+        "zh": "三镑。刷卡还是现金？",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 0.1,
+        "example": true
+      },
+      {
+        "id": "visit-3199-10",
+        "role": "staff",
+        "kind": "repeat",
+        "en": "Would you like a receipt? Yes or no is fine.",
+        "zh": "要小票吗？说“要”或“不要”就行。",
+        "tags": [],
+        "voice": "ie_f_moira",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 0.1
+      },
+      {
+        "id": "visit-3199-11",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Two lattes, one flat white, one hot chocolate.",
+        "zh": "两杯拿铁，一杯小白，一杯热巧克力。",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "example": true
+      },
+      {
+        "id": "visit-3199-12",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Oat milk latte for Priya?",
+        "zh": "燕麦奶拿铁是 Priya 的吗？",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "example": true
+      },
+      {
+        "id": "visit-3199-13",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Order for table four!",
+        "zh": "四号桌的餐好了！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "example": true
+      },
+      {
+        "id": "visit-3199-14",
+        "role": "student",
+        "kind": "bg",
+        "en": "Can I get a toastie and a tea?",
+        "zh": "来个烤三明治和一杯茶。",
+        "tags": [
+          "pair"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "example": true,
+        "pairWith": "visit-3199-15"
+      },
+      {
+        "id": "visit-3199-15",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Sure. That's four fifty.",
+        "zh": "好的，四镑五十。",
+        "tags": [],
+        "voice": "ie_f_moira",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3199-14",
+        "example": true
+      },
+      {
+        "id": "visit-3199-16",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, are you in the queue?",
+        "zh": "不好意思，你在排队吗？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "想确认你是否排着队，回答“是”或“不是”就行。"
+      },
+      {
+        "id": "visit-3199-17",
+        "role": "student",
+        "kind": "bg",
+        "en": "Can I pay by card?",
+        "zh": "可以刷卡吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3199-18"
+      },
+      {
+        "id": "visit-3199-18",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Yeah, tap here.",
+        "zh": "可以，在这里轻触。",
+        "tags": [],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3199-17"
+      },
+      {
+        "id": "visit-3199-19",
+        "role": "student",
+        "kind": "bg",
+        "en": "Have you got any veggie options?",
+        "zh": "有素食选择吗？",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "veggie = 素食。",
+        "example": true
+      },
+      {
+        "id": "visit-3199-20",
+        "role": "student",
+        "kind": "bg",
+        "en": "I'll grab us a table.",
+        "zh": "我去占个座。",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3199-21",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, I didn't catch that.",
+        "zh": "抱歉，我没听清。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "示范：大家都很常请对方再说一遍。"
+      },
+      {
+        "id": "visit-3199-22",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is this seat taken?",
+        "zh": "这个座位有人吗？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3200": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 6
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "visit-3200-01",
+        "role": "staff",
+        "kind": "dir",
+        "en": "What would you like?",
+        "zh": "想要什么？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "visit-3200-07",
+        "replies": [
+          {
+            "en": "Can I have the pasta, please?",
+            "zh": "请给我一份意面。",
+            "tag": "phrase",
+            "nextLineId": "visit-3200-02"
+          },
+          {
+            "en": "(Point to the hot dish)",
+            "zh": "（指着想要的菜）",
+            "tag": "point",
+            "nextLineId": "visit-3200-02"
+          },
+          {
+            "en": "(Show phone screen or note)",
+            "zh": "（出示手机屏幕或纸条）",
+            "tag": "note",
+            "nextLineId": "visit-3200-02"
+          }
+        ]
+      },
+      {
+        "id": "visit-3200-02",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Rice or chips?",
+        "zh": "要米饭还是薯条？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "visit-3200-07",
+        "replies": [
+          {
+            "en": "Rice, please.",
+            "zh": "要米饭，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3200-03"
+          },
+          {
+            "en": "Chips, please.",
+            "zh": "要薯条，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3200-03"
+          },
+          {
+            "en": "(Point to your choice)",
+            "zh": "（用手指示意）",
+            "tag": "point",
+            "nextLineId": "visit-3200-03"
+          }
+        ],
+        "example": true
+      },
+      {
+        "id": "visit-3200-03",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Hot or mild?",
+        "zh": "要辣的还是不辣的？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Spicy or mild? Mild is not spicy.",
+          "zh": "辣的还是不辣的？Mild 是不辣的。"
+        },
+        "replies": [
+          {
+            "en": "Mild, please.",
+            "zh": "不辣的，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3200-04"
+          },
+          {
+            "en": "Hot, please.",
+            "zh": "辣的，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3200-04"
+          }
+        ],
+        "example": true
+      },
+      {
+        "id": "visit-3200-04",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Mind the plate, it's hot.",
+        "zh": "小心盘子，很烫。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Careful — the plate is hot.",
+          "zh": "小心——盘子很烫。"
+        },
+        "replies": [
+          {
+            "en": "Thank you.",
+            "zh": "谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3200-05"
+          },
+          {
+            "en": "(Nod and pick up tray carefully)",
+            "zh": "（点点头，小心端好托盘）",
+            "tag": "quiet",
+            "nextLineId": "visit-3200-05"
+          }
+        ]
+      },
+      {
+        "id": "visit-3200-05",
+        "role": "staff",
+        "kind": "dir",
+        "en": "That's six pounds fifty.",
+        "zh": "一共六镑五十。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Six pounds fifty. Card or cash?",
+          "zh": "六镑五十。刷卡还是现金？"
+        },
+        "replies": [
+          {
+            "en": "Card, please.",
+            "zh": "刷卡，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3200-06"
+          },
+          {
+            "en": "(Tap card)",
+            "zh": "（轻触刷卡）",
+            "tag": "point",
+            "nextLineId": "visit-3200-06"
+          }
+        ],
+        "example": true
+      },
+      {
+        "id": "visit-3200-06",
+        "role": "staff",
+        "kind": "dir",
+        "en": "Do you need a receipt?",
+        "zh": "需要小票吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Would you like a receipt? Yes or no.",
+          "zh": "需要小票吗？要或不要都可以。"
+        },
+        "replies": [
+          {
+            "en": "No receipt, thanks.",
+            "zh": "不用小票，谢谢。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Enjoy your lunch!",
+              "zh": "祝用餐愉快！"
+            }
+          },
+          {
+            "en": "Yes, please.",
+            "zh": "要的，谢谢。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Here you go!",
+              "zh": "给您！"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3200-07",
+        "role": "staff",
+        "kind": "repeat",
+        "en": "Rice or chips? Rice is fine.",
+        "zh": "米饭还是薯条？选米饭也行。",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 0.1,
+        "example": true
+      },
+      {
+        "id": "visit-3200-08",
+        "role": "worker",
+        "kind": "bg",
+        "en": "Two portions, going out!",
+        "zh": "两份出餐！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_grandpa",
+        "source": "entity:worker",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3200-09",
+        "role": "worker",
+        "kind": "bg",
+        "en": "Behind! Hot!",
+        "zh": "后面！小心烫！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:worker",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "厨房里的提醒，不是在对你发火。"
+      },
+      {
+        "id": "visit-3200-10",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Trays are over there.",
+        "zh": "托盘在那边。",
+        "tags": [],
+        "voice": "ie_f_moira",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3200-11",
+        "role": "student",
+        "kind": "bg",
+        "en": "Can I have extra sauce?",
+        "zh": "能多加点酱吗？",
+        "tags": [],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "example": true
+      },
+      {
+        "id": "visit-3200-12",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is that gluten-free?",
+        "zh": "这个不含麸质吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "example": true,
+        "pairWith": "visit-3200-13"
+      },
+      {
+        "id": "visit-3200-13",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Let me check for you.",
+        "zh": "我帮你确认一下。",
+        "tags": [],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3200-12"
+      },
+      {
+        "id": "visit-3200-14",
+        "role": "student",
+        "kind": "bg",
+        "en": "I'm so hungry.",
+        "zh": "我好饿。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3200-15",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Next, please!",
+        "zh": "下一位！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3201": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 6
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "visit-3201-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "Did you finish the problem set?",
+        "zh": "习题做完了吗？",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "I can't believe it's already week eight.",
+        "zh": "都第八周了，真不敢相信。",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Pass the salt?",
+        "zh": "递一下盐？",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Can I sit here?",
+        "zh": "我能坐这吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3201-05"
+      },
+      {
+        "id": "visit-3201-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Yeah, go for it.",
+        "zh": "可以，坐吧。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3201-04",
+        "note_zh": "go for it = 请便、尽管做。"
+      },
+      {
+        "id": "visit-3201-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Are you going to the talk at three?",
+        "zh": "你去三点的讲座吗？",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "Ha ha, stop it!",
+        "zh": "哈哈，别闹了！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "Mind your bag, please.",
+        "zh": "请注意你的包。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-09",
+        "role": "student",
+        "kind": "bg",
+        "en": "Where did you get that?",
+        "zh": "你在哪儿买的？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3201-10"
+      },
+      {
+        "id": "visit-3201-10",
+        "role": "student",
+        "kind": "bg",
+        "en": "The counter by the window.",
+        "zh": "窗边那个柜台。",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3201-09"
+      },
+      {
+        "id": "visit-3201-11",
+        "role": "student",
+        "kind": "bg",
+        "en": "Let's find a bigger table.",
+        "zh": "我们找张大点的桌子。",
+        "tags": [],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-12",
+        "role": "staff",
+        "kind": "pa",
+        "en": "Please put your trays on the trolley. Thank you.",
+        "zh": "请把托盘放到推车上，谢谢。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "au_f_karen",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-13",
+        "role": "student",
+        "kind": "bg",
+        "en": "Wait, which deadline is it?",
+        "zh": "等一下，是哪个截止日期？",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-14",
+        "role": "student",
+        "kind": "bg",
+        "en": "Shh, I'm on a call.",
+        "zh": "嘘，我在打电话。",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3201-15",
+        "role": "student",
+        "kind": "bg",
+        "en": "Cheers.",
+        "zh": "谢了。",
+        "tags": [
+          "unw",
+          "slang"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "也可以表示“谢谢”。"
+      }
+    ]
+  },
+  "visit-3202": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "tile_hall",
+    "lines": [
+      {
+        "id": "visit-3202-01",
+        "role": "student",
+        "kind": "dir",
+        "en": "Hey! Come and sit with us!",
+        "zh": "嘿！来和我们坐！",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Want to sit with us? No pressure.",
+          "zh": "想和我们一起坐吗？不勉强。"
+        },
+        "replies": [
+          {
+            "en": "Sure, for a few minutes.",
+            "zh": "好的，坐一会儿。",
+            "tag": "friend",
+            "staffReply": {
+              "en": "Great, pull up a chair!",
+              "zh": "太好了，拉把椅子过来！"
+            }
+          },
+          {
+            "en": "No, thank you.",
+            "zh": "不用了，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3202-02"
+          },
+          {
+            "en": "(Wave and find a quieter seat)",
+            "zh": "（挥挥手，找个安静的位置）",
+            "tag": "quiet",
+            "nextLineId": "visit-3202-02"
+          }
+        ]
+      },
+      {
+        "id": "visit-3202-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "No worries, maybe next time.",
+        "zh": "没关系，下次吧。",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3202-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "You alright?",
+        "zh": "你还好吗？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "这是打招呼；常见回应：Yeah, you?（示例）"
+      },
+      {
+        "id": "visit-3202-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is anyone using this plug?",
+        "zh": "有人在用这个插座吗？",
+        "tags": [],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3202-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "I've got a group meeting at four.",
+        "zh": "我四点有小组会议。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3202-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Can you proofread this for me?",
+        "zh": "你能帮我校对一下吗？",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3202-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "Don't forget to recycle.",
+        "zh": "别忘了做垃圾分类。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3202-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "I'm so tired. Is it Friday yet?",
+        "zh": "好累。今天周五了吗？",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3202-09",
+        "role": "student",
+        "kind": "ph",
+        "en": "Sorry, I'm just taking this call.",
+        "zh": "抱歉，我接个电话。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3202-10",
+        "role": "student",
+        "kind": "bg",
+        "en": "Cheers, mate.",
+        "zh": "谢了，哥们。",
+        "tags": [
+          "pair",
+          "slang"
+        ],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3202-11"
+      },
+      {
+        "id": "visit-3202-11",
+        "role": "student",
+        "kind": "bg",
+        "en": "No problem.",
+        "zh": "没事。",
+        "tags": [],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3202-10"
+      },
+      {
+        "id": "visit-3202-12",
+        "role": "student",
+        "kind": "bg",
+        "en": "Shall we study together?",
+        "zh": "一起学习吗？",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3203": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "corridor",
+    "lines": [
+      {
+        "id": "visit-3203-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "Which locker was mine?",
+        "zh": "我是哪个柜子来着？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3203-02"
+      },
+      {
+        "id": "visit-3203-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "Twenty-three.",
+        "zh": "二十三号。",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3203-01"
+      },
+      {
+        "id": "visit-3203-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Ugh, it's stuck.",
+        "zh": "唉，卡住了。",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3203-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry! Didn't see you there.",
+        "zh": "抱歉！没看到你。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3203-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Wait for me!",
+        "zh": "等等我！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3203-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Have you got the room number?",
+        "zh": "你有教室号吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3203-07"
+      },
+      {
+        "id": "visit-3203-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "It's on the timetable.",
+        "zh": "课表上有。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3203-06"
+      },
+      {
+        "id": "visit-3203-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "Quick, we're late.",
+        "zh": "快点，我们迟到了。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3203-09",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Excuse me, please keep the corridor clear.",
+        "zh": "打扰一下，请保持走廊畅通。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3203-10",
+        "role": "student",
+        "kind": "ph",
+        "en": "Yeah, I'll text you when I'm out.",
+        "zh": "好，我出来了发消息给你。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "in_m_rishi",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3204": {
+    "density": {
+      "calm": 1,
+      "busy": 1,
+      "overload": 2
+    },
+    "acousticType": "corridor",
+    "lines": [
+      {
+        "id": "visit-3204-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is anyone sitting here?",
+        "zh": "这里有人坐吗？",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3204-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "Shh, I'm trying to concentrate.",
+        "zh": "嘘，我在专心。",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3204-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, can I borrow a pen?",
+        "zh": "抱歉，能借支笔吗？",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3204-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Do you want to go over chapter three?",
+        "zh": "要一起过一遍第三章吗？",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3204-05",
+        "role": "student",
+        "kind": "ph",
+        "en": "I'll call you back in ten.",
+        "zh": "十分钟后回电话给你。",
+        "tags": [
+          "ph",
+          "whisper"
+        ],
+        "voice": "uk_m_reed",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3204-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, sorry.",
+        "zh": "抱歉，抱歉。",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3204-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "Thanks.",
+        "zh": "谢谢。",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3204-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "Almost done.",
+        "zh": "快做完了。",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3205": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "corridor",
+    "lines": [
+      {
+        "id": "visit-3205-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "The Wi-Fi's down again.",
+        "zh": "Wi-Fi 又断了。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3205-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "Try eduroam instead.",
+        "zh": "试试 eduroam。",
+        "tags": [
+          "fact"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "fact_ref": "before-eduroam"
+      },
+      {
+        "id": "visit-3205-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Have you tried turning it off and on again?",
+        "zh": "你试过关了再开吗？",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3205-04",
+        "role": "friend",
+        "kind": "dir",
+        "en": "Want me to come with you to the IT desk?",
+        "zh": "要我陪你去 IT 台吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:friend",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "I can walk with you to the IT desk.",
+          "zh": "我可以陪你一起去 IT 台。"
+        },
+        "replies": [
+          {
+            "en": "Yes, please.",
+            "zh": "好的，谢谢。",
+            "tag": "friend",
+            "staffReply": {
+              "en": "Let's go up to floor two together.",
+              "zh": "我们一起去二层吧。"
+            }
+          },
+          {
+            "en": "No, thanks. I'll go.",
+            "zh": "不用了，谢谢，我自己去就行。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Okay, message me if you need anything.",
+              "zh": "好的，有需要发消息给我。"
+            }
+          },
+          {
+            "en": "(Nod)",
+            "zh": "（点点头）",
+            "tag": "point",
+            "staffReply": {
+              "en": "I'm right here with you.",
+              "zh": "我陪着你一起去。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3205-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "I've been waiting for it to load for ages.",
+        "zh": "我等它加载等了好久。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "for ages = 很久。"
+      },
+      {
+        "id": "visit-3205-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Can I charge my phone here?",
+        "zh": "我能在这儿给手机充电吗？",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3205-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "The group chat's blowing up.",
+        "zh": "群聊炸了。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "blowing up = 消息刷屏非常多。"
+      },
+      {
+        "id": "visit-3205-08",
+        "role": "student",
+        "kind": "ph",
+        "en": "Yeah, I'm in the study area. Can you hear me?",
+        "zh": "对，我在自习区。你听得到我吗？",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_flo",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3205-09",
+        "role": "staff",
+        "kind": "bg",
+        "en": "If you're stuck, the IT desk is on level two.",
+        "zh": "如果卡住了，IT 台在二层。",
+        "tags": [
+          "fact"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "fact_ref": "support-one-desk-it"
+      },
+      {
+        "id": "visit-3205-10",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is this seat free?",
+        "zh": "这个座位空着吗？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3208": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 5
+    },
+    "acousticType": "corridor",
+    "lines": [
+      {
+        "id": "visit-3208-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "Wait, wait, let me finish — and then he…",
+        "zh": "等等，让我说完——然后他……",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3208-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, can I get through?",
+        "zh": "不好意思，能让我过一下吗？",
+        "tags": [
+          "pair",
+          "unw"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3208-03"
+      },
+      {
+        "id": "visit-3208-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Oh, sorry! Go ahead.",
+        "zh": "哦，抱歉！您先请。",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3208-02"
+      },
+      {
+        "id": "visit-3208-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Did you see that poster for the society thing?",
+        "zh": "你看到社团那张海报了吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3208-05"
+      },
+      {
+        "id": "visit-3208-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "I'm thinking of joining.",
+        "zh": "我想加入。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3208-04"
+      },
+      {
+        "id": "visit-3208-06",
+        "role": "student",
+        "kind": "dir",
+        "en": "Hey, are you going to the two o'clock? Want to walk together?",
+        "zh": "嘿，你去两点的课吗？一起走？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Going to the two o’clock? Want to walk together?",
+          "zh": "要去两点的课吗？要一起走吗？"
+        },
+        "replies": [
+          {
+            "en": "Sure, let's go.",
+            "zh": "好呀，一起走。",
+            "tag": "friend",
+            "staffReply": {
+              "en": "Great, lead the way.",
+              "zh": "太好了，一起走吧。"
+            }
+          },
+          {
+            "en": "No, thank you.",
+            "zh": "不用了，谢谢。",
+            "tag": "phrase",
+            "nextLineId": "visit-3208-07"
+          },
+          {
+            "en": "(Nod and smile)",
+            "zh": "（点点头）",
+            "tag": "point",
+            "staffReply": {
+              "en": "Cool, see you in there!",
+              "zh": "好，教室见！"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3208-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "No worries, see you there.",
+        "zh": "没关系，那儿见。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3208-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "Excuse me. Sorry.",
+        "zh": "借过。抱歉。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3208-09",
+        "role": "student",
+        "kind": "bg",
+        "en": "Mind the door!",
+        "zh": "小心门！",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3208-10",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is this the right way?",
+        "zh": "是这个方向吗？",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3210": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "lecture",
+    "lines": [
+      {
+        "id": "visit-3210-01",
+        "role": "lecturer",
+        "kind": "pa",
+        "en": "Right, let's get started. Can everyone settle down, please?",
+        "zh": "好，我们开始吧。请大家安静下来。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "visit-3210-02",
+        "role": "lecturer",
+        "kind": "dir",
+        "en": "Can you hear me at the back?",
+        "zh": "后面听得到我吗？",
+        "tags": [
+          "dir",
+          "pa"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "entity:lecturer",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Can everyone hear me clearly?",
+          "zh": "大家都能听清楚吗？"
+        },
+        "replies": [
+          {
+            "en": "(Nod or thumbs up)",
+            "zh": "（点头或比个手势）",
+            "tag": "point",
+            "staffReply": {
+              "en": "Great, thank you.",
+              "zh": "很好，谢谢。"
+            }
+          },
+          {
+            "en": "(No need to reply — addressed to the whole room)",
+            "zh": "（这是对全班说的，可以不回应）",
+            "tag": "quiet",
+            "staffReply": {
+              "en": "Lovely, let us begin.",
+              "zh": "好，我们开始。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3210-03",
+        "role": "lecturer",
+        "kind": "pa",
+        "en": "Today we'll look at three key ideas.",
+        "zh": "今天我们讲三个要点。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "au_f_karen",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "visit-3210-04",
+        "role": "lecturer",
+        "kind": "pa",
+        "en": "Any questions so far?",
+        "zh": "目前有问题吗？",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "visit-3210-05",
+        "role": "lecturer",
+        "kind": "pa",
+        "en": "Good question.",
+        "zh": "问得好。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_f_shelley",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "visit-3210-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is this on the exam?",
+        "zh": "这个会考吗？",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3210-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "Did you get that last slide?",
+        "zh": "最后一张幻灯片你抄下来了吗？",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3210-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "Can you send me the notes?",
+        "zh": "能把笔记发给我吗？",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3210-09",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry.",
+        "zh": "抱歉。",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3210-10",
+        "role": "lecturer",
+        "kind": "pa",
+        "en": "If you need to step out, just go. No need to ask.",
+        "zh": "需要出去的话，直接去，不必问。",
+        "tags": [
+          "pa",
+          "fact"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1,
+        "whatIfOnly": true,
+        "fact_ref": "rules-lecture-toilet"
+      },
+      {
+        "id": "visit-3210-11",
+        "role": "student",
+        "kind": "bg",
+        "en": "I need the loo.",
+        "zh": "我想上厕所。",
+        "tags": [
+          "whisper",
+          "slang",
+          "pair"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "whatIfOnly": true,
+        "note_zh": "loo = 洗手间（英式口语）。",
+        "example": true,
+        "pairWith": "visit-3210-12"
+      },
+      {
+        "id": "visit-3210-12",
+        "role": "student",
+        "kind": "bg",
+        "en": "Just go, it's fine.",
+        "zh": "去吧，没事。",
+        "tags": [
+          "whisper"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3210-11",
+        "whatIfOnly": true,
+        "example": true
+      }
+    ]
+  },
+  "visit-3188": {
+    "density": {
+      "calm": 1,
+      "busy": 3,
+      "overload": 6
+    },
+    "acousticType": "classroom",
+    "lines": [
+      {
+        "id": "visit-3188-01",
+        "role": "lecturer",
+        "kind": "dir",
+        "en": "Right, in your groups, discuss question two.",
+        "zh": "好，小组内讨论第二题。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "entity:lecturer",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Discuss question two in your groups. Take your time.",
+          "zh": "请在小组内讨论第二题，不着急。"
+        },
+        "replies": [
+          {
+            "en": "Can I add something?",
+            "zh": "我可以补充一点吗？",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Yes, please go ahead!",
+              "zh": "当然可以，请说！"
+            }
+          },
+          {
+            "en": "(Raise your hand)",
+            "zh": "（举手示意）",
+            "tag": "point",
+            "staffReply": {
+              "en": "Go ahead — we are listening.",
+              "zh": "请说，大家都在听。"
+            }
+          },
+          {
+            "en": "(Write your idea down to share in chat)",
+            "zh": "（写下想法，稍后发在聊天区）",
+            "tag": "note",
+            "staffReply": {
+              "en": "Great idea to share in the chat.",
+              "zh": "发在聊天区也很好。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3188-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "I think the main point is…",
+        "zh": "我觉得重点是……",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3188-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "But what about the second study?",
+        "zh": "那第二项研究呢？",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3188-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Exactly, that's what I meant.",
+        "zh": "没错，我就是这个意思。",
+        "tags": [],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3188-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, go on.",
+        "zh": "抱歉，你继续。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3188-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Can I just add something?",
+        "zh": "我可以补充一点吗？",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "指南里的固定实用短句，用来自然加入讨论。"
+      },
+      {
+        "id": "visit-3188-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "Does anyone want to start?",
+        "zh": "有人想先说吗？",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3188-08",
+        "role": "student",
+        "kind": "bg",
+        "en": "Hmm, I disagree a little.",
+        "zh": "嗯，我不太同意。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3188-09",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, I didn't catch that. Could you repeat?",
+        "zh": "抱歉，没听清，能再说一遍吗？",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "示范：讨论中随时可以请别人再说一遍。"
+      },
+      {
+        "id": "visit-3188-10",
+        "role": "student",
+        "kind": "bg",
+        "en": "Who's taking notes?",
+        "zh": "谁来记笔记？",
+        "tags": [],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3188-11",
+        "role": "student",
+        "kind": "bg",
+        "en": "Mm-hm. Right.",
+        "zh": "嗯哼。对。",
+        "tags": [
+          "unw"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "这是“我在听”的回应，不需要接话。"
+      },
+      {
+        "id": "visit-3188-12",
+        "role": "student",
+        "kind": "bg",
+        "en": "We're going round in circles.",
+        "zh": "我们在原地打转。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "going round in circles = 讨论一直在重复打转。"
+      },
+      {
+        "id": "visit-3188-13",
+        "role": "lecturer",
+        "kind": "bg",
+        "en": "Time check — five minutes left.",
+        "zh": "看一下时间，还剩五分钟。",
+        "tags": [],
+        "voice": "uk_m_daniel",
+        "source": "entity:lecturer",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3188-14",
+        "role": "student",
+        "kind": "bg",
+        "en": "Ha ha, fair enough.",
+        "zh": "哈哈，有道理。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "note_zh": "fair enough = 说得有理、可以理解。"
+      },
+      {
+        "id": "visit-3188-15",
+        "role": "lecturer",
+        "kind": "dir",
+        "en": "Take a minute to think. Write ideas in the chat too.",
+        "zh": "先想一分钟，也可以把想法写在聊天区。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:lecturer",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "Take a minute to think, or use the chat.",
+          "zh": "先想一分钟，或者直接在聊天区写下来。"
+        },
+        "replies": [
+          {
+            "en": "(Write your idea in the chat)",
+            "zh": "（在聊天区写下想法）",
+            "tag": "note",
+            "staffReply": {
+              "en": "Thanks for sharing that in the chat!",
+              "zh": "谢谢你在聊天区分享这个想法！"
+            }
+          },
+          {
+            "en": "Can I add something?",
+            "zh": "我可以补充一点吗？",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Yes, please go ahead.",
+              "zh": "好的，请说。"
+            }
+          }
+        ],
+        "whatIfOnly": true
+      }
+    ]
+  },
+  "visit-3206": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "stairs",
+    "lines": [
+      {
+        "id": "visit-3206-01",
+        "role": "student",
+        "kind": "bg",
+        "en": "Careful, the stairs are busy.",
+        "zh": "小心，楼梯人很多。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3206-02",
+        "role": "student",
+        "kind": "bg",
+        "en": "The lecture ran over again.",
+        "zh": "又拖堂了。",
+        "tags": [],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3206-03",
+        "role": "student",
+        "kind": "bg",
+        "en": "Is there a match on tonight?",
+        "zh": "今晚有比赛吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "in_m_rishi",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "visit-3206-04"
+      },
+      {
+        "id": "visit-3206-04",
+        "role": "student",
+        "kind": "bg",
+        "en": "Yeah, it'll be rammed.",
+        "zh": "有，会挤满人。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "za_f_tessa",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "visit-3206-03",
+        "note_zh": "rammed = 非常拥挤。"
+      },
+      {
+        "id": "visit-3206-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "Shall we wait it out?",
+        "zh": "要不要等一等再走？",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3206-06",
+        "role": "student",
+        "kind": "bg",
+        "en": "Hold the handrail.",
+        "zh": "扶好扶手。",
+        "tags": [],
+        "voice": "uk_f_sandy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3206-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "I'm going to grab a drink before the train.",
+        "zh": "我上火车前去买杯喝的。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3206-08",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Please hold the handrail.",
+        "zh": "请扶好扶手。",
+        "tags": [],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3206-09",
+        "role": "student",
+        "kind": "bg",
+        "en": "Sorry, can I squeeze past?",
+        "zh": "不好意思，我能挤过去吗？",
+        "tags": [
+          "unw"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "visit-3207": {
+    "density": {
+      "calm": 1,
+      "busy": 2,
+      "overload": 4
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "visit-3207-01",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Come on, we'll miss kick-off!",
+        "zh": "快点，要赶不上开球了！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3207-02",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Evening. Busy out there tonight.",
+        "zh": "晚上好。外面今晚人很多。",
+        "tags": [],
+        "voice": "au_f_karen",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3207-03",
+        "role": "staff",
+        "kind": "dir",
+        "en": "You can wait inside if you'd like.",
+        "zh": "你想的话可以在里面等。",
+        "tags": [
+          "dir",
+          "fact"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "No rush. You can wait inside until it is quieter.",
+          "zh": "不着急，你可以在楼里等人少一点再走。"
+        },
+        "replies": [
+          {
+            "en": "Thank you, I might wait a bit.",
+            "zh": "谢谢，我先等一会儿。",
+            "tag": "wait",
+            "staffReply": {
+              "en": "Of course, the building is open till ten.",
+              "zh": "当然可以，大楼对学生开放到晚上十点。"
+            }
+          },
+          {
+            "en": "Thanks, I will head out now.",
+            "zh": "谢谢，我现在出去。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Take care getting home.",
+              "zh": "回家路上注意安全。"
+            }
+          }
+        ],
+        "fact_ref": "matchday-wait-buildings"
+      },
+      {
+        "id": "visit-3207-04",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Have you got the tickets?",
+        "zh": "票带了吗？",
+        "tags": [],
+        "voice": "ie_f_moira",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3207-05",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "It's freezing out there.",
+        "zh": "外面冷死了。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3207-06",
+        "role": "visitor",
+        "kind": "ph",
+        "en": "We're just leaving now. See you at the ground.",
+        "zh": "我们刚出发，球场见。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3207-07",
+        "role": "student",
+        "kind": "bg",
+        "en": "Do you want to wait until it quietens down?",
+        "zh": "要不要等人少一点再走？",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "visit-3207-08",
+        "role": "friend",
+        "kind": "dir",
+        "en": "Want to wait here for a bit?",
+        "zh": "要在这儿等一会儿吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:friend",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "We can wait here together if you want.",
+          "zh": "如果你想的话，我们可以一起在这儿等。"
+        },
+        "replies": [
+          {
+            "en": "Yes, let us wait a few minutes.",
+            "zh": "好，我们先等几分钟。",
+            "tag": "wait",
+            "staffReply": {
+              "en": "Sounds good, no rush at all.",
+              "zh": "好呀，一点都不着急。"
+            }
+          },
+          {
+            "en": "Let us walk to the station together.",
+            "zh": "我们一起走到车站吧。",
+            "tag": "friend",
+            "staffReply": {
+              "en": "Sure, stay right beside me.",
+              "zh": "没问题，我走在你旁边。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visit-3207-09",
+        "role": "staff",
+        "kind": "bg",
+        "en": "Door's open. Go ahead.",
+        "zh": "门开着，请吧。",
+        "tags": [],
+        "voice": "in_f_tara",
+        "source": "entity:staff",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      }
+    ]
+  },
+  "aquatics-matchday": {
+    "density": {
+      "calm": 1,
+      "busy": 4,
+      "overload": 6
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "aquatics-matchday-01",
+        "role": "steward",
+        "kind": "pa",
+        "en": "Keep to the left for the station, please.",
+        "zh": "前往车站请靠左通行。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-matchday-02",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "What a match! Crowd is huge tonight.",
+        "zh": "今晚比赛好热闹，人真多。",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-matchday-03",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Wait up, stay together by the bridge!",
+        "zh": "等等，过桥别走散了！",
+        "tags": [
+          "loud",
+          "pair"
+        ],
+        "voice": "uk_m_grandpa",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "aquatics-matchday-04"
+      },
+      {
+        "id": "aquatics-matchday-04",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Right behind you!",
+        "zh": "就在你后面！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "aquatics-matchday-03"
+      },
+      {
+        "id": "aquatics-matchday-05",
+        "role": "student",
+        "kind": "bg",
+        "en": "So many people walking towards us.",
+        "zh": "好多人朝我们迎面走来。",
+        "tags": [],
+        "voice": "uk_m_reed",
+        "source": "entity:student",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-matchday-06",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Excuse me, sorry, coming through!",
+        "zh": "借过，抱歉，让一下！",
+        "tags": [
+          "loud",
+          "unw"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-matchday-07",
+        "role": "kid",
+        "kind": "kid",
+        "en": "Dad, can we get chips on the way?",
+        "zh": "爸爸，路上能买份薯条吗？",
+        "tags": [
+          "kid",
+          "pair"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:kid",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "example": true,
+        "pairWith": "aquatics-matchday-08"
+      },
+      {
+        "id": "aquatics-matchday-08",
+        "role": "parent",
+        "kind": "bg",
+        "en": "Hold my hand first, it is busy.",
+        "zh": "先牵好我的手，这儿人多。",
+        "tags": [],
+        "voice": "uk_m_daniel",
+        "source": "entity:parent",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "aquatics-matchday-07"
+      },
+      {
+        "id": "aquatics-matchday-09",
+        "role": "visitor",
+        "kind": "ph",
+        "en": "We are by the Aquatics Centre now.",
+        "zh": "我们现在在水上运动中心这边。",
+        "tags": [
+          "ph"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "aquatics-matchday-10",
+        "role": "friend",
+        "kind": "dir",
+        "en": "Want to pause by the planters for a minute?",
+        "zh": "要在花箱旁先停一分钟吗？",
+        "tags": [
+          "dir"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:friend",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "We can stop by the planters until it clears.",
+          "zh": "我们可以先在花箱旁停一下，等这波人过去。"
+        },
+        "replies": [
+          {
+            "en": "Yes, let us pause here.",
+            "zh": "好，我们先停一会儿。",
+            "tag": "wait",
+            "staffReply": {
+              "en": "Good idea. Take a breath.",
+              "zh": "好主意，喘口气。"
+            }
+          },
+          {
+            "en": "Let us keep walking along the edge.",
+            "zh": "我们沿着边上慢慢往前走吧。",
+            "tag": "quiet",
+            "staffReply": {
+              "en": "Right beside you.",
+              "zh": "我就在你旁边。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "westfield": {
+    "density": {
+      "calm": 1,
+      "busy": 4,
+      "overload": 6
+    },
+    "acousticType": "outdoor",
+    "lines": [
+      {
+        "id": "westfield-01",
+        "role": "steward",
+        "kind": "pa",
+        "en": "Please stop here for a moment.",
+        "zh": "请在这里稍等。",
+        "tags": [
+          "pa",
+          "fact"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1,
+        "fact_ref": "matchday-stop-go"
+      },
+      {
+        "id": "westfield-02",
+        "role": "steward",
+        "kind": "pa",
+        "en": "Thank you. You can go now, slowly please.",
+        "zh": "谢谢，现在可以走了，请慢慢走。",
+        "tags": [
+          "pa",
+          "fact"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1,
+        "fact_ref": "matchday-stop-go"
+      },
+      {
+        "id": "westfield-03",
+        "role": "steward",
+        "kind": "pa",
+        "en": "Please follow the stewards' directions.",
+        "zh": "请听从引导员的指示。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "ie_f_moira",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "westfield-04",
+        "role": "steward",
+        "kind": "pa",
+        "en": "Keep moving, please.",
+        "zh": "请继续前进。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "uk_m_daniel",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      },
+      {
+        "id": "westfield-05",
+        "role": "steward",
+        "kind": "dir",
+        "en": "You alright there? Station's just ahead.",
+        "zh": "你还好吗？车站就在前面。",
+        "tags": [
+          "dir",
+          "unw"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:steward",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatId": "westfield-06",
+        "replies": [
+          {
+            "en": "Thank you.",
+            "zh": "谢谢。",
+            "tag": "phrase",
+            "staffReply": {
+              "en": "Have a safe trip home.",
+              "zh": "祝你一路平安。"
+            }
+          },
+          {
+            "en": "Which way is the station?",
+            "zh": "请问车站往哪边走？",
+            "tag": "help",
+            "nextLineId": "westfield-06"
+          },
+          {
+            "en": "(Show \"Station?\" on phone screen)",
+            "zh": "（出示手机上的“Station?”）",
+            "tag": "note",
+            "nextLineId": "westfield-06"
+          },
+          {
+            "en": "(Nod)",
+            "zh": "（点点头）",
+            "tag": "point",
+            "staffReply": {
+              "en": "Straight ahead when the sign says Go.",
+              "zh": "亮 Go 牌时直走就是。"
+            }
+          }
+        ],
+        "note_zh": "工作人员在确认你是否需要指引。"
+      },
+      {
+        "id": "westfield-06",
+        "role": "steward",
+        "kind": "repeat",
+        "en": "Station. Straight ahead.",
+        "zh": "车站。一直往前。",
+        "tags": [],
+        "voice": "ie_f_moira",
+        "source": "entity:steward",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 0.1
+      },
+      {
+        "id": "westfield-07",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Come on, we'll be late!",
+        "zh": "快点，我们要迟到了！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "westfield-08",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Where's Dan? Has anyone seen Dan?",
+        "zh": "丹呢？有人看到丹吗？",
+        "tags": [
+          "loud"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "westfield-09",
+        "role": "kid",
+        "kind": "kid",
+        "en": "Mum, I can't see!",
+        "zh": "妈妈，我看不到！",
+        "tags": [
+          "kid",
+          "pair"
+        ],
+        "voice": "uk_f_flo",
+        "source": "entity:kid",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "westfield-10"
+      },
+      {
+        "id": "westfield-10",
+        "role": "parent",
+        "kind": "bg",
+        "en": "Hold my hand, okay?",
+        "zh": "抓紧我的手，好吗？",
+        "tags": [],
+        "voice": "uk_f_grandma",
+        "source": "entity:parent",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "westfield-09"
+      },
+      {
+        "id": "westfield-11",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Excuse me, sorry, excuse me!",
+        "zh": "借过，抱歉，借过！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "ie_f_moira",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "westfield-12",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Don't push!",
+        "zh": "别推！",
+        "tags": [
+          "loud"
+        ],
+        "voice": "au_f_karen",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "westfield-13",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Is that the station?",
+        "zh": "那是车站吗？",
+        "tags": [
+          "pair"
+        ],
+        "voice": "uk_m_eddy",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "pairWith": "westfield-14"
+      },
+      {
+        "id": "westfield-14",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "Yeah, just there.",
+        "zh": "对，就在那儿。",
+        "tags": [],
+        "voice": "uk_f_flo",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1,
+        "replyTo": "westfield-13"
+      },
+      {
+        "id": "westfield-15",
+        "role": "visitor",
+        "kind": "ph",
+        "en": "I can't hear you, it's too loud!",
+        "zh": "太吵了，我听不见你！",
+        "tags": [
+          "ph",
+          "loud"
+        ],
+        "voice": "uk_m_rocko",
+        "source": "phone",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "westfield-16",
+        "role": "visitor",
+        "kind": "bg",
+        "en": "I'm starving.",
+        "zh": "我饿坏了。",
+        "tags": [
+          "slang"
+        ],
+        "voice": "uk_f_grandma",
+        "source": "entity:visitor",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 14,
+        "weight": 1
+      },
+      {
+        "id": "westfield-17",
+        "role": "friend",
+        "kind": "dir",
+        "en": "I'm here. Just tell me when you want to go.",
+        "zh": "我在这儿。想走的时候告诉我。",
+        "tags": [
+          "dir"
+        ],
+        "voice": "in_f_tara",
+        "source": "entity:friend",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 28,
+        "weight": 1.4,
+        "repeatLine": {
+          "en": "No rush. Tell me when you are ready.",
+          "zh": "不着急，你准备好时告诉我。"
+        },
+        "replies": [
+          {
+            "en": "Let us wait a moment first.",
+            "zh": "我们先等一下吧。",
+            "tag": "wait",
+            "staffReply": {
+              "en": "Sure, right here with you.",
+              "zh": "好的，我陪你在这儿等。"
+            }
+          },
+          {
+            "en": "I am ready to walk to the station.",
+            "zh": "我准备好去车站了。",
+            "tag": "friend",
+            "staffReply": {
+              "en": "Great, let us head over.",
+              "zh": "好，我们一起过去。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "westfield-18",
+        "role": "steward",
+        "kind": "pa",
+        "en": "Thank you. Have a safe journey.",
+        "zh": "谢谢，祝一路平安。",
+        "tags": [
+          "pa"
+        ],
+        "voice": "ie_f_moira",
+        "source": "pa",
+        "loadMin": 0,
+        "loadMax": 10,
+        "cooldown": 22,
+        "weight": 1
+      }
+    ]
+  }
+}

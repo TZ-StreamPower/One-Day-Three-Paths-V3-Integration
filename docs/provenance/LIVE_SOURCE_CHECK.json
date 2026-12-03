@@ -1,0 +1,83 @@
+{
+  "reference_origin": "https://c3dd9ae3.ucl-east-first-person-game.pages.dev",
+  "check_date": "3 December 2026",
+  "results": [
+    {
+      "file": "index.html",
+      "matches_live": true,
+      "bytes": 3135,
+      "sha256": "c5b62240fb383c5b24666605e10488bf66519cbfbe9cba6abd2d390db4c1f569",
+      "http_read_ok": true
+    },
+    {
+      "file": "src/engine.js",
+      "matches_live": true,
+      "bytes": 20937,
+      "sha256": "45d7242de592595d819cd35b14e83fe8c2d1974b2a9f75c4daaec31e47b24f8c",
+      "http_read_ok": true
+    },
+    {
+      "file": "src/ui/panel.js",
+      "matches_live": true,
+      "bytes": 12751,
+      "sha256": "27cfbe46df60d7b8a09fcfa27a63b6c97c2f3ec8b5e410631b71e68260f7b7bc",
+      "http_read_ok": true
+    },
+    {
+      "file": "src/ui/choices.js",
+      "matches_live": true,
+      "bytes": 12504,
+      "sha256": "60b09b7fde70de35ed8f5032ec8f0b41d7549f2097e3e0105a550537bf4dd91f",
+      "http_read_ok": true
+    },
+    {
+      "file": "src/modes.js",
+      "matches_live": true,
+      "bytes": 3253,
+      "sha256": "6f68251a51f320d45f2d55edb2a63a41d8ec2e367fd9f3ad027183d11ad2c27d",
+      "http_read_ok": true
+    },
+    {
+      "file": "src/prologue.js",
+      "matches_live": true,
+      "bytes": 18773,
+      "sha256": "7c5aaf5ec6a1a2dd1f0cf9f5ed424342c59b6be0352acb9b86cc0fc877c9c4d6",
+      "http_read_ok": true
+    },
+    {
+      "file": "src/ending.js",
+      "matches_live": true,
+      "bytes": 40959,
+      "sha256": "4a58b8068c500dc0c384ff79437af51b1eef49407cdf1650bd823609a69ef3ce",
+      "http_read_ok": true
+    },
+    {
+      "file": "src/core/i18n.js",
+      "matches_live": true,
+      "bytes": 38042,
+      "sha256": "52583d558db122ea689f1efeed1cc85eb9c5a7e1e776b431e6b5ff5d4dea819a",
+      "http_read_ok": true
+    },
+    {
+      "file": "styles/ui.css",
+      "matches_live": true,
+      "bytes": 42490,
+      "sha256": "8d79f9046dc32154a2b0d2c05035fb99fdfe46859e9ebfd4e5198c11946ccc61",
+      "http_read_ok": true
+    },
+    {
+      "file": "content/en-GB/scenes.json",
+      "matches_live": true,
+      "bytes": 93973,
+      "sha256": "a8d26f2a434c5061c35f326b1030b5fc112dc63bb1f23c6074743f2c8066de3a",
+      "http_read_ok": true
+    },
+    {
+      "file": "assets/scenes/manifest.json",
+      "matches_live": true,
+      "bytes": 4705,
+      "sha256": "28f30a9266a810c3a2f9e21e5ffd01b81b40413a3fe754e0100d4e03987d7858",
+      "http_read_ok": true
+    }
+  ]
+}

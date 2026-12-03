@@ -1,0 +1,310 @@
+{
+  "sceneId": "17_visit-3204",
+  "id": "visit-3204",
+  "order": 21,
+  "image": "17_visit-3204.jpg",
+  "horizonY": 800,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 460,
+    "yFar": 825,
+    "hFar": 55
+  },
+  "walkable": [
+    [
+      [
+        336,
+        824
+      ],
+      [
+        378,
+        824
+      ],
+      [
+        482,
+        888
+      ],
+      [
+        482,
+        906
+      ],
+      [
+        662,
+        906
+      ],
+      [
+        702,
+        948
+      ],
+      [
+        762,
+        964
+      ],
+      [
+        762,
+        1024
+      ],
+      [
+        1024,
+        1166
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ],
+      [
+        0,
+        1110
+      ],
+      [
+        456,
+        1110
+      ],
+      [
+        452,
+        965
+      ],
+      [
+        380,
+        885
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-study-desks",
+      "poly": [
+        [
+          0,
+          820
+        ],
+        [
+          335,
+          820
+        ],
+        [
+          378,
+          885
+        ],
+        [
+          450,
+          965
+        ],
+        [
+          454,
+          1108
+        ],
+        [
+          0,
+          1108
+        ]
+      ]
+    },
+    {
+      "id": "white-bin",
+      "poly": [
+        [
+          484,
+          865
+        ],
+        [
+          532,
+          865
+        ],
+        [
+          532,
+          904
+        ],
+        [
+          484,
+          904
+        ]
+      ]
+    },
+    {
+      "id": "alcove-counter",
+      "poly": [
+        [
+          704,
+          885
+        ],
+        [
+          768,
+          885
+        ],
+        [
+          768,
+          962
+        ],
+        [
+          704,
+          950
+        ]
+      ]
+    },
+    {
+      "id": "right-wood-wall",
+      "poly": [
+        [
+          764,
+          955
+        ],
+        [
+          1024,
+          955
+        ],
+        [
+          1024,
+          1164
+        ],
+        [
+          764,
+          1022
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "right-wall-edge",
+      "line": [
+        [
+          764,
+          1022
+        ],
+        [
+          1024,
+          1164
+        ]
+      ]
+    },
+    {
+      "id": "far-end-doors",
+      "line": [
+        [
+          265,
+          820
+        ],
+        [
+          378,
+          820
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "study-hall-walk",
+      "points": [
+        [
+          408,
+          872
+        ],
+        [
+          468,
+          940
+        ],
+        [
+          568,
+          1060
+        ],
+        [
+          648,
+          1268
+        ],
+        [
+          705,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 54,
+      "width": 55
+    },
+    {
+      "id": "foreground-cross",
+      "points": [
+        [
+          -40,
+          1355
+        ],
+        [
+          512,
+          1355
+        ],
+        [
+          1064,
+          1355
+        ]
+      ],
+      "dir": "both",
+      "speed": 56,
+      "width": 80
+    }
+  ],
+  "anchors": [
+    {
+      "id": "study-sit-1",
+      "type": "sit",
+      "pos": [
+        345,
+        1035
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "study",
+      "height": 245
+    },
+    {
+      "id": "study-sit-2",
+      "type": "sit",
+      "pos": [
+        175,
+        1035
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "study",
+      "height": 245
+    },
+    {
+      "id": "study-sit-3",
+      "type": "sit",
+      "pos": [
+        295,
+        920
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "study",
+      "height": 170
+    },
+    {
+      "id": "study-sit-4",
+      "type": "sit",
+      "pos": [
+        225,
+        875
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "study",
+      "height": 140
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 1,
+    "busy": 2
+  },
+  "notes": "Quiet hall seating refuge. Left desk rows blocked with quiet study sit anchors; white bin, alcove counter and right wooden wall blocked."
+}

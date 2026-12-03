@@ -1,0 +1,196 @@
+{
+  "sceneId": "22_visit-3206",
+  "id": "visit-3206",
+  "order": 26,
+  "image": "22_visit-3206.jpg",
+  "horizonY": 690,
+  "entities": "low",
+  "scale": {
+    "yNear": 1120,
+    "hNear": 265,
+    "yFar": 695,
+    "hFar": 90
+  },
+  "walkable": [
+    [
+      [
+        295,
+        1044
+      ],
+      [
+        730,
+        1044
+      ],
+      [
+        974,
+        1118
+      ],
+      [
+        218,
+        1118
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "upper-stairs",
+      "poly": [
+        [
+          380,
+          690
+        ],
+        [
+          730,
+          690
+        ],
+        [
+          730,
+          1042
+        ],
+        [
+          380,
+          1042
+        ]
+      ]
+    },
+    {
+      "id": "lower-stairs",
+      "poly": [
+        [
+          0,
+          1122
+        ],
+        [
+          1024,
+          1122
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          0,
+          1536
+        ]
+      ]
+    },
+    {
+      "id": "left-railing",
+      "poly": [
+        [
+          0,
+          690
+        ],
+        [
+          295,
+          690
+        ],
+        [
+          295,
+          1122
+        ],
+        [
+          0,
+          1122
+        ]
+      ]
+    },
+    {
+      "id": "right-wall",
+      "poly": [
+        [
+          730,
+          690
+        ],
+        [
+          1024,
+          690
+        ],
+        [
+          1024,
+          1122
+        ],
+        [
+          975,
+          1122
+        ],
+        [
+          730,
+          1042
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "upper-step-edge",
+      "line": [
+        [
+          380,
+          1042
+        ],
+        [
+          730,
+          1042
+        ]
+      ]
+    },
+    {
+      "id": "lower-step-edge",
+      "line": [
+        [
+          218,
+          1120
+        ],
+        [
+          1024,
+          1120
+        ]
+      ]
+    },
+    {
+      "id": "top-double-doors",
+      "line": [
+        [
+          432,
+          692
+        ],
+        [
+          574,
+          692
+        ]
+      ]
+    }
+  ],
+  "lanes": [],
+  "anchors": [
+    {
+      "id": "landing-stand-1",
+      "type": "stand",
+      "pos": [
+        455,
+        1080
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "activity": "chat"
+    },
+    {
+      "id": "landing-stand-2",
+      "type": "stand",
+      "pos": [
+        565,
+        1080
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "chat"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 2
+  },
+  "notes": "LOW ENTITY SCENE: Staircase. Zero walking on stairs (lanes empty); upper and lower flights strictly blocked/barriered; only 2 stand anchors on the flat tiled mid-landing."
+}

@@ -1,0 +1,29 @@
+order	id	English title	场景名称	source	file
+1	station	Station	车站	illustrative	01_station.png
+2	station-stairs	Station stairs & handrails	站内楼梯与扶手	illustrative	01a_station-stairs.png
+3	station-subway-entry	Subway passage entry	地下通道入口	illustrative	01b_station-subway-entry.png
+4	station-subway-corridor	Olympic Park corridor	奥林匹克公园通道	illustrative	01c_station-subway-corridor.png
+5	station-ticket-hall	Glass ticket hall & barriers	玻璃售票大厅与闸机	illustrative	01d_station-ticket-hall.png
+6	construction-dog	Works & dog walker	施工与遛狗	illustrative	02_construction-dog.png
+7	aquatics	Aquatics landmark	Aquatics 地标	illustrative	03_aquatics.png
+8	visit-3189	Campus approach	校园入口路段	illustrative	04_visit-3189.jpg
+9	visit-3191	Outdoor path · 2	室外步道 · 2	illustrative	05_visit-3191.jpg
+10	visit-3192	Autumn tree path	秋日树荫步道	illustrative	06_visit-3192.jpg
+11	visit-3193	Campus plaza	校园广场	illustrative	07_visit-3193.jpg
+12	visit-3194	Orbit sculpture plaza	Orbit 雕塑广场	illustrative	08_visit-3194.jpg
+13	visit-3195	Campus atrium	校园中庭	illustrative	09_visit-3195.jpg
+14	visit-atrium-lobby	Campus atrium lobby	校园中庭大厅	illustrative	10_visit-atrium-lobby.png
+15	visit-3196	Entrance gates	入口闸机	illustrative	11_visit-3196.jpg
+16	visit-3199	Café counter	咖啡厅柜台	illustrative	12_visit-3199.jpg
+17	visit-3200	Food counter	餐食柜台	illustrative	13_visit-3200.jpg
+18	visit-3201	Dining hall	餐厅	illustrative	14_visit-3201.jpg
+19	visit-3202	Student commons	学生公共休息区	illustrative	15_visit-3202.jpg
+20	visit-3203	Locker corridor	储物柜走廊	illustrative	16_visit-3203.jpg
+21	visit-3204	Hall seating	走廊休息座位	illustrative	17_visit-3204.jpg
+22	visit-3205	Study commons	学习休息区	illustrative	18_visit-3205.jpg
+23	visit-3208	Corridor lobby	走廊大厅	illustrative	19_visit-3208.jpg
+24	visit-3210	Lecture theatre	阶梯教室	illustrative	20_visit-3210.jpg
+25	visit-3188	Classroom	教室	illustrative	21_visit-3188.jpg
+26	visit-3206	Staircase	楼梯	illustrative	22_visit-3206.jpg
+27	visit-3207	Campus entrance	校园入口	illustrative	23_visit-3207.jpg
+28	westfield	Westfield · return	Westfield 商场 · 回程终点	illustrative	24_westfield.png

@@ -1,0 +1,442 @@
+[
+  {
+    "id": "before-asq",
+    "category": "before",
+    "title": "申请者支持问卷（ASQ）",
+    "text": "你可以在 UCL 申请者支持问卷（Applicant Support Questionnaire，ASQ）中告知 UCL 你是自闭症人士。这是自愿的，并非必须填写。",
+    "source": "指南 · 到校之前",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-askucl",
+    "category": "before",
+    "title": "askUCL 与残障及神经多样性团队",
+    "text": "如需讨论可获得的支持，请通过 askUCL 联系残障与神经多样性团队。",
+    "source": "指南 · 到校之前",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-adjustments",
+    "category": "before",
+    "title": "合理学业调整",
+    "text": "咨询合理学业调整（Reasonable Academic Adjustments），即对学习或考核方式作出调整，例如提供讲座录音或延长考试时间。UCL 过去称之为 SoRA。",
+    "source": "指南 · 到校之前",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-welcome-postgrad",
+    "category": "before",
+    "title": "自闭症新生欢迎活动（研究生是否受邀）",
+    "text": "对于在 ASQ 中提到自闭症的申请者，UCL 会发送自闭症新生欢迎活动邀请。研究生是否也会收到邀请：还在确认中。",
+    "source": "指南 · 到校之前",
+    "status": "to_verify"
+  },
+  {
+    "id": "before-practice-walk",
+    "category": "before",
+    "title": "实地试走路线",
+    "text": "找一个较安静的时间实地走一遍路线，例如工作日早上 9:00 之前。",
+    "source": "指南 · 到校之前",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-ucl-go",
+    "category": "before",
+    "title": "UCL Go 应用",
+    "text": "下载 UCL Go 应用。你可以在应用中查看课表、电子邮件、Moodle 和校园地图。",
+    "source": "指南 · 到校之前",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-eduroam",
+    "category": "before",
+    "title": "eduroam Wi-Fi",
+    "text": "到校前，在手机和笔记本电脑上设置好 UCL 的 Wi-Fi 网络 eduroam。",
+    "source": "指南 · 到校之前",
+    "status": "confirmed"
+  },
+  {
+    "id": "building-marshgate",
+    "category": "campus",
+    "title": "Marshgate 地址",
+    "text": "Marshgate，7 Sidings Street，E20 2AE。",
+    "source": "指南 · 第 1 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "building-ops",
+    "category": "campus",
+    "title": "One Pool Street 地址",
+    "text": "One Pool Street，1 Pool Street，E20 2AF。",
+    "source": "指南 · 第 1 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "building-hours",
+    "category": "campus",
+    "title": "楼宇开放时间",
+    "text": "学生和教职员工每天 7:00 至 22:00 可进入；公众每天 9:00 至 18:00 可进入。假期和银行假日的时间可能会调整。",
+    "source": "指南 · 资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-shuttle-stopped",
+    "category": "route",
+    "title": "Stratford Station 出站与无台阶通行",
+    "text": "大多数学生从 Stratford Station 到校。免费接驳巴士已停运，因此多数人步行前往。从车站经奥林匹克公园出口可无台阶通行，并设有电梯。",
+    "source": "指南 · 第 1 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-ucl-main",
+    "category": "route",
+    "title": "UCL 前往 Marshgate 的步行路线（约 20 分钟）",
+    "text": "按照指示牌前往“奥林匹克公园”出口，乘电梯或自动扶梯上到一层（Level 1），穿过名为 The Street 的有顶通道（M&S 在左，H&M 在右，位于 Westfield 内，可能较明亮、繁忙），看到银色吉事果餐车后左转进入 Chesnut Walk，过马路后直走，伦敦水上运动中心在左边，穿过横跨运河的人行桥，左转进入两旁有树的小路步行 3 至 5 分钟，经过长混凝土长凳后即可到达 Marshgate 主入口。",
+    "source": "指南 · 第 1 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-montfichet",
+    "category": "route",
+    "title": "Montfichet Road 路线",
+    "text": "到 One Pool Street 约 10 分钟。地图应用通常推荐这条路线。沿着有公交车和火车通行的主干道走，全天都很吵，可停下来休息的地方很少。",
+    "source": "指南 · 第 1 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-stratford-cross",
+    "category": "route",
+    "title": "经 Stratford Cross 和 Carpenters Road 的较安静路线",
+    "text": "到 One Pool Street 约 13 分钟。清晨商店开门前比较安静。",
+    "source": "指南 · 第 1 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-stratford-cross-levels",
+    "category": "route",
+    "title": "Stratford Cross 实际噪声与人流",
+    "text": "经 Stratford Cross 和 Carpenters Road 的路线白天晚些时候可能更繁忙。实际噪声和人流情况：还在确认中。",
+    "source": "指南 · 第 1 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "route-step-free-all",
+    "category": "route",
+    "title": "各路线是否全程无台阶",
+    "text": "我们目前还不确定每条路线是否全程都无台阶。还在确认中。",
+    "source": "指南 · 第 1 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "cafe-public",
+    "category": "dining",
+    "title": "咖啡馆对公众开放",
+    "text": "UCL East 的咖啡馆也对公众开放，因此可能会比较繁忙。",
+    "source": "指南 · 第 2 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "cafe-busy-hours",
+    "category": "dining",
+    "title": "午餐繁忙时段",
+    "text": "咖啡馆通常在午餐时段最繁忙，大约是 12:00 至 14:00。可以试试 12:00 之前或 14:00 之后前往。",
+    "source": "指南 · 第 2 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "cafe-marshgate-location",
+    "category": "dining",
+    "title": "Marshgate 咖啡馆位置",
+    "text": "Marshgate 咖啡馆位于 Marshgate 底层。",
+    "source": "指南 · 第 2 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "cafe-marshgate-hours",
+    "category": "dining",
+    "title": "Marshgate 咖啡馆学期开放时间",
+    "text": "Marshgate 咖啡馆学期期间的开放时间：还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "refectory-hours",
+    "category": "dining",
+    "title": "Marshgate 餐厅开放时间",
+    "text": "假期期间仅供应午餐，时间为 11:30 至 14:30。学期期间的开放时间：还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "cafe-pool-street",
+    "category": "dining",
+    "title": "Pool Street 咖啡馆",
+    "text": "One Pool Street 底层（也可以从室外进入）。周一至周五 8:00 至 16:30 开放。",
+    "source": "指南 · 第 2 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "shop-pool-street-hours",
+    "category": "dining",
+    "title": "Pool Street 商店学期开放时间",
+    "text": "Pool Street 商店（One Pool Street，由学生会经营）学期期间的开放时间：还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "cafe-quietest-times",
+    "category": "dining",
+    "title": "咖啡馆最安静的时段",
+    "text": "我们目前还不清楚哪些时段最安静（需向咖啡师咨询）。还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "cafe-app-order",
+    "category": "dining",
+    "title": "能否通过应用提前点餐",
+    "text": "我们目前还不清楚能否通过应用提前点餐。还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "quiet-marshgate-qcr",
+    "category": "quiet",
+    "title": "静思室（Marshgate）",
+    "text": "Marshgate，A 核心区，一层。供学生安静休息、沉思或祈祷的空间。",
+    "source": "指南 · 第 2 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "quiet-ops-qcr",
+    "category": "quiet",
+    "title": "静思室（One Pool Street）",
+    "text": "One Pool Street：不同来源对它位于一层还是二层说法不一。还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "quiet-library",
+    "category": "quiet",
+    "title": "Marshgate 图书馆",
+    "text": "位于 Marshgate 二层；图书馆通常比较安静。",
+    "source": "指南 · 第 2 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "quiet-library-floor",
+    "category": "quiet",
+    "title": "图书馆哪一层更安静",
+    "text": "图书馆哪一层比较安静：还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "quiet-bookable",
+    "category": "quiet",
+    "title": "可预约的安静自习空间",
+    "text": "两栋楼内是否有可预约的安静自习空间：还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "quiet-sensory-room",
+    "category": "quiet",
+    "title": "感官休息室使用权限",
+    "text": "我们目前还不清楚学生能否使用感官休息室。还在确认中。",
+    "source": "指南 · 第 2 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "changing-places-ops",
+    "category": "campus",
+    "title": "Changing Places 无障碍卫生间（One Pool Street）",
+    "text": "位于 One Pool Street，具体楼层：还在确认中。",
+    "source": "指南 · 资源库",
+    "status": "to_verify"
+  },
+  {
+    "id": "matchday-crowds",
+    "category": "matchday",
+    "title": "伦敦体育场周边比赛日人潮",
+    "text": "UCL East 紧邻伦敦体育场（西汉姆联队主场比赛、演唱会等活动）。比赛前后数千人会在 Stratford Station 和体育场之间步行，包括水上运动中心旁边的桥。平时步行需 20 至 25 分钟，比赛日可能需要更久。",
+    "source": "指南 · 第 3 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-montfichet-closed",
+    "category": "matchday",
+    "title": "Montfichet Road 封闭",
+    "text": "比赛前后约一小时，Montfichet Road 会封闭。",
+    "source": "指南 · 第 3 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-stop-go",
+    "category": "matchday",
+    "title": "Stop 和 Go 人群分流",
+    "text": "比赛结束后，体育场工作人员可能会先让人群停下，然后分批放行，使用写有“Stop”（停）和“Go”（通行）的指示牌。这是常规的安排，用于保障人群安全。",
+    "source": "指南 · 第 3 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-wait-buildings",
+    "category": "matchday",
+    "title": "在校园大楼内等候",
+    "text": "可以在 Marshgate 或 One Pool Street 等候。这两栋楼每天 7:00 至 22:00 对学生开放。",
+    "source": "指南 · 第 3 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-other-stations",
+    "category": "matchday",
+    "title": "其他可选车站",
+    "text": "也可以改用其他车站，例如 Stratford International 或 Pudding Mill Lane（DLR）。这些车站也可能很繁忙。",
+    "source": "指南 · 第 3 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-quieter-station",
+    "category": "matchday",
+    "title": "哪个备用车站较安静",
+    "text": "Stratford International 与 Pudding Mill Lane（DLR）哪个车站比较安静：还在确认中。",
+    "source": "指南 · 第 3 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "matchday-ucl-alert",
+    "category": "matchday",
+    "title": "UCL 是否发送比赛日提醒",
+    "text": "我们目前还不清楚 UCL 是否会向学生发送比赛日提醒。还在确认中。",
+    "source": "指南 · 第 3 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "matchday-quiet-route",
+    "category": "matchday",
+    "title": "比赛日最安静的回家路线",
+    "text": "我们目前还不清楚比赛日回家最安静的路线是什么。还在确认中。",
+    "source": "指南 · 第 3 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "rules-lecture-toilet",
+    "category": "rules",
+    "title": "讲座中途离开",
+    "text": "在英国的大多数大学讲座中，你可以安静地离开去洗手间，无须先征求许可。不同老师的要求可能不同，所以你也可以提前询问。",
+    "source": "指南 · 第 4 章",
+    "status": "confirmed"
+  },
+  {
+    "id": "rules-ucl-lecture-guidance",
+    "category": "rules",
+    "title": "UCL 关于离开讲座的具体指引",
+    "text": "UCL 关于离开讲座教室的具体指引：还在确认中。",
+    "source": "指南 · 第 4 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "rules-seminar-guidance",
+    "category": "rules",
+    "title": "研讨课包容性讨论指引",
+    "text": "研讨课主持人是否有关于包容性讨论的指导：还在确认中。",
+    "source": "指南 · 第 4 章",
+    "status": "to_verify"
+  },
+  {
+    "id": "support-student-enquiries",
+    "category": "support",
+    "title": "学生支持与咨询处（Student Support and Enquiries）",
+    "text": "遇到任何问题，都可以先联系这里。地点：Marshgate 二层。线上：askUCL。电话：+44 (0)20 3108 8836。",
+    "source": "指南 · 资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-enquiries-hours",
+    "category": "support",
+    "title": "学生支持与咨询处开放时间",
+    "text": "学生支持与咨询处当前开放时间：还在确认中。",
+    "source": "指南 · 资源库",
+    "status": "to_verify"
+  },
+  {
+    "id": "support-disability",
+    "category": "support",
+    "title": "残障与神经多样性团队",
+    "text": "为自闭症学生和残障学生提供支持的顾问，负责安排合理学业调整及专业导师。请通过 askUCL 预约，可在 Marshgate 当面会谈，也可通过电话或 Microsoft Teams（视频、语音或聊天）联系。",
+    "source": "指南 · 第 4 章与资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-one-desk-it",
+    "category": "support",
+    "title": "One Desk IT",
+    "text": "协助处理密码、Wi-Fi、应用和设备问题。地点：Marshgate 二层。服务时间：周一至周五 9:00 至 17:00，在线聊天服务也在同一时段开放。你可以选择通过文字沟通，不必打电话。",
+    "source": "指南 · 第 4 章与资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-dah",
+    "category": "support",
+    "title": "数字无障碍中心",
+    "text": "为已获批准学业调整的学生提供辅助软件和设备。地点：Marshgate 二层、One Pool Street 一层。",
+    "source": "指南 · 资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-reception",
+    "category": "support",
+    "title": "前台与安保（24 小时）",
+    "text": "工作人员每天 24 小时值班。Marshgate：020 8016 7900。One Pool Street：020 8016 8500。",
+    "source": "指南 · 资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-mentors",
+    "category": "support",
+    "title": "学生导师（Mentors）",
+    "text": "二年级、三年级和研究生会被分配一位学生导师，帮助他们适应校园生活，并在需要时提供支持。你可以在 Moodle 上查看自己的导师是谁。",
+    "source": "指南 · 资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-neuroconnect",
+    "category": "support",
+    "title": "Neuroconnect@UCL",
+    "text": "由学生组织、面向 UCL 神经多样性学生的社群。",
+    "source": "指南 · 资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-neuroconnect-join",
+    "category": "support",
+    "title": "如何加入 Neuroconnect@UCL",
+    "text": "如何加入 Neuroconnect@UCL：还在确认中。",
+    "source": "指南 · 资源库",
+    "status": "to_verify"
+  },
+  {
+    "id": "support-buddy-scheme",
+    "category": "support",
+    "title": "伙伴或同伴支持计划",
+    "text": "UCL 是否为自闭症学生提供伙伴计划：还在确认中。",
+    "source": "指南 · 资源库",
+    "status": "to_verify"
+  },
+  {
+    "id": "support-crisis",
+    "category": "support",
+    "title": "如果你正处于危机中",
+    "text": "纽汉心理健康危机热线，全天 24 小时开放：0800 073 0066。紧急情况请拨打 999。",
+    "source": "指南 · 资源库",
+    "status": "confirmed"
+  },
+  {
+    "id": "links-extra-urls",
+    "category": "support",
+    "title": "外部参考链接",
+    "text": "西汉姆联队赛程、TfL 行程规划器、英国国家自闭症协会的直接链接：还在确认中。",
+    "source": "指南 · 资源库",
+    "status": "to_verify"
+  }
+]

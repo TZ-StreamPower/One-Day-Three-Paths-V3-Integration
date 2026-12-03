@@ -1,0 +1,31 @@
+# Reference sources (kept locally, never committed)
+references/
+*.zip
+
+# Dependencies and build output
+node_modules/
+dist/
+.tanstack/
+
+# Tests
+test-results/
+playwright-report/
+.preview/
+
+# Credentials and local env
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editors / OS
+.vscode/*
+.idea/
+.DS_Store
+Thumbs.db
+*.log

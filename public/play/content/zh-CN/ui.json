@@ -1,0 +1,531 @@
+{
+  "meta": {
+    "lang": "zh-CN",
+    "label": "简体中文",
+    "direction": "ltr"
+  },
+  "common": {
+    "appTitle": "UCL East 的一天",
+    "continue": "继续前行",
+    "back": "返回",
+    "close": "关闭",
+    "pause": "暂停",
+    "resume": "继续",
+    "play": "开始",
+    "tryAgain": "再试一次",
+    "mute": "静音",
+    "unmute": "开启声音",
+    "yes": "是",
+    "no": "否",
+    "save": "保存",
+    "saved": "已保存",
+    "export": "导出",
+    "copy": "复制文本",
+    "copied": "已复制",
+    "downloadPng": "保存图片（PNG）",
+    "stillBeingChecked": "还在确认中",
+    "confirmed": "已确认",
+    "exampleTag": "示例",
+    "exampleDirections": "示例对话，不代表真实指路",
+    "everyAutisticPerson": "每位自闭症人士都不相同。请把这当作参考。"
+  },
+  "topBar": {
+    "pause": "暂停",
+    "sound": "声音",
+    "settings": "设置",
+    "calm": "平静",
+    "calmActive": "平静已开",
+    "clearText": "清晰文本",
+    "resources": "资源",
+    "myDay": "我的一天",
+    "language": "语言",
+    "loadLabel": "感官负荷",
+    "loadBands": {
+      "calm": "平静",
+      "busy": "嘈杂",
+      "overload": "过载时刻"
+    },
+    "uncomfortable": "我不舒服"
+  },
+  "contentNotice": {
+    "title": "开始前",
+    "body": "本体验包含较大的声音、灯光变化、镜头摇晃、视觉变形，以及“一种可能的身体感受”画面（如眼睛发红、太阳穴压迫感等画面表现），可能引起头晕或不适。你可以随时点击顶部的「我不舒服」、切换到「平静」模式、静音或暂停。",
+    "noScores": "没有错误答案，也不计分；你可以按自己的节奏进行。",
+    "startSound": "开声音开始",
+    "startMuted": "静音开始"
+  },
+  "welcome": {
+    "title": "你的 UCL East 指南",
+    "subtitle": "为自闭症学生，以及所有与他们共同学习和工作的人准备的第一人称体验。",
+    "guideQuote": "欢迎来到 UCL East！很高兴你来到这里。没有错误答案，也不计分；你可以按自己的节奏反复尝试。",
+    "audienceLabel": "谁在游玩？",
+    "audiences": {
+      "self": {
+        "title": "我自己的设置",
+        "desc": "面向自闭症学生——默认标准档，按你自己的感受调整感官强度。"
+      },
+      "experience": {
+        "title": "体验模式",
+        "desc": "面向教职员工与同学——默认夸张档，进入前可校准声音，体验一种可能的日常感受。"
+      }
+    },
+    "preferencePrompt": "哪一项最接近你的感受？（可选，仅用于预填感官滑块）",
+    "preferences": {
+      "sound": "声音容易让我分心或感到吃力",
+      "light": "强光和反光容易让我疲惫",
+      "change": "突然的变化最难应对"
+    },
+    "startBtn": "调整感官设置"
+  },
+  "settings": {
+    "title": "感官与显示设置",
+    "calmNotice": "如果你容易晕动或对闪光敏感，请选择「平静」或关闭动态效果。",
+    "presetsLabel": "预设",
+    "presets": {
+      "calm": "平静",
+      "light": "轻",
+      "standard": "标准",
+      "dramatic": "夸张",
+      "strong": "夸张",
+      "custom": "自定义"
+    },
+    "effectsLabel": "画面与动态效果",
+    "effects": {
+      "ripple": "屏幕边缘声波涟漪",
+      "babble": "重叠杂音气泡与轻度台词模糊",
+      "glare": "高光溢出与玻璃反光",
+      "vignette": "高负荷暗角与外围模糊",
+      "sway": "轻微世界摇晃（单次 ≤6 秒）",
+      "jostle": "擦肩轻度位移",
+      "haze": "暖色气味薄雾与图标",
+      "haptics": "轻度触觉振动（默认关闭）",
+      "density": "行人密度",
+      "startle": "受惊抖动",
+      "doubleVision": "重影与色散"
+    },
+    "densityLevels": {
+      "quiet": "安静",
+      "normal": "常规",
+      "busy": "繁忙"
+    },
+    "volumeLabel": "声音",
+    "volume": {
+      "master": "总音量",
+      "ambient": "环境声",
+      "events": "事件提示音",
+      "construction": "施工声（默认关闭）",
+      "body": "身体声音（心跳/呼吸/耳鸣）"
+    },
+    "textLabel": "文本与可读性",
+    "text": {
+      "scale": "字体大小",
+      "clear": "始终保持文字清晰"
+    },
+    "skinToneLabel": "第一人称手部与袖口肤色",
+    "previewBtn": "试一下",
+    "continueBtn": "进入房间",
+    "bodyReactionsLabel": "身体反应层（一种可能的身体感受）",
+    "bodyReactionsNote": "这些画面是设计演绎，不代表每位自闭症学生，也不作医学判断。",
+    "bodyReactions": {
+      "eyes": "眼睛：眯眼、眨眼、血丝、余像",
+      "head": "头部：太阳穴跳动、脑雾",
+      "ears": "耳朵：耳鸣涟漪与声音",
+      "body": "身体：心跳、呼吸、手抖、缩手",
+      "fatigue": "疲惫：眼皮沉重、视线略沉",
+      "captions": "显示身体感受文字"
+    },
+    "recalibrateBtn": "重新校准声音"
+  },
+  "prologue": {
+    "hint": "点按你想看的地方",
+    "readyPrompt": "准备出发了吗？",
+    "readyGo": "出发",
+    "readyLookAgain": "再看一遍",
+    "checklistTitle": "到校之前",
+    "checklistSubtitle": "挑选对你有用的项目打勾即可，不强制全选。",
+    "checklistItems": {
+      "asq": "在申请者支持问卷（ASQ）中告知 UCL（自愿填写）",
+      "askUCL": "通过 askUCL 联系残障与神经多样性团队",
+      "adjustments": "咨询合理学业调整（Reasonable Academic Adjustments）",
+      "welcome": "留意 UCL 的自闭症新生欢迎活动邀请",
+      "quietWalk": "找较安静的时间实地走一遍路线（如工作日 9:00 前）",
+      "stadiumCalendar": "查看伦敦体育场活动日历",
+      "uclGo": "下载 UCL Go 应用",
+      "eduroam": "到校前设置好 eduroam Wi-Fi",
+      "firstRoom": "确认第一节课的楼宇（Marshgate 还是 One Pool Street）、教室编号和楼层",
+      "saveReception": "把前台电话号码存进手机",
+      "askLecturer": "提前询问老师课堂要求"
+    },
+    "itemsTitle": "收拾背包",
+    "itemsSubtitle": "最多选择 4 件能帮助你平静、保持安定的物品，也可以不带。",
+    "items": {
+      "headphones": {
+        "name": "耳机 / 耳塞",
+        "desc": "声音负荷减半，并柔化环境噪声。"
+      },
+      "sunglasses": {
+        "name": "太阳镜",
+        "desc": "减弱玻璃与地面的强光反光。"
+      },
+      "snack": {
+        "name": "水与零食",
+        "desc": "休息时帮助缓解疲惫。"
+      },
+      "note": {
+        "name": "纸条 / 手机屏幕",
+        "desc": "解锁通过出示文字或屏幕来沟通的选项。"
+      }
+    },
+    "departureTitle": "什么时候出发？",
+    "departureSubtitle": "这会影响第 1 章的人流密度。",
+    "departureOptions": {
+      "early": "9:00 前（较安静）",
+      "normal": "常规时间（较繁忙）"
+    }
+  },
+  "hud": {
+    "narrationLabel": "旁白",
+    "innerTitle": "你可能会注意到……",
+    "choicesTitle": "你想怎么做？",
+    "doesThisWork": "这样做适合你吗？",
+    "helpCardTitle": "身边的人可以怎么做",
+    "whatIfBtn": "换个环境",
+    "whatIfActive": "支持性环境已开启",
+    "discussionRhythmTitle": "讨论节奏条",
+    "showUnwrittenRule": "显示不成文规则",
+    "unwrittenRuleText": "人们常在别人说完、出现短暂停顿时接话。",
+    "overload": {
+      "title": "过载时刻",
+      "body": "此刻的感官信息太多了，你不需要硬撑。",
+      "recoverHeadphones": "戴上耳机",
+      "recoverQuiet": "去安静的地方",
+      "recoverPause": "暂停一下",
+      "recoveredText": "你回到了能思考的状态。"
+    }
+  },
+  "miniMode": {
+    "quickSetupTitle": "快速设置",
+    "quickSetupSubtitle": "为本次简短练习选择一个感官预设和随身物品。",
+    "startScene": "开始练习",
+    "miniEndingTitle": "本次练习完成",
+    "miniEndingStrategies": "你尝试过的策略",
+    "miniEndingWhatIfNote": "想看看不同提前准备下的变化吗？",
+    "miniEndingPlayFull": "玩完整的一天",
+    "miniEndingBackToGuide": "返回指南",
+    "miniEndingRetry": "再试一次"
+  },
+  "phrases": {
+    "pasta": {
+      "text": "请给我一份意面。",
+      "source": "指南 · 第 2 章",
+      "isExample": false
+    },
+    "addSomething": {
+      "text": "我可以补充一点吗？",
+      "source": "指南 · 第 4 章",
+      "isExample": false
+    },
+    "stepOut": {
+      "text": "抱歉，我需要先离开一下。",
+      "source": "指南 · 第 4 章",
+      "isExample": false
+    },
+    "noThanks": {
+      "text": "不用了，谢谢。",
+      "source": "示例短句",
+      "isExample": true
+    },
+    "excuseMe": {
+      "text": "不好意思，借过一下。",
+      "source": "示例短句",
+      "isExample": true
+    }
+  },
+  "landmarks": {
+    "churros": "银色吉事果餐车",
+    "aquatics": "伦敦水上运动中心",
+    "stadium": "伦敦体育场屋顶",
+    "glassRail": "运河边玻璃护栏",
+    "treeLane": "秋叶树径",
+    "redTower": "红色螺旋塔（Orbit 雕塑）",
+    "marshgateReception": "Marshgate 前台"
+  },
+  "ending": {
+    "homeTitle": "回到家了",
+    "homeBody": "你的感受没有对错。如果某件事很难应对，这没关系。寻求帮助是很好的选择。",
+    "myDayTitle": "我的一天",
+    "myDayEmpty": "暂未记录策略。",
+    "planCard": {
+      "title": "我的计划卡",
+      "subtitle": "写下发生变化时可以怎么做的简短计划，保存在手机里。",
+      "waysHome": "两种回家方式",
+      "waysHomeDefault": "主要：Stratford Station（奥林匹克公园出口）。备用：Stratford International 或 Pudding Mill Lane（DLR）——用 TfL Go 查看延误。",
+      "landmarks": "我记住的地标",
+      "communication": "我用过的沟通方式与短句",
+      "contacts": "需要时联系谁",
+      "contactsDefault": "Marshgate 前台（24 小时）：020 8016 7900 · One Pool Street 前台（24 小时）：020 8016 8500 · 学生支持：+44 (0)20 3108 8836 / askUCL · 危机热线（24 小时）：0800 073 0066 · 紧急情况：999",
+      "sensoryTools": "我的感官小工具"
+    },
+    "howOthersHelp": {
+      "title": "给教职员工和其他学生：如何提供帮助",
+      "intro": "不应该由自闭症学生独自承担“融入环境”的责任。每个人都可以让 UCL East 变得更容易使用。",
+      "tabs": {
+        "teaching": {
+          "label": "如果你负责教学",
+          "items": [
+            "在课程开始时说明课堂要求。例如：“需要去洗手间时，可以直接离开，不必先询问。”",
+            "提前分享课件和教室信息。",
+            "尽早告知学生任何变化。",
+            "准时下课，尤其是在比赛日。",
+            "讨论时给大家思考的时间。提供其他参与方式，例如使用聊天区或写下想法。"
+          ]
+        },
+        "staff": {
+          "label": "咖啡馆、前台或 IT",
+          "items": [
+            "耐心一点，给对方足够的时间回答。",
+            "接受对方用手指、书面便条或手机屏幕来表达。",
+            "给出清楚、具体的方向。例如说“上楼梯后左转”，不要只说“就在那边”。",
+            "提供多种求助方式，不要只提供电话。"
+          ]
+        },
+        "student": {
+          "label": "如果你是同学",
+          "items": [
+            "如果有人戴耳机、避免眼神接触或不爱说话，不要因此认定对方没有礼貌。",
+            "小组讨论时留出空间。可以邀请较安静的人参与，但不要让他们感到被当众点名。",
+            "繁忙的日子里，可以主动提出结伴同行。对方说“不用了，谢谢”时，请尊重这个选择。",
+            "表达清楚，说话直接一些会更容易理解。"
+          ]
+        }
+      },
+      "pledgeTitle": "写下一件你愿意做的事",
+      "pledgeBtn": "保存我的小卡片",
+      "pledgeSaved": "已保存到本地"
+    },
+    "tenTips": {
+      "title": "入学头几周的 10 条建议",
+      "items": [
+        "一步一步来。你不必在第一天就弄懂所有事情。",
+        "规划出行。提前熟悉常用路线和一条备用路线。",
+        "留意大型活动。每周查看伦敦体育场的比赛日和演唱会安排。",
+        "尽早找到安静的地方。在需要之前，先去静思室和图书馆看看。",
+        "选择较安静的时间吃饭。试试 12:00 之前或 14:00 之后。",
+        "申请学业调整。通过 askUCL 联系残障与神经多样性团队。相关调整是为了帮助你。",
+        "用适合自己的方式提问。发邮件、在线聊天或当面询问都可以。",
+        "记得休息。适应新环境会让人疲惫。繁忙的一天之后，安排时间休息、恢复精力。",
+        "结识理解你的人。Neuroconnect@UCL 是一个面向神经多样性学生的社群。",
+        "你的感受没有对错。如果某件事很难应对，这没关系。寻求帮助是很好的选择。"
+      ]
+    },
+    "resources": {
+      "title": "资源库",
+      "whosWhoTitle": "联系人介绍",
+      "placesTitle": "UCL East 的地点",
+      "linksTitle": "实用链接",
+      "wordsTitle": "词语释义",
+      "crisisTitle": "如果你正处于危机中",
+      "crisisText": "纽汉心理健康危机热线，全天 24 小时开放：0800 073 0066。紧急情况请拨打 999。",
+      "wordsList": [
+        {
+          "word": "askUCL",
+          "meaning": "UCL 的在线平台，可用于提问和预约"
+        },
+        {
+          "word": "自闭症人士",
+          "meaning": "以不同方式体验和理解世界。自闭症不是一种疾病"
+        },
+        {
+          "word": "eduroam",
+          "meaning": "UCL 和许多其他大学使用的 Wi-Fi 网络"
+        },
+        {
+          "word": "伪装（Masking）",
+          "meaning": "隐藏自闭症特征以适应周围环境。这可能让人非常疲惫"
+        },
+        {
+          "word": "神经多样性者",
+          "meaning": "大脑运作方式与通常情况不同的人，其中包括自闭症人士"
+        },
+        {
+          "word": "合理学业调整",
+          "meaning": "对学习或考核方式作出调整，以消除学习障碍。UCL 过去称之为 SoRA"
+        },
+        {
+          "word": "研讨课",
+          "meaning": "学生一起讨论某个主题的小班课程"
+        },
+        {
+          "word": "感官超载",
+          "meaning": "声音、光线、气味或触感过多，超出大脑能够处理的程度"
+        },
+        {
+          "word": "无台阶通行",
+          "meaning": "全程没有台阶的路线，也可以通过电梯或坡道通行"
+        },
+        {
+          "word": "UCL Go",
+          "meaning": "UCL 的应用，可查看课表、电子邮件、Moodle 和地图"
+        },
+        {
+          "word": "不成文规则",
+          "meaning": "人们认为你应该知道、但没有人明确说明的事情"
+        },
+        {
+          "word": "路线导航",
+          "meaning": "在一个地方找到方向"
+        }
+      ]
+    },
+    "community": {
+      "title": "下一步与社区",
+      "privacyNote": "你的感官设置、选择与计划卡只保存在这台设备上。除非你主动点击导出，否则不会发送到任何地方。",
+      "leaveTip": {
+        "title": "给下一位同学留一张小贴士",
+        "sceneLabel": "场景或情境",
+        "helpfulLabel": "我发现有用的做法",
+        "lineLabel": "一句话分享",
+        "submit": "本地保存小贴士"
+      },
+      "helpVerify": {
+        "title": "帮我们确认还没确认的事",
+        "subtitle": "以下来自指南的条目还在确认中。如果你知道答案，可以在本地记录。",
+        "placeholder": "写下你了解的情况……",
+        "submit": "本地保存记录"
+      },
+      "walkTogether": {
+        "title": "一起走",
+        "neuroconnect": "Neuroconnect@UCL：由学生组织、面向 UCL 神经多样性学生的社群。如何加入：还在确认中。",
+        "buddy": "伙伴或同伴支持计划：UCL 是否为自闭症学生提供伙伴计划——还在确认中。"
+      },
+      "exportJson": "导出匿名体验数据（JSON）"
+    },
+    "feedbackBtn": "告诉我们你的想法（2 分钟）",
+    "actions": {
+      "playAgain": "再玩一次",
+      "tryAnotherWay": "换一种方式",
+      "chooseScene": "选择场景",
+      "exitToApp": "返回应用"
+    }
+  },
+  "captions": {
+    "dogBark": "附近：狗叫声",
+    "siren": "远处：救护车警笛声",
+    "trayClatter": "附近：餐盘碰撞声",
+    "gateBeep": "闸机：滴声",
+    "lockerClatter": "走廊：储物柜开关声",
+    "footsteps": "路上的脚步声",
+    "crowdMurmur": "附近的人群交谈声",
+    "announcement": "车站广播声",
+    "trainRail": "站台方向：列车压过铁轨的哐当轰鸣",
+    "crowdShout": "周围：嘈杂的人群交谈与呼喊声",
+    "stationPA": "车站广播：三音提示音与播报声",
+    "stairsSteps": "楼梯间：密集的上下踏步声",
+    "excavatorWork": "右侧围栏后：挖掘机轰鸣与施工声",
+    "maintenanceWork": "中庭围挡内：升降平台与维修施工声",
+    "tinnitus": "耳边：细微的嗡鸣声",
+    "heartbeat": "身体：清晰的心跳声",
+    "clockTick": "室内：时钟滴答声被放大",
+    "keyboardClick": "周围：键盘敲击与笔尖声",
+    "fluorescentHum": "头顶：灯管低频嗡嗡声",
+    "ventilation": "室内：通风管道持续气流声",
+    "whistle": "前方：引导员疏导哨音",
+    "whisperCall": "附近：清晰的低声通话声",
+    "chairScrape": "附近：椅子摩擦地面声",
+    "cough": "附近：一声咳嗽",
+    "babbleWall": "周围：层层叠叠的人声声墙",
+    "glareAfterimage": "视线：强光留下的柔和余像"
+  },
+  "strategyLabels": {
+    "prepare": "提前准备",
+    "phrase": "使用固定短句",
+    "point": "用手指示意",
+    "note": "出示纸条 / 屏幕",
+    "friend": "朋友同行",
+    "wait": "等待",
+    "quiet": "去安静处",
+    "help": "寻求帮助",
+    "headphones": "戴上耳机",
+    "sunglasses": "戴上太阳镜",
+    "rest": "休息一下",
+    "landmark": "记住地标",
+    "map": "查看地图 / 课表",
+    "coverEars": "捂住耳朵",
+    "closeEyes": "闭上眼睛",
+    "stepAside": "退到一边",
+    "drinkWater": "喝水/吃零食",
+    "focusListen": "聚焦听"
+  },
+  "calibration": {
+    "title": "声音校准",
+    "subtitle": "在进入体验前，请先试听参考声音并调整设备音量，确保听感舒适。",
+    "step1": "步骤 1：试听中等背景声",
+    "step1Desc": "播放一段中等响度的粉噪声，作为日常环境基准。",
+    "playPink": "播放参考声",
+    "step2": "步骤 2：试听夸张档最响片段",
+    "step2Desc": "播放一次夸张档里最响的事件预览（仍受安全上限保护）。",
+    "playPeak": "试听最响片段",
+    "stopAudio": "停止试听",
+    "volumeLabel": "总音量",
+    "tooLoud": "太响了，自动调低",
+    "tooLoudFeedback": "已为你调低音量并柔化强度。",
+    "tryIt": "试一下画面效果",
+    "confirmBtn": "确认并继续",
+    "skipMuted": "静音跳过"
+  },
+  "uncomfortable": {
+    "button": "我不舒服",
+    "title": "歇一会儿",
+    "body": "所有声音和画面效果已暂停并淡出。你可以慢慢休息，不需要赶时间。",
+    "switchCalm": "切换到平静模式",
+    "resume": "继续体验",
+    "openSettings": "调整感官设置"
+  },
+  "breather": {
+    "button": "我不舒服",
+    "title": "歇一会儿",
+    "body": "所有声音和画面效果已暂停并淡出。你可以慢慢休息，不需要赶时间。",
+    "switchCalm": "切换到平静模式",
+    "resume": "继续体验",
+    "openSettings": "调整感官设置"
+  },
+  "bodyCaptions": {
+    "eyeSting": "眼睛很刺，想眯起来。",
+    "eyeRedDry": "眼睛发红、发涩。",
+    "headThrob": "太阳穴一跳一跳地疼。",
+    "headFog": "头里嗡嗡的，很难想事情。",
+    "earRing": "耳朵里一直有嗡嗡声。",
+    "earNoFilter": "所有声音一样大，分不出哪个是重要的。",
+    "bodyHeart": "心跳得很快。",
+    "bodyTremor": "手有点发抖。",
+    "bodyTense": "肩膀很紧。",
+    "fatigueHeavy": "你觉得很累，眼皮很重。",
+    "recoverEyes": "眼睛慢慢舒服了。",
+    "recoverEars": "耳朵里的嗡嗡声渐渐小了。",
+    "recoverHeart": "心跳慢下来了。"
+  },
+  "somatic": {
+    "title": "身体应对动作",
+    "coverEars": "捂住耳朵",
+    "closeEyes": "闭上眼睛",
+    "openEyesHint": "轻点任意处睁开眼睛",
+    "stepAside": "退到一边",
+    "drinkWater": "喝水/吃零食",
+    "focusListen": "聚焦听",
+    "focusListening": "正在聚焦听…",
+    "rubEyes": "揉了揉眼睛"
+  },
+  "demo": {
+    "title": "演示模式",
+    "scene": "场景",
+    "load": "负荷",
+    "calm": "平静",
+    "standard": "标准",
+    "dramatic": "夸张",
+    "startle": "受惊",
+    "glare": "强光",
+    "overload": "过载",
+    "brush": "擦肩",
+    "reset": "重置"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "sceneId": "01b_station-subway-entry",
+  "id": "station-subway-entry",
+  "order": 3,
+  "image": "01b_station-subway-entry.png",
+  "horizonY": 810,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1500,
+    "hNear": 380,
+    "yFar": 850,
+    "hFar": 55
+  },
+  "walkable": [
+    [
+      [
+        184,
+        940
+      ],
+      [
+        468,
+        826
+      ],
+      [
+        625,
+        826
+      ],
+      [
+        1024,
+        1295
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ],
+      [
+        0,
+        992
+      ],
+      [
+        102,
+        988
+      ],
+      [
+        184,
+        955
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "blue-pillar",
+      "poly": [
+        [
+          0,
+          640
+        ],
+        [
+          180,
+          640
+        ],
+        [
+          180,
+          955
+        ],
+        [
+          0,
+          990
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "left-subway-wall",
+      "line": [
+        [
+          184,
+          938
+        ],
+        [
+          468,
+          824
+        ]
+      ]
+    },
+    {
+      "id": "right-poster-wall",
+      "line": [
+        [
+          628,
+          824
+        ],
+        [
+          1024,
+          1292
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "lane-left-depth",
+      "points": [
+        [
+          185,
+          1545
+        ],
+        [
+          272,
+          1305
+        ],
+        [
+          362,
+          1090
+        ],
+        [
+          472,
+          872
+        ]
+      ],
+      "dir": "forward",
+      "speed": 68,
+      "width": 55
+    },
+    {
+      "id": "lane-center-depth",
+      "points": [
+        [
+          440,
+          1545
+        ],
+        [
+          472,
+          1285
+        ],
+        [
+          500,
+          1065
+        ],
+        [
+          526,
+          872
+        ]
+      ],
+      "dir": "forward",
+      "speed": 62,
+      "width": 50
+    },
+    {
+      "id": "lane-right-depth",
+      "points": [
+        [
+          584,
+          872
+        ],
+        [
+          656,
+          1090
+        ],
+        [
+          748,
+          1305
+        ],
+        [
+          842,
+          1545
+        ]
+      ],
+      "dir": "forward",
+      "speed": 70,
+      "width": 55
+    },
+    {
+      "id": "lane-near-cross",
+      "points": [
+        [
+          -40,
+          1435
+        ],
+        [
+          1064,
+          1435
+        ]
+      ],
+      "dir": "both",
+      "speed": 72,
+      "width": 72
+    }
+  ],
+  "anchors": [],
+  "density": {
+    "quiet": 2,
+    "normal": 6,
+    "busy": 8
+  },
+  "notes": "Rush-hour subway entry concourse: 4 depth and cross lanes across open tiled floor, clear of the left blue pillar and right poster walls."
+}

@@ -1,0 +1,161 @@
+{
+  "sceneId": "01d_station-ticket-hall",
+  "id": "station-ticket-hall",
+  "order": 5,
+  "image": "01d_station-ticket-hall.png",
+  "horizonY": 1010,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1500,
+    "hNear": 360,
+    "yFar": 1070,
+    "hFar": 160
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1070
+      ],
+      [
+        1024,
+        1070
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "barriers-information-glass",
+      "poly": [
+        [
+          0,
+          0
+        ],
+        [
+          1024,
+          0
+        ],
+        [
+          1024,
+          1040
+        ],
+        [
+          0,
+          1040
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "gate-line",
+      "line": [
+        [
+          0,
+          1040
+        ],
+        [
+          1024,
+          1040
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "hall-far-cross",
+      "points": [
+        [
+          -40,
+          1160
+        ],
+        [
+          1064,
+          1160
+        ]
+      ],
+      "dir": "forward",
+      "speed": 66,
+      "width": 65
+    },
+    {
+      "id": "hall-mid-cross",
+      "points": [
+        [
+          -40,
+          1300
+        ],
+        [
+          1064,
+          1300
+        ]
+      ],
+      "dir": "backward",
+      "speed": 70,
+      "width": 75
+    },
+    {
+      "id": "hall-near-cross",
+      "points": [
+        [
+          -40,
+          1448
+        ],
+        [
+          1064,
+          1448
+        ]
+      ],
+      "dir": "both",
+      "speed": 74,
+      "width": 76
+    },
+    {
+      "id": "gate-approach-left",
+      "points": [
+        [
+          245,
+          1545
+        ],
+        [
+          275,
+          1110
+        ]
+      ],
+      "dir": "forward",
+      "speed": 64,
+      "width": 55
+    },
+    {
+      "id": "gate-approach-right",
+      "points": [
+        [
+          730,
+          1110
+        ],
+        [
+          775,
+          1545
+        ]
+      ],
+      "dir": "forward",
+      "speed": 64,
+      "width": 55
+    }
+  ],
+  "anchors": [],
+  "density": {
+    "quiet": 2,
+    "normal": 6,
+    "busy": 8
+  },
+  "notes": "Rush-hour ticket hall concourse: 5 multi-depth horizontal and gate-approach lanes strictly in front of the ticket barrier line."
+}

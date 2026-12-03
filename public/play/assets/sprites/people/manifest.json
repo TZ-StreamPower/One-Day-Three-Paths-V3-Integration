@@ -1,0 +1,379 @@
+{
+  "version": 5,
+  "sheets": {
+    "student_blue_side": {
+      "width": 177,
+      "height": 340,
+      "aspect": 0.5206,
+      "frames": [
+        "./assets/sprites/people/frames/student_blue_side_0.webp",
+        "./assets/sprites/people/frames/student_blue_side_1.webp",
+        "./assets/sprites/people/frames/student_blue_side_2.webp",
+        "./assets/sprites/people/frames/student_blue_side_3.webp"
+      ]
+    },
+    "student_terracotta_side": {
+      "width": 172,
+      "height": 340,
+      "aspect": 0.5059,
+      "frames": [
+        "./assets/sprites/people/frames/student_terracotta_side_0.webp",
+        "./assets/sprites/people/frames/student_terracotta_side_1.webp",
+        "./assets/sprites/people/frames/student_terracotta_side_2.webp",
+        "./assets/sprites/people/frames/student_terracotta_side_3.webp"
+      ]
+    },
+    "student_sage_side": {
+      "width": 180,
+      "height": 340,
+      "aspect": 0.5294,
+      "frames": [
+        "./assets/sprites/people/frames/student_sage_side_0.webp",
+        "./assets/sprites/people/frames/student_sage_side_1.webp",
+        "./assets/sprites/people/frames/student_sage_side_2.webp",
+        "./assets/sprites/people/frames/student_sage_side_3.webp"
+      ]
+    },
+    "char_blonde_side": {
+      "width": 195,
+      "height": 340,
+      "aspect": 0.5735,
+      "frames": [
+        "./assets/sprites/people/frames/char_blonde_side_0.webp",
+        "./assets/sprites/people/frames/char_blonde_side_1.webp",
+        "./assets/sprites/people/frames/char_blonde_side_2.webp",
+        "./assets/sprites/people/frames/char_blonde_side_3.webp"
+      ]
+    },
+    "char_denim_side": {
+      "width": 188,
+      "height": 340,
+      "aspect": 0.5529,
+      "frames": [
+        "./assets/sprites/people/frames/char_denim_side_0.webp",
+        "./assets/sprites/people/frames/char_denim_side_1.webp",
+        "./assets/sprites/people/frames/char_denim_side_2.webp",
+        "./assets/sprites/people/frames/char_denim_side_3.webp"
+      ]
+    },
+    "char_lilac_side": {
+      "width": 189,
+      "height": 340,
+      "aspect": 0.5559,
+      "frames": [
+        "./assets/sprites/people/frames/char_lilac_side_0.webp",
+        "./assets/sprites/people/frames/char_lilac_side_1.webp",
+        "./assets/sprites/people/frames/char_lilac_side_2.webp",
+        "./assets/sprites/people/frames/char_lilac_side_3.webp"
+      ]
+    },
+    "char_beanie_side": {
+      "width": 180,
+      "height": 340,
+      "aspect": 0.5294,
+      "frames": [
+        "./assets/sprites/people/frames/char_beanie_side_0.webp",
+        "./assets/sprites/people/frames/char_beanie_side_1.webp",
+        "./assets/sprites/people/frames/char_beanie_side_2.webp",
+        "./assets/sprites/people/frames/char_beanie_side_3.webp"
+      ]
+    },
+    "student_back_walk": {
+      "width": 121,
+      "height": 340,
+      "aspect": 0.3559,
+      "frames": [
+        "./assets/sprites/people/frames/student_back_walk_0.webp",
+        "./assets/sprites/people/frames/student_back_walk_1.webp",
+        "./assets/sprites/people/frames/student_back_walk_2.webp",
+        "./assets/sprites/people/frames/student_back_walk_3.webp"
+      ]
+    },
+    "student_back_walk_claret": {
+      "width": 121,
+      "height": 340,
+      "aspect": 0.3559,
+      "frames": [
+        "./assets/sprites/people/frames/student_back_walk_claret_0.webp",
+        "./assets/sprites/people/frames/student_back_walk_claret_1.webp",
+        "./assets/sprites/people/frames/student_back_walk_claret_2.webp",
+        "./assets/sprites/people/frames/student_back_walk_claret_3.webp"
+      ]
+    },
+    "student_back_walk_teal": {
+      "width": 121,
+      "height": 340,
+      "aspect": 0.3559,
+      "frames": [
+        "./assets/sprites/people/frames/student_back_walk_teal_0.webp",
+        "./assets/sprites/people/frames/student_back_walk_teal_1.webp",
+        "./assets/sprites/people/frames/student_back_walk_teal_2.webp",
+        "./assets/sprites/people/frames/student_back_walk_teal_3.webp"
+      ]
+    },
+    "char_back_woman": {
+      "width": 121,
+      "height": 340,
+      "aspect": 0.3559,
+      "frames": [
+        "./assets/sprites/people/frames/char_back_woman_0.webp",
+        "./assets/sprites/people/frames/char_back_woman_1.webp",
+        "./assets/sprites/people/frames/char_back_woman_2.webp",
+        "./assets/sprites/people/frames/char_back_woman_3.webp"
+      ]
+    },
+    "student_front_walk": {
+      "width": 128,
+      "height": 340,
+      "aspect": 0.3765,
+      "frames": [
+        "./assets/sprites/people/frames/student_front_walk_0.webp",
+        "./assets/sprites/people/frames/student_front_walk_1.webp",
+        "./assets/sprites/people/frames/student_front_walk_2.webp",
+        "./assets/sprites/people/frames/student_front_walk_3.webp"
+      ]
+    },
+    "dog_walk": {
+      "width": 306,
+      "height": 220,
+      "aspect": 1.3909,
+      "frames": [
+        "./assets/sprites/people/frames/dog_walk_0.webp",
+        "./assets/sprites/people/frames/dog_walk_1.webp",
+        "./assets/sprites/people/frames/dog_walk_2.webp",
+        "./assets/sprites/people/frames/dog_walk_3.webp"
+      ]
+    },
+    "staff_cafe": {
+      "width": 158,
+      "height": 340,
+      "aspect": 0.4647,
+      "frames": [
+        "./assets/sprites/people/frames/staff_cafe_0.webp",
+        "./assets/sprites/people/frames/staff_cafe_1.webp",
+        "./assets/sprites/people/frames/staff_cafe_2.webp",
+        "./assets/sprites/people/frames/staff_cafe_3.webp"
+      ]
+    },
+    "steward_hivis": {
+      "width": 191,
+      "height": 340,
+      "aspect": 0.5618,
+      "frames": [
+        "./assets/sprites/people/frames/steward_hivis_0.webp",
+        "./assets/sprites/people/frames/steward_hivis_1.webp",
+        "./assets/sprites/people/frames/steward_hivis_2.webp",
+        "./assets/sprites/people/frames/steward_hivis_3.webp"
+      ]
+    },
+    "char_front_glasses": {
+      "width": 152,
+      "height": 340,
+      "aspect": 0.4471,
+      "frames": [
+        "./assets/sprites/people/frames/char_front_glasses_0.webp",
+        "./assets/sprites/people/frames/char_front_glasses_1.webp",
+        "./assets/sprites/people/frames/char_front_glasses_2.webp",
+        "./assets/sprites/people/frames/char_front_glasses_3.webp"
+      ]
+    },
+    "char_front_glasses_navy": {
+      "width": 152,
+      "height": 340,
+      "aspect": 0.4471,
+      "frames": [
+        "./assets/sprites/people/frames/char_front_glasses_navy_0.webp",
+        "./assets/sprites/people/frames/char_front_glasses_navy_1.webp",
+        "./assets/sprites/people/frames/char_front_glasses_navy_2.webp",
+        "./assets/sprites/people/frames/char_front_glasses_navy_3.webp"
+      ]
+    },
+    "char_front_glasses_sage": {
+      "width": 152,
+      "height": 340,
+      "aspect": 0.4471,
+      "frames": [
+        "./assets/sprites/people/frames/char_front_glasses_sage_0.webp",
+        "./assets/sprites/people/frames/char_front_glasses_sage_1.webp",
+        "./assets/sprites/people/frames/char_front_glasses_sage_2.webp",
+        "./assets/sprites/people/frames/char_front_glasses_sage_3.webp"
+      ]
+    },
+    "char_front_glasses_claret": {
+      "width": 152,
+      "height": 340,
+      "aspect": 0.4471,
+      "frames": [
+        "./assets/sprites/people/frames/char_front_glasses_claret_0.webp",
+        "./assets/sprites/people/frames/char_front_glasses_claret_1.webp",
+        "./assets/sprites/people/frames/char_front_glasses_claret_2.webp",
+        "./assets/sprites/people/frames/char_front_glasses_claret_3.webp"
+      ]
+    },
+    "student_front_walk_lilac": {
+      "width": 128,
+      "height": 340,
+      "aspect": 0.3765,
+      "frames": [
+        "./assets/sprites/people/frames/student_front_walk_lilac_0.webp",
+        "./assets/sprites/people/frames/student_front_walk_lilac_1.webp",
+        "./assets/sprites/people/frames/student_front_walk_lilac_2.webp",
+        "./assets/sprites/people/frames/student_front_walk_lilac_3.webp"
+      ]
+    },
+    "student_front_walk_mustard": {
+      "width": 128,
+      "height": 340,
+      "aspect": 0.3765,
+      "frames": [
+        "./assets/sprites/people/frames/student_front_walk_mustard_0.webp",
+        "./assets/sprites/people/frames/student_front_walk_mustard_1.webp",
+        "./assets/sprites/people/frames/student_front_walk_mustard_2.webp",
+        "./assets/sprites/people/frames/student_front_walk_mustard_3.webp"
+      ]
+    },
+    "char_back_woman_sage": {
+      "width": 121,
+      "height": 340,
+      "aspect": 0.3559,
+      "frames": [
+        "./assets/sprites/people/frames/char_back_woman_sage_0.webp",
+        "./assets/sprites/people/frames/char_back_woman_sage_1.webp",
+        "./assets/sprites/people/frames/char_back_woman_sage_2.webp",
+        "./assets/sprites/people/frames/char_back_woman_sage_3.webp"
+      ]
+    },
+    "char_back_woman_navy": {
+      "width": 121,
+      "height": 340,
+      "aspect": 0.3559,
+      "frames": [
+        "./assets/sprites/people/frames/char_back_woman_navy_0.webp",
+        "./assets/sprites/people/frames/char_back_woman_navy_1.webp",
+        "./assets/sprites/people/frames/char_back_woman_navy_2.webp",
+        "./assets/sprites/people/frames/char_back_woman_navy_3.webp"
+      ]
+    },
+    "char_back_woman_mustard": {
+      "width": 121,
+      "height": 340,
+      "aspect": 0.3559,
+      "frames": [
+        "./assets/sprites/people/frames/char_back_woman_mustard_0.webp",
+        "./assets/sprites/people/frames/char_back_woman_mustard_1.webp",
+        "./assets/sprites/people/frames/char_back_woman_mustard_2.webp",
+        "./assets/sprites/people/frames/char_back_woman_mustard_3.webp"
+      ]
+    },
+    "student_front_walk_teal": {
+      "width": 128,
+      "height": 340,
+      "aspect": 0.3765,
+      "frames": [
+        "./assets/sprites/people/frames/student_front_walk_teal_0.webp",
+        "./assets/sprites/people/frames/student_front_walk_teal_1.webp",
+        "./assets/sprites/people/frames/student_front_walk_teal_2.webp",
+        "./assets/sprites/people/frames/student_front_walk_teal_3.webp"
+      ]
+    },
+    "fan_front_home_m": {
+      "width": 152,
+      "height": 340,
+      "aspect": 0.4471,
+      "frames": [
+        "./assets/sprites/people/frames/fan_front_home_m_0.webp",
+        "./assets/sprites/people/frames/fan_front_home_m_1.webp",
+        "./assets/sprites/people/frames/fan_front_home_m_2.webp",
+        "./assets/sprites/people/frames/fan_front_home_m_3.webp"
+      ]
+    },
+    "fan_front_scarf_m": {
+      "width": 152,
+      "height": 340,
+      "aspect": 0.4471,
+      "frames": [
+        "./assets/sprites/people/frames/fan_front_scarf_m_0.webp",
+        "./assets/sprites/people/frames/fan_front_scarf_m_1.webp",
+        "./assets/sprites/people/frames/fan_front_scarf_m_2.webp",
+        "./assets/sprites/people/frames/fan_front_scarf_m_3.webp"
+      ]
+    },
+    "fan_front_away_m": {
+      "width": 152,
+      "height": 340,
+      "aspect": 0.4471,
+      "frames": [
+        "./assets/sprites/people/frames/fan_front_away_m_0.webp",
+        "./assets/sprites/people/frames/fan_front_away_m_1.webp",
+        "./assets/sprites/people/frames/fan_front_away_m_2.webp",
+        "./assets/sprites/people/frames/fan_front_away_m_3.webp"
+      ]
+    },
+    "fan_front_home_f": {
+      "width": 128,
+      "height": 340,
+      "aspect": 0.3765,
+      "frames": [
+        "./assets/sprites/people/frames/fan_front_home_f_0.webp",
+        "./assets/sprites/people/frames/fan_front_home_f_1.webp",
+        "./assets/sprites/people/frames/fan_front_home_f_2.webp",
+        "./assets/sprites/people/frames/fan_front_home_f_3.webp"
+      ]
+    },
+    "fan_front_scarf_f": {
+      "width": 128,
+      "height": 340,
+      "aspect": 0.3765,
+      "frames": [
+        "./assets/sprites/people/frames/fan_front_scarf_f_0.webp",
+        "./assets/sprites/people/frames/fan_front_scarf_f_1.webp",
+        "./assets/sprites/people/frames/fan_front_scarf_f_2.webp",
+        "./assets/sprites/people/frames/fan_front_scarf_f_3.webp"
+      ]
+    },
+    "fan_front_away_f": {
+      "width": 128,
+      "height": 340,
+      "aspect": 0.3765,
+      "frames": [
+        "./assets/sprites/people/frames/fan_front_away_f_0.webp",
+        "./assets/sprites/people/frames/fan_front_away_f_1.webp",
+        "./assets/sprites/people/frames/fan_front_away_f_2.webp",
+        "./assets/sprites/people/frames/fan_front_away_f_3.webp"
+      ]
+    },
+    "fan_side_home_m": {
+      "width": 177,
+      "height": 340,
+      "aspect": 0.5206,
+      "frames": [
+        "./assets/sprites/people/frames/fan_side_home_m_0.webp",
+        "./assets/sprites/people/frames/fan_side_home_m_1.webp",
+        "./assets/sprites/people/frames/fan_side_home_m_2.webp",
+        "./assets/sprites/people/frames/fan_side_home_m_3.webp"
+      ]
+    },
+    "fan_side_home_f": {
+      "width": 195,
+      "height": 340,
+      "aspect": 0.5735,
+      "frames": [
+        "./assets/sprites/people/frames/fan_side_home_f_0.webp",
+        "./assets/sprites/people/frames/fan_side_home_f_1.webp",
+        "./assets/sprites/people/frames/fan_side_home_f_2.webp",
+        "./assets/sprites/people/frames/fan_side_home_f_3.webp"
+      ]
+    },
+    "fan_side_away_beanie": {
+      "width": 180,
+      "height": 340,
+      "aspect": 0.5294,
+      "frames": [
+        "./assets/sprites/people/frames/fan_side_away_beanie_0.webp",
+        "./assets/sprites/people/frames/fan_side_away_beanie_1.webp",
+        "./assets/sprites/people/frames/fan_side_away_beanie_2.webp",
+        "./assets/sprites/people/frames/fan_side_away_beanie_3.webp"
+      ]
+    }
+  }
+}

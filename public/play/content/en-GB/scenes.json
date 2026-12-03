@@ -1,0 +1,3518 @@
+[
+  {
+    "id": "home",
+    "order": 0,
+    "file": "00_home_tea.webp",
+    "chapter": 0,
+    "clock": "08:30",
+    "title": "At home",
+    "senses": {
+      "S": 0,
+      "L": 0,
+      "C": 0,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "off",
+    "narration": [
+      "You have a warm mug of tea nearby. Before you head to UCL East, you can check your laptop, pack your bag, and decide when to leave."
+    ],
+    "inner": [
+      "Taking a few minutes to plan ahead can make the first day feel steadier."
+    ],
+    "hotspots": [
+      {
+        "id": "laptop",
+        "n": 1,
+        "x": 220,
+        "y": 620,
+        "label": "Laptop · Before you arrive checklist",
+        "text": "Review the Before you arrive checklist (ASQ, askUCL, eduroam, UCL Go, room details and reception numbers).",
+        "action": "openChecklist",
+        "factId": "before-eduroam"
+      },
+      {
+        "id": "backpack",
+        "n": 2,
+        "x": 795,
+        "y": 560,
+        "label": "Backpack · Pack your bag",
+        "text": "Choose up to 4 items to bring with you: headphones, sunglasses, water & snack, or a written note / phone screen.",
+        "action": "openPack"
+      },
+      {
+        "id": "door",
+        "n": 3,
+        "x": 940,
+        "y": 460,
+        "label": "Coat & door · Departure time",
+        "text": "Decide whether to leave before 9:00 (quieter) or at a busier time.",
+        "action": "openDeparture",
+        "factId": "before-practice-walk"
+      }
+    ],
+    "choices": [
+      {
+        "id": "head-out",
+        "label": "Head out to Stratford Station",
+        "result": "You pick up your bag and head out the door.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "look-again",
+        "label": "Take a quiet breath before leaving",
+        "result": "You finish a sip of tea and check you have what you need.",
+        "tags": [
+          "prepare",
+          "rest"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "before-asq",
+      "before-askucl",
+      "before-eduroam",
+      "before-practice-walk"
+    ],
+    "dramaticHint": {
+      "audioProfile": "quietRoom",
+      "glareSource": "none",
+      "bodyFocus": [
+        "calmBreathing"
+      ]
+    }
+  },
+  {
+    "id": "station",
+    "order": 1,
+    "file": "01_station.webp",
+    "chapter": 1,
+    "clock": "11:00",
+    "title": "Station",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "You are at Stratford Station. Most students walk to UCL East from here.",
+      "Look for signs to the exit marked \"Olympic Park\". There is step-free access through this exit, with a lift."
+    ],
+    "inner": [
+      "The lights are bright and the floor reflects them. Footsteps, announcements and suitcase wheels mix together. You feel tired before you even leave the station — that is common."
+    ],
+    "hotspots": [
+      {
+        "id": "signs",
+        "n": 1,
+        "x": 420,
+        "y": 290,
+        "label": "Overhead signs",
+        "text": "Follow signs to the exit marked \"Olympic Park\", then take the lift or escalator up one level to Level 1.",
+        "factId": "route-shuttle-stopped"
+      },
+      {
+        "id": "lift",
+        "n": 2,
+        "x": 850,
+        "y": 760,
+        "label": "Step-free lift",
+        "text": "There is step-free access from Stratford Station through the Olympic Park exit, with a lift.",
+        "factId": "route-shuttle-stopped"
+      },
+      {
+        "id": "clock",
+        "n": 3,
+        "x": 700,
+        "y": 320,
+        "label": "Station clock",
+        "text": "There is no countdown here. You can take your time."
+      }
+    ],
+    "choices": [
+      {
+        "id": "ucl-route",
+        "label": "Follow the Olympic Park signs (UCL's 20-minute route)",
+        "result": "You head towards the Olympic Park exit. After Westfield's covered walkway The Street (M&S on your left, H&M on your right), you pass the silver Churros van and turn left onto Chesnut Walk.",
+        "tags": [
+          "map",
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 1,
+        "sets": {
+          "landmark": "churros"
+        }
+      },
+      {
+        "id": "compare-routes",
+        "label": "Compare all three routes from the guide",
+        "result": "The fastest route is not always the best route for you. A quieter route that takes a few minutes longer is also a good choice. (In this walkthrough you follow UCL's route; Montfichet Road ~10 min is loud all day, and Stratford Cross & Carpenters Road ~13 min is calmer early morning — whether every route is step-free all the way is Still being checked.)",
+        "tags": [
+          "prepare",
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "step-aside",
+        "label": "Step to the side and let the crowd pass",
+        "result": "People walk past you. You do not have to match their pace.",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "use-gear",
+        "label": "Put on headphones or sunglasses",
+        "result": "The station glare and echoes soften a little as you head for the exit.",
+        "tags": [
+          "headphones",
+          "sunglasses"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "anyItem": [
+            "headphones",
+            "sunglasses"
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "stationPA",
+        "caption": "Station PA: three-tone chime & announcement"
+      },
+      {
+        "at": 2600,
+        "audio": "trainRail",
+        "caption": "Platforms: train rolling & clacking on rails"
+      }
+    ],
+    "factIds": [
+      "route-shuttle-stopped",
+      "route-ucl-main",
+      "route-montfichet",
+      "route-stratford-cross",
+      "route-step-free-all"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "stationEcho",
+      "glareSource": "yellowCorridor",
+      "glareAfterimage": true,
+      "bodyFocus": [
+        "squint",
+        "afterimage"
+      ]
+    }
+  },
+  {
+    "id": "station-stairs",
+    "order": 2,
+    "file": "01a_station-stairs.webp",
+    "chapter": 1,
+    "clock": "11:01",
+    "title": "Station stairs & handrails",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 1
+    },
+    "entities": "low",
+    "narration": [
+      "Blue handrails lead down towards a lower passage. Check the signs or ask staff if you want a step-free route."
+    ],
+    "inner": [
+      "Daylight through the glass and footsteps on the stairs may catch your attention. Take the pace that suits you."
+    ],
+    "hotspots": [
+      {
+        "id": "observe-1",
+        "n": 1,
+        "x": 270,
+        "y": 1080,
+        "label": "Blue handrails",
+        "text": "Notice the handrail and the edges of each step. Pause before moving if that helps."
+      },
+      {
+        "id": "observe-2",
+        "n": 2,
+        "x": 700,
+        "y": 380,
+        "label": "Daylight & step-free planning",
+        "text": "The guide describes lift access via the Olympic Park exit. Check the station signs for the current lift route.",
+        "factId": "route-ucl-main"
+      }
+    ],
+    "choices": [
+      {
+        "id": "handrail",
+        "label": "Use the handrail and take the stairs slowly",
+        "result": "You follow the steps at your own pace.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "lift",
+        "label": "Ask where the step-free lift route starts",
+        "result": "You check the signs or ask staff before deciding where to go.",
+        "tags": [
+          "help",
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "wait",
+        "label": "Pause at the side before moving",
+        "result": "You give yourself time to decide when to move.",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "gear",
+        "label": "Consider headphones or sunglasses",
+        "result": "You consider what would help while staying aware of the steps.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 800,
+        "audio": "stairsSteps",
+        "caption": "Stairs: dense footsteps up and down"
+      },
+      {
+        "at": 2500,
+        "audio": "crowdShout",
+        "caption": "Around you: loud crowd voices calling"
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "denseStairs",
+      "startleOn": "stairsSteps",
+      "tactileBrush": true,
+      "bodyFocus": [
+        "heartbeat",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "station-subway-entry",
+    "order": 3,
+    "file": "01b_station-subway-entry.webp",
+    "chapter": 1,
+    "clock": "11:02",
+    "title": "Subway passage entry",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "A wide passage opens ahead, framed by blue columns. Lighted posters line the right wall."
+    ],
+    "inner": [
+      "Footsteps and conversation may echo here. Bright posters may draw your eye."
+    ],
+    "hotspots": [
+      {
+        "id": "observe-1",
+        "n": 1,
+        "x": 390,
+        "y": 785,
+        "label": "Blue entrance frame",
+        "text": "Use the blue frame as a landmark while checking the next sign."
+      },
+      {
+        "id": "observe-2",
+        "n": 2,
+        "x": 875,
+        "y": 870,
+        "label": "Lighted posters",
+        "text": "You can look towards the floor ahead if the posters feel distracting."
+      }
+    ],
+    "choices": [
+      {
+        "id": "edge",
+        "label": "Walk along a clear side of the passage",
+        "result": "You choose a clear space and continue.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "check",
+        "label": "Pause near the side and check the next sign",
+        "result": "You use the blue frame to orient yourself.",
+        "tags": [
+          "landmark",
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "headphones",
+        "label": "Consider headphones for the echo",
+        "result": "You decide whether headphones suit you here.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "slow",
+        "label": "Walk at your own pace",
+        "result": "You give yourself enough time to look ahead.",
+        "tags": [
+          "rest"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 1000,
+        "audio": "trainRail",
+        "caption": "Platforms: train rolling & clacking on rails"
+      },
+      {
+        "at": 2600,
+        "audio": "crowdShout",
+        "caption": "Around you: loud crowd voices calling"
+      }
+    ],
+    "factIds": [],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "tunnelRumble",
+      "glareSource": "subwayEntry",
+      "bodyFocus": [
+        "squint",
+        "heartbeat"
+      ]
+    }
+  },
+  {
+    "id": "station-subway-corridor",
+    "order": 4,
+    "file": "01c_station-subway-corridor.webp",
+    "chapter": 1,
+    "clock": "11:03",
+    "title": "Olympic Park corridor",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 0,
+      "T": 2,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "The left-hand sign names Queen Elizabeth Olympic Park and Westfield Stratford City. Use it to check your direction."
+    ],
+    "inner": [
+      "People approaching in a narrow passage may feel close. You can give yourself space and time."
+    ],
+    "hotspots": [
+      {
+        "id": "observe-1",
+        "n": 1,
+        "x": 100,
+        "y": 850,
+        "label": "Olympic Park sign",
+        "text": "Check the named destination and arrow before continuing.",
+        "factId": "route-ucl-main"
+      },
+      {
+        "id": "observe-2",
+        "n": 2,
+        "x": 590,
+        "y": 880,
+        "label": "Passage landmark",
+        "text": "Use the far end as a visual reference. You can slow down or wait at the side."
+      }
+    ],
+    "choices": [
+      {
+        "id": "sign",
+        "label": "Check the sign, then continue",
+        "result": "You follow the marked direction when ready.",
+        "tags": [
+          "map",
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "space",
+        "label": "Choose a clear side and slow down",
+        "result": "You keep some space around you.",
+        "tags": [
+          "quiet"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "headphones",
+        "label": "Consider headphones for nearby voices",
+        "result": "You choose whether to adjust the sound around you.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "wait",
+        "label": "Wait to one side for people to pass",
+        "result": "You wait, then continue when you feel ready.",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "crowdShout",
+        "caption": "Around you: loud crowd voices calling"
+      },
+      {
+        "at": 2700,
+        "audio": "stationPA",
+        "caption": "Station PA: three-tone chime & announcement"
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "corridorEcho",
+      "tactileBrush": true,
+      "bodyFocus": [
+        "earRing",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "station-ticket-hall",
+    "order": 5,
+    "file": "01d_station-ticket-hall.webp",
+    "chapter": 1,
+    "clock": "11:04",
+    "title": "Glass ticket hall & barriers",
+    "senses": {
+      "S": 2,
+      "L": 3,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "Daylight fills the glass hall. Ahead are ticket barriers, information screens and a Way out sign."
+    ],
+    "inner": [
+      "Glass and floor reflections may feel bright. You may hear a beep from the barriers."
+    ],
+    "hotspots": [
+      {
+        "id": "observe-1",
+        "n": 1,
+        "x": 515,
+        "y": 965,
+        "label": "Ticket barriers",
+        "text": "Get your travel card ready when you choose to move. Ask staff if you need help with a gate."
+      },
+      {
+        "id": "observe-2",
+        "n": 2,
+        "x": 525,
+        "y": 810,
+        "label": "Information point",
+        "text": "Ask staff using speech or a written message if the exit is unclear."
+      },
+      {
+        "id": "observe-3",
+        "n": 3,
+        "x": 155,
+        "y": 755,
+        "label": "Clock",
+        "text": "There is no countdown in this experience. Take your time."
+      }
+    ],
+    "choices": [
+      {
+        "id": "card",
+        "label": "Prepare your card before approaching a gate",
+        "result": "You prepare first and move when ready.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "glare",
+        "label": "Consider sunglasses for the glare",
+        "result": "You decide what helps with the bright light.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "ask",
+        "label": "Check the exit with station staff",
+        "result": "You ask with words or a written message.",
+        "tags": [
+          "help",
+          "note"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "wait",
+        "label": "Wait for a clearer space by the gates",
+        "result": "You take a moment before continuing.",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "gateBeep",
+        "caption": "Ticket gate: beep"
+      },
+      {
+        "at": 2200,
+        "audio": "crowdShout",
+        "caption": "Around you: loud crowd voices calling"
+      }
+    ],
+    "factIds": [],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "ticketHallEcho",
+      "startleOn": "gateBeep",
+      "glareSource": "glassRoof",
+      "bodyFocus": [
+        "squint",
+        "recoil"
+      ]
+    }
+  },
+  {
+    "id": "construction-dog",
+    "order": 6,
+    "file": "02_construction-dog.webp",
+    "chapter": 1,
+    "clock": "11:05",
+    "title": "Works & dog walker",
+    "senses": {
+      "S": 3,
+      "L": 1,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 2
+    },
+    "entities": "normal",
+    "narration": [
+      "You turn onto an open-air path called Chesnut Walk. There are works behind fencing on the right, café tables on the left, and someone walking a dog ahead."
+    ],
+    "inner": [
+      "A dog barks suddenly. In the distance there is a siren. Your attention is pulled away from the route. Not everything you see or hear needs a response. It is fine to keep walking."
+    ],
+    "hotspots": [
+      {
+        "id": "works-fence",
+        "n": 1,
+        "x": 820,
+        "y": 820,
+        "label": "Temporary works fencing",
+        "text": "Construction noise is off by default in your audio settings; you can turn it on or keep it muted."
+      },
+      {
+        "id": "cafe-seating",
+        "n": 2,
+        "x": 180,
+        "y": 980,
+        "label": "Outdoor café tables",
+        "text": "A quieter spot to the left if you want extra space away from the works."
+      }
+    ],
+    "choices": [
+      {
+        "id": "keep-walking",
+        "label": "Keep walking straight ahead",
+        "result": "You keep walking. Nobody requires you to respond to the noise.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 1
+      },
+      {
+        "id": "move-left",
+        "label": "Shift slightly to the left side of the path",
+        "result": "You give yourself a bit more room away from the dog and the fencing.",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "headphones-on",
+        "label": "Put on headphones",
+        "result": "The sudden bark and distant siren feel less sharp.",
+        "tags": [
+          "headphones"
+        ],
+        "load": -2,
+        "energy": 0,
+        "requires": {
+          "item": "headphones"
+        }
+      },
+      {
+        "id": "pause-calm",
+        "label": "Pause for a moment in a calmer spot",
+        "result": "You stop briefly until your breathing settles, then continue.",
+        "tags": [
+          "wait",
+          "rest"
+        ],
+        "load": -1,
+        "energy": -1
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "dogBark",
+        "caption": "Nearby: a dog barking"
+      },
+      {
+        "at": 1600,
+        "audio": "excavatorWork",
+        "caption": "Behind the fence: excavator engine and works noise"
+      },
+      {
+        "at": 2800,
+        "audio": "siren",
+        "caption": "In the distance: an ambulance siren",
+        "fx": "sirenGlow"
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "outdoorWorks",
+      "startleBurst": "dogBark",
+      "startleCount": 3,
+      "sirenSweep": true,
+      "bodyFocus": [
+        "recoil",
+        "blink",
+        "heartbeat",
+        "earRing"
+      ]
+    }
+  },
+  {
+    "id": "aquatics",
+    "order": 7,
+    "file": "03_aquatics.webp",
+    "chapter": 1,
+    "clock": "11:10",
+    "title": "Aquatics landmark",
+    "senses": {
+      "S": 1,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "After crossing the road, walk straight ahead. The London Aquatics Centre is on your left — use it as a landmark.",
+      "Further ahead you can see the roof of the London Stadium. Most days it is calm here; on match days, thousands of people walk this way."
+    ],
+    "inner": [
+      "Remembering big landmarks like the curved roof helps you know you are on the right track without staring at your phone."
+    ],
+    "hotspots": [
+      {
+        "id": "aquatics-roof",
+        "n": 1,
+        "x": 165,
+        "y": 695,
+        "label": "London Aquatics Centre",
+        "text": "The curved roof on your left is a clear landmark on UCL's walking route.",
+        "factId": "route-ucl-main",
+        "action": "addLandmark",
+        "landmarkId": "aquatics"
+      },
+      {
+        "id": "stadium-roof",
+        "n": 2,
+        "x": 410,
+        "y": 690,
+        "label": "London Stadium roof",
+        "text": "On match days, thousands of people walk between Stratford Station and the stadium along this path.",
+        "factId": "matchday-crowds",
+        "action": "addLandmark",
+        "landmarkId": "stadium"
+      }
+    ],
+    "choices": [
+      {
+        "id": "note-landmarks",
+        "label": "Note both landmarks for your plan",
+        "result": "You save the Aquatics Centre and the Stadium roof to your landmark list.",
+        "tags": [
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "landmark": "aquatics"
+        }
+      },
+      {
+        "id": "continue-walk",
+        "label": "Keep walking",
+        "result": "You continue along the wide pink paving.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "stand-by-planter",
+        "label": "Stand by the wooden planter for a moment",
+        "result": "You take a brief pause in the open air.",
+        "tags": [
+          "rest",
+          "wait"
+        ],
+        "load": -1,
+        "energy": -1
+      }
+    ],
+    "factIds": [
+      "route-ucl-main",
+      "matchday-crowds"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "openStadiumHum",
+      "distantRumble": true,
+      "bodyFocus": [
+        "steadyHeartbeat"
+      ]
+    }
+  },
+  {
+    "id": "visit-3189",
+    "order": 8,
+    "file": "04_visit-3189.webp",
+    "chapter": 1,
+    "clock": "11:13",
+    "title": "Campus approach",
+    "senses": {
+      "S": 1,
+      "L": 1,
+      "C": 0,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "This stretch is wide and open, with fewer people around. It is a good place to stop and check your phone map if you want to."
+    ],
+    "inner": [
+      "The sky is big and the path is wide. Nobody is rushing you."
+    ],
+    "hotspots": [
+      {
+        "id": "info-board",
+        "n": 1,
+        "x": 165,
+        "y": 980,
+        "label": "Park wayfinding sign",
+        "text": "Park signs and landmarks work together with the campus map in UCL Go."
+      },
+      {
+        "id": "distant-orbit",
+        "n": 2,
+        "x": 815,
+        "y": 540,
+        "label": "Red spiral tower in the distance",
+        "text": "You can already spot the red spiral tower ahead to help orient yourself.",
+        "action": "addLandmark",
+        "landmarkId": "redTower"
+      }
+    ],
+    "choices": [
+      {
+        "id": "check-map",
+        "label": "Open UCL Go to check your route",
+        "result": "You glance at the campus map in UCL Go. You are right on track.",
+        "tags": [
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "keep-going",
+        "label": "Keep walking",
+        "result": "You walk steadily along the curved path.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "take-breath",
+        "label": "Pause and take a breath",
+        "result": "The open space feels calmer.",
+        "tags": [
+          "rest"
+        ],
+        "load": -1,
+        "energy": -1
+      }
+    ],
+    "factIds": [
+      "before-ucl-go"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "calmWindContrast",
+      "recoveryContrast": true,
+      "bodyFocus": [
+        "recoverEyes",
+        "recoverHeart"
+      ]
+    }
+  },
+  {
+    "id": "visit-3191",
+    "order": 9,
+    "file": "05_visit-3191.webp",
+    "chapter": 1,
+    "clock": "11:16",
+    "title": "Outdoor path · 2",
+    "senses": {
+      "S": 1,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "Here you cross the pedestrian bridge over the canal. There is a glass balustrade on the right that catches the sunlight, and metal bollards in the middle of the path."
+    ],
+    "inner": [
+      "The reflection off the glass can feel bright. Learning one main route and one backup route helps on days when a path feels too busy."
+    ],
+    "hotspots": [
+      {
+        "id": "glass-rail",
+        "n": 1,
+        "x": 850,
+        "y": 820,
+        "label": "Glass balustrade",
+        "text": "Sunlight reflects off the glass panels. Sunglasses can soften the glare.",
+        "action": "addLandmark",
+        "landmarkId": "glassRail"
+      },
+      {
+        "id": "bollards",
+        "n": 2,
+        "x": 520,
+        "y": 1020,
+        "label": "Metal bollards",
+        "text": "There is plenty of space to walk between the bollards."
+      }
+    ],
+    "choices": [
+      {
+        "id": "wear-sunglasses",
+        "label": "Put on sunglasses",
+        "result": "The glare from the glass and paving drops noticeably.",
+        "tags": [
+          "sunglasses"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "sunglasses"
+        }
+      },
+      {
+        "id": "note-backup-tip",
+        "label": "Save tip: learn one main route and one other route",
+        "result": "Having a backup route makes unexpected changes easier to handle.",
+        "tags": [
+          "prepare",
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "landmark": "glassRail"
+        }
+      },
+      {
+        "id": "walk-past",
+        "label": "Walk through the bollards",
+        "result": "You cross the bridge and continue.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "canalFootsteps",
+      "glareSource": "glassBalustrade",
+      "glareAfterimage": true,
+      "bodyFocus": [
+        "squint",
+        "afterimage"
+      ]
+    }
+  },
+  {
+    "id": "visit-3192",
+    "order": 10,
+    "file": "06_visit-3192.webp",
+    "chapter": 1,
+    "clock": "11:20",
+    "title": "Autumn tree path",
+    "senses": {
+      "S": 0,
+      "L": 1,
+      "C": 0,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "Turn left into a lane with trees. You walk along here for 3 to 5 minutes. It is noticeably quieter than the main walkways."
+    ],
+    "inner": [
+      "Leaves rustle gently underfoot. Your shoulders drop a little."
+    ],
+    "hotspots": [
+      {
+        "id": "trees",
+        "n": 1,
+        "x": 300,
+        "y": 480,
+        "label": "Tree-lined lane",
+        "text": "A 3 to 5 minute walk under the trees before you reach the campus plaza.",
+        "factId": "route-ucl-main",
+        "action": "addLandmark",
+        "landmarkId": "treeLane"
+      },
+      {
+        "id": "bench",
+        "n": 2,
+        "x": 650,
+        "y": 900,
+        "label": "Bench ahead",
+        "text": "A quiet bench if you want to rest for a minute."
+      }
+    ],
+    "choices": [
+      {
+        "id": "walk-slowly",
+        "label": "Walk slowly and enjoy the quiet",
+        "result": "You take the 3 to 5 minutes at your own pace.",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": -1
+      },
+      {
+        "id": "rest-bench",
+        "label": "Pause on the bench for a minute",
+        "result": "Sitting down for a moment helps your energy recover.",
+        "tags": [
+          "rest",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": -2
+      },
+      {
+        "id": "remember-lane",
+        "label": "Remember this tree lane as a landmark",
+        "result": "You add the autumn tree lane to your landmarks.",
+        "tags": [
+          "landmark"
+        ],
+        "load": -1,
+        "energy": 0,
+        "sets": {
+          "landmark": "treeLane"
+        }
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "autumnLeaves",
+      "recoveryDemo": true,
+      "bodyFocus": [
+        "recoverEyes",
+        "recoverHeart"
+      ]
+    }
+  },
+  {
+    "id": "visit-3193",
+    "order": 11,
+    "file": "07_visit-3193.webp",
+    "chapter": 1,
+    "clock": "11:24",
+    "title": "Campus plaza",
+    "senses": {
+      "S": 1,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "Ahead is an open plaza. Marshgate is ahead on your right. The main entrance is past some long concrete benches."
+    ],
+    "inner": [
+      "Before going inside, you can check which building, room number and floor your first class is in."
+    ],
+    "hotspots": [
+      {
+        "id": "benches",
+        "n": 1,
+        "x": 540,
+        "y": 890,
+        "label": "Long concrete benches",
+        "text": "The main entrance to Marshgate (7 Sidings Street, E20 2AE) is just past these benches.",
+        "factId": "building-marshgate"
+      },
+      {
+        "id": "marshgate-exterior",
+        "n": 2,
+        "x": 760,
+        "y": 540,
+        "label": "Marshgate building",
+        "text": "Students and staff can enter Marshgate and One Pool Street from 7:00 to 22:00 every day.",
+        "factId": "building-hours"
+      }
+    ],
+    "choices": [
+      {
+        "id": "to-entrance",
+        "label": "Head straight to the main entrance",
+        "result": "You walk across the plaza towards Marshgate.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "sit-bench",
+        "label": "Sit on a concrete bench for a moment",
+        "result": "You take a brief rest before stepping inside.",
+        "tags": [
+          "rest",
+          "wait"
+        ],
+        "load": -1,
+        "energy": -1
+      },
+      {
+        "id": "check-timetable",
+        "label": "Open UCL Go to check building, room and floor",
+        "result": "You confirm your room and floor in UCL Go before going through the doors.",
+        "tags": [
+          "map",
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "building-marshgate",
+      "building-hours",
+      "before-ucl-go"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "openPlazaWind",
+      "glareSource": "openSky",
+      "bodyFocus": [
+        "squint"
+      ]
+    }
+  },
+  {
+    "id": "visit-3194",
+    "order": 12,
+    "file": "08_visit-3194.webp",
+    "chapter": 1,
+    "clock": "11:28",
+    "title": "Orbit sculpture plaza",
+    "senses": {
+      "S": 2,
+      "L": 1,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "The red spiral tower is a helpful landmark — landmarks are often easier to follow than a map alone. Near the plaza, a group of visitors is talking loudly and taking photos."
+    ],
+    "inner": [
+      "The noise rises for a moment, and you can choose how close you want to walk."
+    ],
+    "hotspots": [
+      {
+        "id": "orbit-tower",
+        "n": 1,
+        "x": 460,
+        "y": 420,
+        "label": "Red spiral tower",
+        "text": "A clear visual landmark right outside the campus.",
+        "action": "addLandmark",
+        "landmarkId": "redTower"
+      },
+      {
+        "id": "parked-van",
+        "n": 2,
+        "x": 790,
+        "y": 870,
+        "label": "Parked green service van",
+        "text": "A stationary service van near the fence — plenty of room to walk around it."
+      }
+    ],
+    "choices": [
+      {
+        "id": "walk-wide",
+        "label": "Walk around the edge away from the group",
+        "result": "You give yourself a wider path around the crowd and reach campus calmly.",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "walk-straight",
+        "label": "Walk straight past",
+        "result": "It is loud for a few seconds, and you still get past fine.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 1,
+        "energy": 1
+      },
+      {
+        "id": "headphones-orbit",
+        "label": "Put on headphones",
+        "result": "The chatter softens as you walk by.",
+        "tags": [
+          "headphones"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "headphones"
+        }
+      },
+      {
+        "id": "save-orbit",
+        "label": "Remember this landmark",
+        "result": "You save the red spiral tower to your landmarks.",
+        "tags": [
+          "landmark"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "landmark": "redTower"
+        }
+      }
+    ],
+    "factIds": [
+      "route-ucl-main"
+    ],
+    "miniModes": [
+      "route"
+    ],
+    "dramaticHint": {
+      "audioProfile": "loudGroupLossOfFilter",
+      "lossOfFilter": true,
+      "doubleVision": "light",
+      "bodyFocus": [
+        "earRing",
+        "heartbeat"
+      ]
+    }
+  },
+  {
+    "id": "visit-3195",
+    "order": 13,
+    "file": "09_visit-3195.webp",
+    "chapter": 2,
+    "clock": "11:32",
+    "title": "Campus atrium",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 2
+    },
+    "entities": "normal",
+    "narration": [
+      "You are inside Marshgate. The lighting is bright, the floor reflects it, and voices echo in the tall atrium.",
+      "In the middle of the hall there is a yellow scissor lift with barriers around it. Maintenance is happening today, so you need to walk around it."
+    ],
+    "inner": [
+      "The path looks different from what you expected. You need a moment to re-plan your route."
+    ],
+    "hotspots": [
+      {
+        "id": "lift-barrier",
+        "n": 1,
+        "x": 520,
+        "y": 900,
+        "label": "Maintenance lift & barriers",
+        "text": "Temporary barriers mark off the middle of the atrium; walkways are open on both sides."
+      },
+      {
+        "id": "atrium-floor",
+        "n": 2,
+        "x": 360,
+        "y": 1180,
+        "label": "Shiny atrium floor",
+        "text": "Indoor floors and large windows can reflect bright daylight."
+      }
+    ],
+    "choices": [
+      {
+        "id": "go-left",
+        "label": "Walk around the barriers on the left",
+        "result": "You follow the clear space on the left towards the lobby.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "go-right",
+        "label": "Walk around the barriers on the right",
+        "result": "You follow the walkway on the right towards the lobby.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "ask-staff",
+        "label": "Ask the staff member by the barriers",
+        "result": "Staff (Example dialogue, not real directions): \"Walk around the barriers and straight ahead for reception.\"",
+        "tags": [
+          "help"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "watch-others",
+        "label": "Wait a moment and see which way others go",
+        "result": "You watch two students walk past the barriers and follow the same clear path.",
+        "tags": [
+          "wait"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "Give clear, specific directions instead of \"It's just over there.\"",
+        "Let students know about layout changes as early as possible."
+      ],
+      "source": "Guide · For staff and other students"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "A staff member notices you pausing and gives clear, specific directions around the barriers without rushing you.",
+      "dialogue": "Staff (Example dialogue, not real directions): \"Take the clear path around the barriers — reception is just ahead.\""
+    },
+    "events": [
+      {
+        "at": 1100,
+        "audio": "maintenanceWork",
+        "caption": "Inside the barriers: scissor-lift hum and maintenance tools"
+      }
+    ],
+    "factIds": [
+      "building-marshgate",
+      "building-hours"
+    ],
+    "dramaticHint": {
+      "audioProfile": "atriumLongReverb",
+      "glareSource": "shinyFloor",
+      "swayOnBypass": true,
+      "bodyFocus": [
+        "heartbeat",
+        "squint"
+      ]
+    }
+  },
+  {
+    "id": "visit-atrium-lobby",
+    "order": 14,
+    "file": "10_visit-atrium-lobby.webp",
+    "chapter": 2,
+    "clock": "11:36",
+    "title": "Campus atrium lobby",
+    "senses": {
+      "S": 1,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "Here is the reception desk. Staff are there 24 hours a day, every day.",
+      "There are directional signs, lifts and stairs in the lobby."
+    ],
+    "inner": [
+      "You can speak to reception, show your phone screen or a written note, or just read the signs yourself."
+    ],
+    "hotspots": [
+      {
+        "id": "reception-desk",
+        "n": 1,
+        "x": 270,
+        "y": 950,
+        "label": "Reception desk (24/7)",
+        "text": "Marshgate Reception & Security (24 hours): 020 8016 7900. One Pool Street: 020 8016 8500.",
+        "factId": "support-reception",
+        "action": "saveReception"
+      },
+      {
+        "id": "wayfinding-signs",
+        "n": 2,
+        "x": 580,
+        "y": 620,
+        "label": "Directional signs & stairs/lifts",
+        "text": "Signs point to floors, stairs and lifts."
+      }
+    ],
+    "dialogue": {
+      "speaker": "Reception staff",
+      "line": "Hello, would you like any help?"
+    },
+    "choices": [
+      {
+        "id": "ask-phrase",
+        "label": "Use a prepared sentence: \"Hi, could you tell me how to get to my room?\"",
+        "result": "Reception (Example dialogue, not real directions): \"Of course — go up the stairs and then turn left.\"",
+        "tags": [
+          "phrase",
+          "help"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "show-phone",
+        "label": "Show your timetable on your phone screen",
+        "result": "Reception reads the room number on your screen and gives clear, step-by-step directions (Example dialogue, not real directions).",
+        "tags": [
+          "note",
+          "help"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "show-note",
+        "label": "Hand over a written note",
+        "result": "Reception reads your note and points out the stairs and lifts clearly (Example dialogue, not real directions).",
+        "tags": [
+          "note",
+          "help"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "note"
+        }
+      },
+      {
+        "id": "read-signs",
+        "label": "\"No, thank you — I'll check the signs myself.\"",
+        "result": "Reception smiles and nods. You take your time reading the signs.",
+        "tags": [
+          "phrase",
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "noThanks",
+          "landmark": "marshgateReception"
+        }
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "Use clear, specific directions (for example: \"Go up the stairs, then turn left\", not \"It's just over there\").",
+        "Accept pointing, written notes or phone screens."
+      ],
+      "source": "Guide · For staff and other students"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "Reception notices you holding your phone, waits patiently without rushing, and gives clear, specific directions.",
+      "dialogue": "Reception (Example dialogue, not real directions): \"Take your time — feel free to show me your screen or a note.\""
+    },
+    "factIds": [
+      "support-reception"
+    ],
+    "dramaticHint": {
+      "audioProfile": "lobbyContrast",
+      "glareSource": "tallWindow",
+      "glareAfterimage": true,
+      "bodyFocus": [
+        "squint",
+        "afterimage"
+      ]
+    }
+  },
+  {
+    "id": "visit-3196",
+    "order": 15,
+    "file": "11_visit-3196.webp",
+    "chapter": 2,
+    "clock": "11:40",
+    "title": "Entrance gates",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 1,
+      "U": 0
+    },
+    "entities": "low",
+    "narration": [
+      "Ahead are the entrance gates. The green indicator light is on, and the gate makes a short beep when you tap your card.",
+      "You can go through at your own pace."
+    ],
+    "inner": [
+      "Even when someone is behind you, you do not have to rush."
+    ],
+    "hotspots": [
+      {
+        "id": "gate-reader",
+        "n": 1,
+        "x": 650,
+        "y": 1160,
+        "label": "Card reader & green light",
+        "text": "Tap your UCL ID card here; the gate beeps and opens."
+      },
+      {
+        "id": "places-card",
+        "n": 2,
+        "x": 280,
+        "y": 640,
+        "label": "Places inside Marshgate",
+        "text": "Floor 2: Student Support and Enquiries, One Desk IT, Library, Digital Accessibility Hub. Floor 1 (Core A): Quiet Contemplation Room. Ground floor: Marshgate Café.",
+        "factId": "quiet-marshgate-qcr"
+      }
+    ],
+    "choices": [
+      {
+        "id": "tap-now",
+        "label": "Tap your card and walk through",
+        "result": "Beep. The glass paddles open smoothly.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "let-others-pass",
+        "label": "Step aside to let the person behind go first",
+        "result": "You step aside for a second, then go through without feeling hurried.",
+        "tags": [
+          "wait"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "check-places",
+        "label": "Step to the side and check Places at UCL East",
+        "result": "You check where the Quiet Contemplation Room (Core A, floor 1), Library (floor 2) and Marshgate Café (ground floor) are.",
+        "tags": [
+          "map",
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 1000,
+        "audio": "gateBeep",
+        "caption": "Ticket gate: beep"
+      }
+    ],
+    "factIds": [
+      "quiet-marshgate-qcr",
+      "quiet-library",
+      "support-student-enquiries",
+      "support-one-desk-it",
+      "cafe-marshgate-location"
+    ],
+    "dramaticHint": {
+      "audioProfile": "gateBeepClose",
+      "startleOn": "gateBeep",
+      "bodyFocus": [
+        "recoil"
+      ]
+    }
+  },
+  {
+    "id": "visit-3199",
+    "order": 16,
+    "file": "12_visit-3199.webp",
+    "chapter": 3,
+    "clock": "12:15",
+    "title": "Café counter",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 2,
+      "T": 0,
+      "U": 1
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "waitedCafe"
+        },
+        "senses": {
+          "S": 2,
+          "L": 2,
+          "C": 1,
+          "O": 1,
+          "T": 0,
+          "U": 0
+        }
+      }
+    ],
+    "entities": "normal",
+    "pre": {
+      "prompt": "Before you walk up to the counter: look at the menu ahead of time, or decide when to go.",
+      "options": [
+        {
+          "id": "now",
+          "label": "Go now (around 12:15 — busiest lunchtime)",
+          "sets": {
+            "flag": "cafeNow"
+          }
+        },
+        {
+          "id": "wait-later",
+          "label": "Wait somewhere quiet and come back after 14:00",
+          "sets": {
+            "flag": "waitedCafe"
+          }
+        }
+      ]
+    },
+    "narration": [
+      "This is Marshgate Café on the ground floor. Cafés at UCL East are open to the public as well as students, so they can be busy.",
+      "Lunchtime from about 12:00 to 14:00 is often the busiest time."
+    ],
+    "inner": [
+      "Many conversations happen at once, making it hard to follow one. The lights are bright, trays clatter, and staff may expect a quick answer."
+    ],
+    "hotspots": [
+      {
+        "id": "menu-screens",
+        "n": 1,
+        "x": 640,
+        "y": 460,
+        "label": "Menu screens",
+        "text": "Looking at the menu before you reach the counter helps you choose without pressure.",
+        "factId": "cafe-busy-hours"
+      },
+      {
+        "id": "cafe-info",
+        "n": 2,
+        "x": 800,
+        "y": 820,
+        "label": "Café hours & app ordering",
+        "text": "Marshgate Café term-time hours: Still being checked. Quietest times: Still being checked. Ordering ahead on an app: Still being checked.",
+        "factId": "cafe-app-order"
+      }
+    ],
+    "dialogue": {
+      "speaker": "Café staff",
+      "line": "Hi there, what can I get for you?"
+    },
+    "choices": [
+      {
+        "id": "phrase-pasta",
+        "label": "Use a prepared sentence: \"Can I have the pasta, please?\"",
+        "result": "Staff: \"Sure, one pasta coming right up.\"",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 1,
+        "sets": {
+          "phrase": "pasta"
+        }
+      },
+      {
+        "id": "point-menu",
+        "label": "Point to the item on the menu or display",
+        "result": "Staff: \"That one? No problem.\"",
+        "tags": [
+          "point"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "show-note",
+        "label": "Show a written note or your phone screen",
+        "result": "Staff reads your screen and nods: \"Got it, pasta.\"",
+        "tags": [
+          "note"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "note"
+        }
+      },
+      {
+        "id": "friend-with",
+        "label": "Ask your friend Jo to come to the counter with you",
+        "result": "Jo stands beside you while you order. Having someone with you makes the queue feel less intense.",
+        "tags": [
+          "friend"
+        ],
+        "load": -2,
+        "energy": 0
+      },
+      {
+        "id": "friend-order",
+        "label": "Ask Jo to order for you",
+        "result": "Jo orders the pasta for you. Asking someone to help you communicate is OK.",
+        "tags": [
+          "friend"
+        ],
+        "load": -2,
+        "energy": -1
+      },
+      {
+        "id": "wait-quieter",
+        "label": "Step out and come back when it is quieter",
+        "result": "You leave the queue for now. You can always come back when it is calmer.",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 1500,
+        "audio": "trayClatter",
+        "caption": "Nearby: trays clattering"
+      },
+      {
+        "at": 2600,
+        "audio": "crowdMurmur",
+        "caption": "Crowd voices nearby"
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "Be patient. Give people time to answer.",
+        "Accept pointing, written notes or phone screens."
+      ],
+      "source": "Guide · For staff and other students"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "The staff member sees you looking at the menu and keeps the pace calm and unhurried.",
+      "dialogue": "Café staff: \"No rush at all — you can point or show me on your phone if that's easier.\""
+    },
+    "factIds": [
+      "cafe-public",
+      "cafe-busy-hours",
+      "cafe-marshgate-location",
+      "cafe-marshgate-hours",
+      "cafe-quietest-times",
+      "cafe-app-order"
+    ],
+    "miniModes": [
+      "cafe"
+    ],
+    "dramaticHint": {
+      "audioProfile": "cafeSoundWall",
+      "soundWall": true,
+      "focusListen": true,
+      "sway": true,
+      "bodyFocus": [
+        "bloodshot",
+        "headThrob",
+        "earRing",
+        "handTremor"
+      ]
+    }
+  },
+  {
+    "id": "visit-3200",
+    "order": 17,
+    "file": "13_visit-3200.webp",
+    "chapter": 3,
+    "clock": "12:20",
+    "title": "Food counter",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 1,
+      "O": 3,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "low",
+    "narration": [
+      "At the hot food counter, food smells are strong and stacks of trays clatter as people pick them up."
+    ],
+    "inner": [
+      "Strong smells and sudden metallic clatters at the same time can quickly add up."
+    ],
+    "hotspots": [
+      {
+        "id": "hot-trays",
+        "n": 1,
+        "x": 520,
+        "y": 980,
+        "label": "Hot food display",
+        "text": "If you already chose from the menu, you only need to point or say the dish name."
+      },
+      {
+        "id": "tray-stack",
+        "n": 2,
+        "x": 790,
+        "y": 870,
+        "label": "Stack of trays",
+        "text": "Trays clattering is one of the sharpest sudden sounds here."
+      }
+    ],
+    "choices": [
+      {
+        "id": "point-food",
+        "label": "Point to the dish you want",
+        "result": "You point to the pasta tray; staff serve it onto a plate for you.",
+        "tags": [
+          "point"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "say-dish",
+        "label": "Say: \"Can I have the pasta, please?\"",
+        "result": "You use your prepared sentence and collect your food.",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "pasta"
+        }
+      },
+      {
+        "id": "step-back",
+        "label": "Take a step back from the smells for a moment",
+        "result": "Stepping back a pace gives you breathing room before picking up your tray.",
+        "tags": [
+          "quiet",
+          "rest"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "headphones-food",
+        "label": "Put on headphones",
+        "result": "The tray clatter is much softer.",
+        "tags": [
+          "headphones"
+        ],
+        "load": -2,
+        "energy": 0,
+        "requires": {
+          "item": "headphones"
+        }
+      }
+    ],
+    "events": [
+      {
+        "at": 1000,
+        "audio": "trayClatter",
+        "caption": "Nearby: trays clattering"
+      }
+    ],
+    "factIds": [
+      "cafe-busy-hours"
+    ],
+    "miniModes": [
+      "cafe"
+    ],
+    "dramaticHint": {
+      "audioProfile": "hotCounterClatter",
+      "trayIntervalMs": [
+        3200,
+        5800
+      ],
+      "startleOn": "trayClatter",
+      "smellHaze": true,
+      "bodyFocus": [
+        "holdBreath",
+        "headThrob",
+        "wateryEyes"
+      ]
+    }
+  },
+  {
+    "id": "visit-3201",
+    "order": 18,
+    "file": "14_visit-3201.webp",
+    "chapter": 3,
+    "clock": "12:25",
+    "title": "Dining hall",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 1,
+      "T": 0,
+      "U": 0
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "waitedCafe"
+        },
+        "senses": {
+          "S": 1,
+          "L": 2,
+          "C": 1,
+          "O": 0,
+          "T": 0,
+          "U": 0
+        }
+      }
+    ],
+    "entities": "normal",
+    "narration": [
+      "You carry your tray into the dining hall. Voices echo across the big room. You need to find a place to sit."
+    ],
+    "inner": [
+      "Eating before 12:00 or after 14:00 is usually calmer than the midday rush."
+    ],
+    "hotspots": [
+      {
+        "id": "window-seat",
+        "n": 1,
+        "x": 220,
+        "y": 980,
+        "label": "Seat by the window / pillar",
+        "text": "Having a wall or pillar behind you means fewer people walking behind your chair."
+      },
+      {
+        "id": "refectory-hours-spot",
+        "n": 2,
+        "x": 760,
+        "y": 620,
+        "label": "Refectory opening times",
+        "text": "Marshgate Refectory: in holidays it opens for lunch only, 11:30 to 14:30. Term-time hours: Still being checked.",
+        "factId": "refectory-hours"
+      }
+    ],
+    "choices": [
+      {
+        "id": "seat-pillar",
+        "label": "Sit by the window or pillar",
+        "result": "You find a seat with your back to the pillar, facing the room.",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": -1
+      },
+      {
+        "id": "seat-corner",
+        "label": "Choose a corner seat along the wall",
+        "result": "The corner feels more sheltered from the main walkway.",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": -1
+      },
+      {
+        "id": "seat-middle",
+        "label": "Sit at the long central table",
+        "result": "There is space at the long table, though conversations are closer.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 1,
+        "energy": 0
+      },
+      {
+        "id": "gear-dining",
+        "label": "Put on sunglasses or headphones while eating",
+        "result": "You reduce the glare and room echo while you eat.",
+        "tags": [
+          "headphones",
+          "sunglasses"
+        ],
+        "load": -2,
+        "energy": -1,
+        "requires": {
+          "anyItem": [
+            "headphones",
+            "sunglasses"
+          ]
+        }
+      }
+    ],
+    "factIds": [
+      "cafe-busy-hours",
+      "refectory-hours"
+    ],
+    "dramaticHint": {
+      "audioProfile": "diningHallLongReverb",
+      "soundWall": true,
+      "doubleVision": "medium",
+      "sway": true,
+      "bodyFocus": [
+        "headThrob",
+        "bloodshot",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "visit-3202",
+    "order": 19,
+    "file": "15_visit-3202.webp",
+    "chapter": 3,
+    "clock": "13:00",
+    "title": "Student commons",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "This is a student commons area. Classmates are chatting and studying. Someone notices you and waves."
+    ],
+    "inner": [
+      "Trying to hide your tiredness or match everyone else's expression is called masking — hiding autistic traits to fit in. It can be very tiring."
+    ],
+    "hotspots": [
+      {
+        "id": "study-tables",
+        "n": 1,
+        "x": 540,
+        "y": 780,
+        "label": "Group tables",
+        "text": "Classmates chatting between lectures."
+      },
+      {
+        "id": "masking-card",
+        "n": 2,
+        "x": 200,
+        "y": 880,
+        "label": "Word explained: Masking",
+        "text": "Masking: hiding autistic traits to fit in. It can be very tiring."
+      }
+    ],
+    "dialogue": {
+      "speaker": "Classmate",
+      "line": "Hey, do you want to come sit with us?"
+    },
+    "choices": [
+      {
+        "id": "join-briefly",
+        "label": "Go over and sit for a bit",
+        "result": "You chat for a few minutes before your next class.",
+        "tags": [
+          "friend"
+        ],
+        "load": 1,
+        "energy": 1
+      },
+      {
+        "id": "no-thanks",
+        "label": "Say: \"No, thank you.\"",
+        "result": "Classmate: \"Sure, no problem! See you in class.\"",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "noThanks"
+        }
+      },
+      {
+        "id": "wave-quiet",
+        "label": "Wave back and find a quieter seat nearby",
+        "result": "You acknowledge them with a wave and settle into a quieter spot.",
+        "tags": [
+          "quiet",
+          "rest"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "headphones-commons",
+        "label": "Put on headphones",
+        "result": "You give yourself a break from background chatter.",
+        "tags": [
+          "headphones"
+        ],
+        "load": -1,
+        "energy": 0,
+        "requires": {
+          "item": "headphones"
+        }
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "Do not assume someone is being rude if they wear headphones, avoid eye contact or are quiet.",
+        "Offer to walk together on busy days, and accept \"no, thank you\"."
+      ],
+      "source": "Guide · For staff and other students"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "Your classmate notices you look tired and keeps the invitation low-pressure.",
+      "dialogue": "Classmate: \"No pressure at all — feel free to just wave or sit quietly if you need a break.\""
+    },
+    "factIds": [
+      "quiet-library"
+    ],
+    "dramaticHint": {
+      "audioProfile": "commonsChatter",
+      "fatigueMasking": true,
+      "bodyFocus": [
+        "heavyEyelids",
+        "rubEyes"
+      ]
+    }
+  },
+  {
+    "id": "visit-3203",
+    "order": 20,
+    "file": "16_visit-3203.webp",
+    "chapter": 4,
+    "clock": "13:40",
+    "title": "Locker corridor",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "A long, straight corridor with yellow lockers on the left and a glass wall on the right. You are looking for your 14:00 lecture room."
+    ],
+    "inner": [
+      "Lockers bang shut occasionally as people walk past in both directions."
+    ],
+    "hotspots": [
+      {
+        "id": "yellow-lockers",
+        "n": 1,
+        "x": 160,
+        "y": 760,
+        "label": "Yellow lockers",
+        "text": "Locker doors can make sudden clattering sounds."
+      },
+      {
+        "id": "corridor-end",
+        "n": 2,
+        "x": 510,
+        "y": 640,
+        "label": "Classroom wing",
+        "text": "Check your timetable in UCL Go for building, room number and floor."
+      }
+    ],
+    "choices": [
+      {
+        "id": "check-ucl-go",
+        "label": "Check your timetable on your phone (UCL Go)",
+        "result": "Your phone shows: 14:00 Lecture · Marshgate · [Example Room] · [Example Floor].",
+        "tags": [
+          "map"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "ask-passerby",
+        "label": "Ask someone passing by: \"Excuse me, where is this room?\"",
+        "result": "Student (Example dialogue, not real directions): \"Keep going down this corridor and check the sign by the doors.\"",
+        "tags": [
+          "help",
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "confirm-reception",
+        "label": "Go back to reception to confirm",
+        "result": "Reception is open 24 hours and happy to point you to the right floor.",
+        "tags": [
+          "help"
+        ],
+        "load": 0,
+        "energy": 1
+      }
+    ],
+    "events": [
+      {
+        "at": 1300,
+        "audio": "lockerClatter",
+        "caption": "Corridor: locker door shutting"
+      }
+    ],
+    "factIds": [
+      "before-ucl-go",
+      "support-reception"
+    ],
+    "dramaticHint": {
+      "audioProfile": "corridorLockerSlam",
+      "startleOn": "lockerClatter",
+      "corridorZoomPulse": true,
+      "bodyFocus": [
+        "heartbeat",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "visit-3204",
+    "order": 21,
+    "file": "17_visit-3204.webp",
+    "chapter": 4,
+    "clock": "13:45",
+    "title": "Hall seating",
+    "senses": {
+      "S": 1,
+      "L": 1,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "There are lots of seats here, and people are studying quietly. Find your quiet places early — visit them before you need them."
+    ],
+    "inner": [
+      "Knowing where you can sit down and recharge makes the rest of the day feel more manageable."
+    ],
+    "hotspots": [
+      {
+        "id": "quiet-desks",
+        "n": 1,
+        "x": 380,
+        "y": 900,
+        "label": "Quiet study seating",
+        "text": "A calmer spot to sit before your lecture starts."
+      },
+      {
+        "id": "quiet-spaces-info",
+        "n": 2,
+        "x": 740,
+        "y": 640,
+        "label": "Quiet spaces at UCL East",
+        "text": "Marshgate Quiet Contemplation Room: Core A, floor 1. Marshgate Library: floor 2 (which floor is quieter: Still being checked). One Pool Street QCR floor, bookable quiet spaces, and sensory room: Still being checked.",
+        "factId": "quiet-marshgate-qcr"
+      }
+    ],
+    "choices": [
+      {
+        "id": "drink-snack",
+        "label": "Sit down for water and a snack",
+        "result": "Taking a few quiet minutes with water and a snack lowers your tiredness.",
+        "tags": [
+          "rest",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": -2,
+        "requires": {
+          "item": "snack"
+        }
+      },
+      {
+        "id": "headphones-rest",
+        "label": "Sit quietly with headphones on",
+        "result": "Your sensory load settles before the afternoon classes.",
+        "tags": [
+          "headphones",
+          "quiet",
+          "rest"
+        ],
+        "load": -2,
+        "energy": -1,
+        "requires": {
+          "item": "headphones"
+        }
+      },
+      {
+        "id": "check-quiet-list",
+        "label": "Check which quiet spaces exist at UCL East",
+        "result": "You note the Quiet Contemplation Room (Marshgate, Core A, floor 1) and Library (floor 2). Other quiet space details are marked Still being checked.",
+        "tags": [
+          "prepare",
+          "map"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "continue-study",
+        "label": "Continue towards the study lounge",
+        "result": "You feel steadier as you walk on.",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "quiet-marshgate-qcr",
+      "quiet-ops-qcr",
+      "quiet-library",
+      "quiet-library-floor",
+      "quiet-bookable",
+      "quiet-sensory-room"
+    ],
+    "dramaticHint": {
+      "audioProfile": "quietSeating Sanctuary",
+      "recoveryDemo": true,
+      "bodyFocus": [
+        "recoverEyes",
+        "recoverEars",
+        "recoverHeart"
+      ]
+    }
+  },
+  {
+    "id": "visit-3205",
+    "order": 22,
+    "file": "18_visit-3205.webp",
+    "chapter": 4,
+    "clock": "13:52",
+    "title": "Study commons",
+    "senses": {
+      "S": 1,
+      "L": 1,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 2
+    },
+    "entities": "normal",
+    "narration": [
+      "You sit down and open the UCL Go app to double-check your lecture room. The loading circle keeps spinning and nothing loads."
+    ],
+    "inner": [
+      "You are not sure what to do, and you do not want to bother anyone. Remember: support services are there to help you — asking is never a waste of their time."
+    ],
+    "hotspots": [
+      {
+        "id": "one-desk-it",
+        "n": 1,
+        "x": 720,
+        "y": 540,
+        "label": "One Desk IT (Marshgate, floor 2)",
+        "text": "Help with passwords, Wi-Fi, apps and devices. Open 9:00 to 17:00, Monday to Friday. Live chat is available at the same times — you can choose to talk in writing, not by phone.",
+        "factId": "support-one-desk-it"
+      },
+      {
+        "id": "student-support",
+        "n": 2,
+        "x": 280,
+        "y": 880,
+        "label": "Student Support & Enquiries",
+        "text": "Marshgate, floor 2, or askUCL online. Phone: +44 (0)20 3108 8836. Opening hours: Still being checked.",
+        "factId": "support-student-enquiries"
+      }
+    ],
+    "choices": [
+      {
+        "id": "check-connection",
+        "label": "Check your mobile signal and Wi-Fi connection",
+        "result": "Your mobile signal is weak inside the building — connecting to eduroam should help.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "eduroam",
+        "label": "Connect to eduroam Wi-Fi",
+        "result": "eduroam needs setting up first — you can get quick help at One Desk IT on Marshgate floor 2 (or live chat).",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "go-one-desk",
+        "label": "Use One Desk IT (in person or live chat)",
+        "result": "One Desk IT (Marshgate, floor 2, Mon–Fri 9:00–17:00) also offers live chat so you can communicate in writing instead of by phone.",
+        "tags": [
+          "help",
+          "note"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "ask-staff-app",
+        "label": "Ask a member of staff nearby",
+        "result": "The staff member shows you where One Desk IT is and confirms your room.",
+        "tags": [
+          "help"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "ask-friend-support",
+        "label": "Ask a friend to help you find support",
+        "result": "Your friend helps you check the room on their phone and points out One Desk IT.",
+        "tags": [
+          "friend",
+          "help"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "eduroam"
+        },
+        "override": {
+          "choiceId": "eduroam",
+          "result": "Because you set up eduroam before arriving, your phone connects right away and UCL Go loads your timetable.",
+          "load": -1
+        }
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "Offer more than one way to get help, not only phone calls (for example, live chat or askUCL in writing).",
+        "Be patient and give clear, specific directions."
+      ],
+      "source": "Guide · Chapter 4 & For staff"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "A clear sign by the lounge lists One Desk IT's live chat link alongside the desk on floor 2, so you do not have to call anyone.",
+      "dialogue": "One Desk IT (live chat): \"Hi! Send us your username and we'll help you get eduroam working.\""
+    },
+    "factIds": [
+      "before-eduroam",
+      "support-one-desk-it",
+      "support-student-enquiries",
+      "support-enquiries-hours"
+    ],
+    "miniModes": [
+      "app"
+    ],
+    "dramaticHint": {
+      "audioProfile": "studyLoungePhoneCall",
+      "contrastQuietAmplify": true,
+      "bodyFocus": [
+        "heartbeat",
+        "headFog"
+      ]
+    }
+  },
+  {
+    "id": "visit-3208",
+    "order": 23,
+    "file": "19_visit-3208.webp",
+    "chapter": 4,
+    "clock": "13:56",
+    "title": "Corridor lobby",
+    "senses": {
+      "S": 2,
+      "L": 1,
+      "C": 2,
+      "O": 0,
+      "T": 1,
+      "U": 0
+    },
+    "entities": "normal",
+    "narration": [
+      "On the corridor wall there is a noticeboard covered in society and event posters. Ahead, a small group of students is standing partway across the corridor."
+    ],
+    "inner": [
+      "Unwritten rules are things people are expected to know, even though nobody says them out loud. Having a set phrase ready makes getting past easier."
+    ],
+    "hotspots": [
+      {
+        "id": "noticeboard",
+        "n": 1,
+        "x": 160,
+        "y": 600,
+        "label": "Noticeboard · Neuroconnect@UCL",
+        "text": "Neuroconnect@UCL: a student-led community for neurodivergent students at UCL. How to join: Still being checked.",
+        "factId": "support-neuroconnect-join"
+      },
+      {
+        "id": "corridor-group",
+        "n": 2,
+        "x": 540,
+        "y": 900,
+        "label": "Group in the corridor",
+        "text": "You can use a short phrase, wait a moment, or walk around on the clear side."
+      }
+    ],
+    "choices": [
+      {
+        "id": "excuse-me",
+        "label": "Say: \"Excuse me, could I get past?\"",
+        "result": "They step aside right away: \"Oh, sorry!\"",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "excuseMe"
+        }
+      },
+      {
+        "id": "wait-move",
+        "label": "Wait a moment for them to shift",
+        "result": "Someone notices you and makes room.",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "walk-other-side",
+        "label": "Walk around on the clear side of the corridor",
+        "result": "You slip past along the open side without needing to speak.",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "factIds": [
+      "support-neuroconnect",
+      "support-neuroconnect-join"
+    ],
+    "dramaticHint": {
+      "audioProfile": "corridorBrush",
+      "tactileBrush": true,
+      "bodyFocus": [
+        "recoil",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "visit-3210",
+    "order": 24,
+    "file": "20_visit-3210.webp",
+    "chapter": 4,
+    "clock": "14:00",
+    "title": "Lecture theatre",
+    "senses": {
+      "S": 2,
+      "L": 1,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 1
+    },
+    "entities": "normal",
+    "narration": [
+      "The lecture has started. The lecturer is speaking and students are taking notes. You need to use the toilet, and you are not sure if you can leave in the middle."
+    ],
+    "inner": [
+      "You worry about whether leaving counts as interrupting. That uncertainty makes it harder to focus on the lecture."
+    ],
+    "hotspots": [
+      {
+        "id": "exit-door",
+        "n": 1,
+        "x": 850,
+        "y": 620,
+        "label": "Lecture theatre exit",
+        "text": "In most UK university lectures you can leave quietly to use the toilet without asking. Specific UCL guidance: Still being checked.",
+        "factId": "rules-lecture-toilet"
+      },
+      {
+        "id": "lectern",
+        "n": 2,
+        "x": 520,
+        "y": 540,
+        "label": "Lecturer at the front",
+        "text": "Rules can be different in different classes. It is always OK to ask in advance by email."
+      }
+    ],
+    "choices": [
+      {
+        "id": "leave-quietly",
+        "label": "Leave quietly to use the toilet",
+        "result": "You stand up quietly and slip out. Nobody minds, and you come back when you are ready.",
+        "tags": [
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "ask-lecturer",
+        "label": "Raise your hand to ask the lecturer (or say \"Sorry, I need to step out.\")",
+        "result": "The lecturer nods: \"Of course, go ahead.\"",
+        "tags": [
+          "phrase",
+          "help"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "stepOut"
+        }
+      },
+      {
+        "id": "message-friend",
+        "label": "Send a quick message to a friend in the room",
+        "result": "Friend replies: \"Yeah, people just slip out quietly whenever they need to!\"",
+        "tags": [
+          "friend"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "check-rules-guide",
+        "label": "Check a short guide to classroom rules",
+        "result": "In most UK university lectures you can leave quietly to use the toilet without asking. Each lecturer may have different expectations, so it is fine to ask. (Specific UCL guidance: Still being checked.)",
+        "tags": [
+          "prepare"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "askLecturer"
+        },
+        "override": {
+          "choiceId": "leave-quietly",
+          "result": "Because you emailed ahead, your lecturer already said at the start: \"You can leave to use the toilet without asking.\" You slip out easily.",
+          "load": -2
+        }
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "Tell students what is expected at the start of the class (for example: \"You can leave to use the toilet without asking\").",
+        "Share slides and room details in advance."
+      ],
+      "source": "Guide · For staff and other students"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "At the start of the lecture, the lecturer states the expectations clearly so nobody has to guess.",
+      "dialogue": "Lecturer: \"If you need the toilet or a brief break, you can leave quietly without asking.\""
+    },
+    "factIds": [
+      "rules-lecture-toilet",
+      "rules-ucl-lecture-guidance"
+    ],
+    "miniModes": [
+      "lecture"
+    ],
+    "dramaticHint": {
+      "audioProfile": "lectureQuietAmplify",
+      "contrastQuietAmplify": true,
+      "amplifyDetails": [
+        "clockTick",
+        "keyboardClick",
+        "fluorescentHum",
+        "ventilation"
+      ],
+      "bodyFocus": [
+        "heartbeatOverVoice"
+      ]
+    }
+  },
+  {
+    "id": "visit-3188",
+    "order": 25,
+    "file": "21_visit-3188.webp",
+    "chapter": 4,
+    "clock": "15:30",
+    "title": "Classroom",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 1
+    },
+    "entities": "low",
+    "discussionRhythm": true,
+    "narration": [
+      "This is a seminar. Students sit around tables discussing a topic. You have an idea to share, but people are taking turns quickly and you are not sure when to speak without interrupting."
+    ],
+    "inner": [
+      "You have something useful to say, but finding the right gap feels tricky."
+    ],
+    "hotspots": [
+      {
+        "id": "round-table",
+        "n": 1,
+        "x": 520,
+        "y": 1150,
+        "label": "Group discussion table",
+        "text": "You can speak during a pause, raise your hand, or share your idea in writing."
+      },
+      {
+        "id": "seminar-guidance",
+        "n": 2,
+        "x": 740,
+        "y": 540,
+        "label": "Seminar discussion guidance",
+        "text": "Whether seminar leaders have guidance on inclusive discussion: Still being checked.",
+        "factId": "rules-seminar-guidance"
+      }
+    ],
+    "choices": [
+      {
+        "id": "wait-pause",
+        "label": "Wait for a brief pause in the discussion",
+        "result": "You watch the rhythm, catch a natural pause, and share your point.",
+        "tags": [
+          "wait"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "say-add",
+        "label": "Say: \"Can I add something?\"",
+        "result": "The group turns to listen and you share your idea clearly.",
+        "tags": [
+          "phrase"
+        ],
+        "load": 0,
+        "energy": 0,
+        "sets": {
+          "phrase": "addSomething"
+        }
+      },
+      {
+        "id": "raise-hand",
+        "label": "Raise your hand",
+        "result": "The seminar leader nods to you and makes space for you to speak.",
+        "tags": [
+          "point"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "write-idea",
+        "label": "Write your idea down and share it in chat or after class",
+        "result": "You write your idea clearly and send it to the group chat. Taking part in other ways works too.",
+        "tags": [
+          "note"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "In discussions, give people time to think.",
+        "Offer other ways to take part, like the chat or writing ideas down.",
+        "Leave space in group discussions — invite quieter people in, without putting them on the spot."
+      ],
+      "source": "Guide · For staff and other students"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "The seminar leader builds in thinking time and invites written contributions as well as spoken ones.",
+      "dialogue": "Seminar leader: \"Let's take 30 seconds to think. You can also drop ideas in the chat whenever you like.\""
+    },
+    "factIds": [
+      "rules-seminar-guidance"
+    ],
+    "miniModes": [
+      "seminar"
+    ],
+    "dramaticHint": {
+      "audioProfile": "seminarOverlap",
+      "maxLossOfFilter": true,
+      "focusListen": true,
+      "bodyFocus": [
+        "headThrob",
+        "headFog"
+      ]
+    }
+  },
+  {
+    "id": "visit-3206",
+    "order": 26,
+    "file": "22_visit-3206.webp",
+    "chapter": 5,
+    "clock": "17:15",
+    "title": "Staircase",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 2,
+      "O": 0,
+      "T": 0,
+      "U": 3
+    },
+    "entities": "low",
+    "narration": [
+      "Your class finished later than planned. As you reach the stairs, your friend Jo messages you: a West Ham football match is on at the London Stadium nearby, so your usual route home is crowded and noisy."
+    ],
+    "inner": [
+      "Having a plan B makes an unexpected change feel more manageable. Waiting is also a good choice."
+    ],
+    "hotspots": [
+      {
+        "id": "phone-alert",
+        "n": 1,
+        "x": 340,
+        "y": 780,
+        "label": "Jo's message & TfL Go",
+        "text": "Whether UCL sends students a message about match days: Still being checked. Use TfL Go to check delays and other routes.",
+        "factId": "matchday-ucl-alert"
+      },
+      {
+        "id": "campus-hours",
+        "n": 2,
+        "x": 680,
+        "y": 640,
+        "label": "Waiting inside Marshgate",
+        "text": "Marshgate and One Pool Street are open to students from 7:00 to 22:00 every day.",
+        "factId": "matchday-wait-buildings"
+      }
+    ],
+    "choices": [
+      {
+        "id": "wait-inside",
+        "label": "Wait in Marshgate until the crowds get smaller",
+        "result": "Both Marshgate and One Pool Street are open to students 7:00 to 22:00. Waiting until crowds shrink lowers the noise outside.",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": 0,
+        "sets": {
+          "flag": "waitedMatchday"
+        }
+      },
+      {
+        "id": "quieter-route",
+        "label": "Check TfL Go and take an alternative station (Stratford International or Pudding Mill Lane DLR)",
+        "result": "You check TfL Go for delays and alternative stations (which alternative station is quieter, and the best quiet route home on a match day, are Still being checked).",
+        "tags": [
+          "map",
+          "prepare"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "contact-help",
+        "label": "Contact someone for help (Reception 24h, friend, or mentor)",
+        "result": "You reach out for support instead of figuring it out alone.",
+        "tags": [
+          "help"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "walk-with-jo",
+        "label": "Ask Jo to walk with you to the station",
+        "result": "Jo agrees to meet you at the exit and walk with you.",
+        "tags": [
+          "friend"
+        ],
+        "load": -1,
+        "energy": 0,
+        "sets": {
+          "flag": "walkingWithJo"
+        }
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "stadiumCalendar"
+        },
+        "override": {
+          "choiceId": "quieter-route",
+          "result": "Because you checked the London Stadium events calendar earlier, you already had a backup station in mind and feel less caught off guard.",
+          "load": -2
+        }
+      },
+      {
+        "when": {
+          "checklist": "saveReception"
+        },
+        "override": {
+          "choiceId": "contact-help",
+          "result": "You already saved Marshgate Reception (020 8016 7900) and One Pool Street (020 8016 8500) in your phone, so help is one tap away.",
+          "load": -2
+        }
+      }
+    ],
+    "factIds": [
+      "matchday-crowds",
+      "matchday-wait-buildings",
+      "matchday-other-stations",
+      "matchday-quieter-station",
+      "matchday-ucl-alert",
+      "matchday-quiet-route"
+    ],
+    "miniModes": [
+      "matchday"
+    ],
+    "dramaticHint": {
+      "audioProfile": "stairwellEcho",
+      "sway": true,
+      "bodyFocus": [
+        "heartbeat",
+        "shallowBreath"
+      ]
+    }
+  },
+  {
+    "id": "visit-3207",
+    "order": 27,
+    "file": "23_visit-3207.webp",
+    "chapter": 5,
+    "clock": "17:25",
+    "title": "Campus entrance",
+    "senses": {
+      "S": 2,
+      "L": 2,
+      "C": 1,
+      "O": 0,
+      "T": 0,
+      "U": 3
+    },
+    "entities": "low",
+    "narration": [
+      "You are still inside Marshgate in front of the glass exit doors by the large globe. Faint matchday crowd sounds drift in from outside as you get ready to push open the doors onto the outdoor walkway."
+    ],
+    "inner": [
+      "Remembering what to expect on match days makes the noise outside less of a shock."
+    ],
+    "hotspots": [
+      {
+        "id": "matchday-facts",
+        "n": 1,
+        "x": 520,
+        "y": 780,
+        "label": "What to expect on match days",
+        "text": "Montfichet Road has been closed for about an hour before and after games. Stadium staff use \"Stop\" and \"Go\" signs to hold and release crowds safely.",
+        "factId": "matchday-stop-go"
+      },
+      {
+        "id": "reception-numbers",
+        "n": 2,
+        "x": 800,
+        "y": 860,
+        "label": "24-hour reception numbers",
+        "text": "Marshgate: 020 8016 7900. One Pool Street: 020 8016 8500.",
+        "factId": "support-reception"
+      }
+    ],
+    "choices": [
+      {
+        "id": "confirm-plan",
+        "label": "Confirm your plan B and step outside",
+        "result": "You check your sensory tools and push open the door onto the outdoor Aquatics walkway.",
+        "tags": [
+          "prepare"
+        ],
+        "load": 0,
+        "energy": 0
+      },
+      {
+        "id": "stay-inside-longer",
+        "label": "Wait inside a little longer",
+        "result": "You stay in the warm lobby for another 15 minutes while the first wave of crowds passes.",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -1,
+        "energy": 0,
+        "sets": {
+          "flag": "waitedMatchday"
+        }
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "saveReception"
+        },
+        "override": {
+          "choiceId": "confirm-plan",
+          "result": "With reception numbers saved in your phone and your backup plan ready, you step outside.",
+          "load": -1
+        }
+      }
+    ],
+    "factIds": [
+      "matchday-montfichet-closed",
+      "matchday-stop-go",
+      "support-reception"
+    ],
+    "miniModes": [
+      "matchday"
+    ],
+    "dramaticHint": {
+      "audioProfile": "exitDoorLowCrowdHum",
+      "glareSource": "exitDoorBloom",
+      "bodyFocus": [
+        "squint",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "aquatics-matchday",
+    "order": 28,
+    "file": "03_aquatics.webp",
+    "chapter": 5,
+    "clock": "17:32",
+    "title": "Aquatics walkway · matchday crowd",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 0,
+      "T": 2,
+      "U": 3
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "waitedMatchday"
+        },
+        "senses": {
+          "S": 2,
+          "L": 2,
+          "C": 1,
+          "O": 0,
+          "T": 1,
+          "U": 1
+        }
+      }
+    ],
+    "entities": "normal",
+    "narration": [
+      "You step outside onto the Aquatics walkway you walked this morning, with the London Stadium straight ahead.",
+      "Large groups of matchday fans in claret-and-blue shirts and scarves are walking towards you along the path."
+    ],
+    "inner": [
+      "The crowd sounds loud as people stream towards you. Remember this is not an emergency — you can pause by the wooden planters or walk at your own pace."
+    ],
+    "hotspots": [
+      {
+        "id": "matchday-stadium-crowd",
+        "n": 1,
+        "x": 410,
+        "y": 690,
+        "label": "London Stadium & matchday crowd",
+        "text": "Thousands of people walk between Stratford Station and the London Stadium before and after a match, including along this bridge and path.",
+        "factId": "matchday-crowds"
+      },
+      {
+        "id": "quiet-planter-alt",
+        "n": 2,
+        "x": 165,
+        "y": 695,
+        "label": "Calmer spot & alternative routes",
+        "text": "You can pause by the wooden planters, or use an alternative station such as Stratford International or Pudding Mill Lane (DLR) — which station is quieter is Still being checked.",
+        "factId": "matchday-other-stations"
+      }
+    ],
+    "choices": [
+      {
+        "id": "slow-edge",
+        "label": "Slow down along the edge of the walkway and move through the gaps",
+        "result": "You keep to the calmer edge of the path and move forward at your own pace.",
+        "tags": [
+          "quiet",
+          "wait"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "wait-planter",
+        "label": "Pause by the wooden planter until this wave of fans passes",
+        "result": "You step aside by the planter for a few minutes and let the busiest wave pass.",
+        "tags": [
+          "wait",
+          "rest"
+        ],
+        "load": -2,
+        "energy": 0,
+        "sets": {
+          "flag": "waitedMatchday"
+        }
+      },
+      {
+        "id": "gear-with-jo",
+        "label": "Put on headphones or sunglasses and walk with Jo",
+        "result": "With your sensory tools on and Jo beside you, the oncoming crowd feels more manageable.",
+        "tags": [
+          "headphones",
+          "sunglasses",
+          "friend"
+        ],
+        "load": -2,
+        "energy": 0
+      },
+      {
+        "id": "check-alt-stations",
+        "label": "Check alternative stations (Stratford International / Pudding Mill Lane DLR)",
+        "result": "You check Stratford International and Pudding Mill Lane (DLR) on TfL Go. Which station is quieter is Still being checked.",
+        "tags": [
+          "map",
+          "prepare"
+        ],
+        "load": -1,
+        "energy": 0
+      }
+    ],
+    "events": [
+      {
+        "at": 900,
+        "audio": "crowdShout",
+        "caption": "Around you: loud matchday crowd voices"
+      },
+      {
+        "at": 2400,
+        "audio": "trainRail",
+        "caption": "In the distance: a train passing on the rails"
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "Offer to walk together on busy days, and respect \"no, thank you\".",
+        "Leave space along the path and finish classes on time on match days."
+      ],
+      "source": "Guide · For staff and other students"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "A classmate notices the oncoming crowd, offers to walk beside you to the station, and leaves plenty of room.",
+      "dialogue": "Classmate: \"It is busy out here — would you like me to walk with you to the station, or give you some space?\""
+    },
+    "factIds": [
+      "matchday-crowds",
+      "matchday-other-stations",
+      "matchday-quieter-station",
+      "matchday-quiet-route"
+    ],
+    "miniModes": [
+      "matchday"
+    ],
+    "dramaticHint": {
+      "audioProfile": "matchdayFanSurge",
+      "fanSurge": true,
+      "whistle": true,
+      "tactileBrush": true,
+      "bodyFocus": [
+        "headThrob",
+        "bloodshot",
+        "earRing",
+        "tense"
+      ]
+    }
+  },
+  {
+    "id": "westfield",
+    "order": 29,
+    "file": "24_westfield.webp",
+    "chapter": 5,
+    "clock": "17:40",
+    "title": "Westfield · return",
+    "senses": {
+      "S": 3,
+      "L": 2,
+      "C": 3,
+      "O": 0,
+      "T": 2,
+      "U": 3
+    },
+    "variants": [
+      {
+        "when": {
+          "flag": "waitedMatchday"
+        },
+        "senses": {
+          "S": 2,
+          "L": 2,
+          "C": 1,
+          "O": 0,
+          "T": 1,
+          "U": 1
+        }
+      }
+    ],
+    "entities": "normal",
+    "narration": [
+      "You reach the plaza outside Westfield. Stratford Station is close by. The shopping centre entrance doors are closed — you do not need to go inside.",
+      "Large groups of people are walking the same way, and stadium staff are using \"Stop\" and \"Go\" signs to let people cross safely."
+    ],
+    "inner": [
+      "Seeing a \"Stop\" sign is part of standard crowd safety after a match. It can take longer than the usual 20 to 25 minutes, and that is okay."
+    ],
+    "hotspots": [
+      {
+        "id": "stop-go-sign",
+        "n": 1,
+        "x": 510,
+        "y": 780,
+        "label": "Stadium staff \"Stop\" / \"Go\" signs",
+        "text": "After a game, stadium staff may stop the crowd and let people walk on in groups using \"Stop\" and \"Go\" signs. This is how they keep people safe.",
+        "factId": "matchday-stop-go"
+      },
+      {
+        "id": "closed-doors",
+        "n": 2,
+        "x": 510,
+        "y": 540,
+        "label": "Closed centre entrance",
+        "text": "The doors are shut; follow the outdoor route to the station or use an alternative station."
+      }
+    ],
+    "choices": [
+      {
+        "id": "wait-stop",
+        "label": "Stand calmly and wait for \"Go\"",
+        "result": "You find a way home that works for you, waiting steadily until the sign turns to \"Go\".",
+        "tags": [
+          "wait"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "wait-crowd-clear",
+        "label": "Step to the side until the main crowd clears",
+        "result": "You find a way home that works for you, letting the busiest wave pass first.",
+        "tags": [
+          "wait",
+          "quiet"
+        ],
+        "load": -2,
+        "energy": 0
+      },
+      {
+        "id": "walk-jo",
+        "label": "Message Jo to walk with you to the station",
+        "result": "You find a way home that works for you, walking alongside Jo.",
+        "tags": [
+          "friend"
+        ],
+        "load": -2,
+        "energy": 0
+      },
+      {
+        "id": "ask-steward",
+        "label": "Signal to a staff member for help",
+        "result": "You find a way home that works for you, with clear directions from staff.",
+        "tags": [
+          "help"
+        ],
+        "load": -1,
+        "energy": 0
+      },
+      {
+        "id": "gear-return",
+        "label": "Put on headphones or sunglasses",
+        "result": "You find a way home that works for you, with the bright lights and crowd noise softened.",
+        "tags": [
+          "headphones",
+          "sunglasses"
+        ],
+        "load": -2,
+        "energy": 0,
+        "requires": {
+          "anyItem": [
+            "headphones",
+            "sunglasses"
+          ]
+        }
+      }
+    ],
+    "conditional": [
+      {
+        "when": {
+          "checklist": "saveReception"
+        },
+        "override": {
+          "choiceId": "ask-steward",
+          "result": "You find a way home that works for you — knowing you also have campus reception numbers saved gives extra peace of mind.",
+          "load": -2
+        }
+      }
+    ],
+    "events": [
+      {
+        "at": 1400,
+        "audio": "crowdMurmur",
+        "caption": "Crowd voices nearby"
+      },
+      {
+        "at": 2800,
+        "audio": "crowdShout",
+        "caption": "Around you: loud crowd voices calling"
+      }
+    ],
+    "helpCard": {
+      "title": "What people around you can do",
+      "items": [
+        "Finish classes on time, especially on match days.",
+        "Give clear, specific instructions when guiding crowds."
+      ],
+      "source": "Guide · For staff and other students"
+    },
+    "whatIf": {
+      "label": "Try a different environment",
+      "narration": "A steward gives a clear, calm explanation so you know how long you will wait.",
+      "dialogue": "Staff: \"Please wait right here for a moment — we'll let this group through shortly.\""
+    },
+    "factIds": [
+      "matchday-stop-go",
+      "matchday-crowds",
+      "matchday-other-stations"
+    ],
+    "miniModes": [
+      "matchday"
+    ],
+    "dramaticHint": {
+      "audioProfile": "matchdayPeakWall",
+      "peakClimax": true,
+      "soundWall": true,
+      "whistle": true,
+      "doubleVision": "strong",
+      "sway": true,
+      "bodyFocus": [
+        "headThrob",
+        "bloodshot",
+        "handTremor",
+        "somaticRelief"
+      ]
+    }
+  }
+]

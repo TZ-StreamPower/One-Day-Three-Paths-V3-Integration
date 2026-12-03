@@ -1,0 +1,295 @@
+{
+  "sceneId": "20_visit-3210",
+  "id": "visit-3210",
+  "order": 24,
+  "image": "20_visit-3210.jpg",
+  "horizonY": 815,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 460,
+    "yFar": 880,
+    "hFar": 205
+  },
+  "walkable": [
+    [
+      [
+        194,
+        910
+      ],
+      [
+        320,
+        910
+      ],
+      [
+        452,
+        1536
+      ],
+      [
+        86,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-seat-rows",
+      "poly": [
+        [
+          0,
+          860
+        ],
+        [
+          192,
+          860
+        ],
+        [
+          192,
+          985
+        ],
+        [
+          140,
+          1265
+        ],
+        [
+          88,
+          1508
+        ],
+        [
+          0,
+          1508
+        ]
+      ]
+    },
+    {
+      "id": "right-seat-rows",
+      "poly": [
+        [
+          322,
+          860
+        ],
+        [
+          1024,
+          860
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          454,
+          1536
+        ],
+        [
+          385,
+          1260
+        ],
+        [
+          322,
+          990
+        ]
+      ]
+    },
+    {
+      "id": "front-lectern",
+      "poly": [
+        [
+          675,
+          795
+        ],
+        [
+          935,
+          795
+        ],
+        [
+          935,
+          865
+        ],
+        [
+          675,
+          865
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "front-row-back",
+      "line": [
+        [
+          0,
+          908
+        ],
+        [
+          192,
+          908
+        ]
+      ]
+    },
+    {
+      "id": "right-row-front",
+      "line": [
+        [
+          322,
+          908
+        ],
+        [
+          1024,
+          908
+        ]
+      ]
+    }
+  ],
+  "lanes": [],
+  "anchors": [
+    {
+      "id": "lecturer",
+      "type": "work",
+      "pos": [
+        625,
+        865
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecturer",
+      "height": 185
+    },
+    {
+      "id": "seat-r1-1",
+      "type": "sit",
+      "pos": [
+        115,
+        925
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 145
+    },
+    {
+      "id": "seat-r1-2",
+      "type": "sit",
+      "pos": [
+        445,
+        925
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 145
+    },
+    {
+      "id": "seat-r1-3",
+      "type": "sit",
+      "pos": [
+        605,
+        925
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 145
+    },
+    {
+      "id": "seat-r1-4",
+      "type": "sit",
+      "pos": [
+        765,
+        925
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 145
+    },
+    {
+      "id": "seat-r2-1",
+      "type": "sit",
+      "pos": [
+        95,
+        1025
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 180
+    },
+    {
+      "id": "seat-r2-2",
+      "type": "sit",
+      "pos": [
+        480,
+        1025
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 180
+    },
+    {
+      "id": "seat-r2-3",
+      "type": "sit",
+      "pos": [
+        685,
+        1025
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 180
+    },
+    {
+      "id": "seat-r2-4",
+      "type": "sit",
+      "pos": [
+        875,
+        1025
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 180
+    },
+    {
+      "id": "seat-r3-1",
+      "type": "sit",
+      "pos": [
+        560,
+        1165
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 230
+    },
+    {
+      "id": "seat-r3-2",
+      "type": "sit",
+      "pos": [
+        815,
+        1165
+      ],
+      "facing": "back",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "lecture-sit",
+      "height": 230
+    }
+  ],
+  "density": {
+    "quiet": 4,
+    "normal": 7,
+    "busy": 10
+  },
+  "notes": "Lecture theatre (Game 4: stepping out). No ambient walkers in aisle during lecture; seated students rendered as head/shoulders onFurniture facing whiteboard, plus small lecturer at front lectern."
+}

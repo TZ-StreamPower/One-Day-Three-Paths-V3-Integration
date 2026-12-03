@@ -1,0 +1,240 @@
+{
+  "sceneId": "16_visit-3203",
+  "id": "visit-3203",
+  "order": 20,
+  "image": "16_visit-3203.jpg",
+  "horizonY": 825,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 520,
+    "yFar": 882,
+    "hFar": 78
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1442
+      ],
+      [
+        92,
+        1344
+      ],
+      [
+        92,
+        1258
+      ],
+      [
+        374,
+        988
+      ],
+      [
+        408,
+        988
+      ],
+      [
+        446,
+        942
+      ],
+      [
+        504,
+        884
+      ],
+      [
+        604,
+        884
+      ],
+      [
+        642,
+        928
+      ],
+      [
+        1024,
+        1492
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "left-lockers-wall",
+      "poly": [
+        [
+          0,
+          880
+        ],
+        [
+          502,
+          880
+        ],
+        [
+          442,
+          940
+        ],
+        [
+          405,
+          984
+        ],
+        [
+          372,
+          984
+        ],
+        [
+          88,
+          1255
+        ],
+        [
+          88,
+          1340
+        ],
+        [
+          0,
+          1435
+        ]
+      ]
+    },
+    {
+      "id": "right-glass-wall",
+      "poly": [
+        [
+          606,
+          880
+        ],
+        [
+          1024,
+          880
+        ],
+        [
+          1024,
+          1488
+        ],
+        [
+          644,
+          924
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "left-locker-front",
+      "line": [
+        [
+          88,
+          1255
+        ],
+        [
+          372,
+          984
+        ]
+      ]
+    },
+    {
+      "id": "right-glass-wall-edge",
+      "line": [
+        [
+          606,
+          880
+        ],
+        [
+          644,
+          924
+        ],
+        [
+          1024,
+          1488
+        ]
+      ]
+    },
+    {
+      "id": "end-glass-doors",
+      "line": [
+        [
+          502,
+          880
+        ],
+        [
+          606,
+          880
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "corridor-left-lane",
+      "points": [
+        [
+          528,
+          908
+        ],
+        [
+          488,
+          992
+        ],
+        [
+          388,
+          1185
+        ],
+        [
+          240,
+          1565
+        ]
+      ],
+      "dir": "forward",
+      "speed": 68,
+      "width": 55
+    },
+    {
+      "id": "corridor-right-lane",
+      "points": [
+        [
+          582,
+          908
+        ],
+        [
+          616,
+          992
+        ],
+        [
+          722,
+          1185
+        ],
+        [
+          865,
+          1565
+        ]
+      ],
+      "dir": "backward",
+      "speed": 68,
+      "width": 55
+    }
+  ],
+  "anchors": [
+    {
+      "id": "locker-open",
+      "type": "stand",
+      "pos": [
+        275,
+        1135
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "locker"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Locker corridor. Left yellow lockers and right teal glass wall blocked/barriered; end glass doors barriered. Keep-left/right opposing lanes plus locker-opening stand anchor."
+}

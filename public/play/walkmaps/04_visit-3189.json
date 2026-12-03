@@ -1,0 +1,316 @@
+{
+  "sceneId": "04_visit-3189",
+  "id": "visit-3189",
+  "order": 8,
+  "image": "04_visit-3189.jpg",
+  "horizonY": 725,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 460,
+    "yFar": 758,
+    "hFar": 95
+  },
+  "walkable": [
+    [
+      [
+        0,
+        902
+      ],
+      [
+        220,
+        882
+      ],
+      [
+        492,
+        848
+      ],
+      [
+        666,
+        816
+      ],
+      [
+        724,
+        782
+      ],
+      [
+        696,
+        756
+      ],
+      [
+        1024,
+        756
+      ],
+      [
+        1024,
+        838
+      ],
+      [
+        886,
+        862
+      ],
+      [
+        824,
+        905
+      ],
+      [
+        860,
+        956
+      ],
+      [
+        1024,
+        1012
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "a-frame-info-board",
+      "poly": [
+        [
+          44,
+          845
+        ],
+        [
+          216,
+          845
+        ],
+        [
+          216,
+          902
+        ],
+        [
+          44,
+          902
+        ]
+      ]
+    },
+    {
+      "id": "left-shrubs",
+      "poly": [
+        [
+          0,
+          740
+        ],
+        [
+          696,
+          740
+        ],
+        [
+          720,
+          782
+        ],
+        [
+          662,
+          814
+        ],
+        [
+          488,
+          846
+        ],
+        [
+          218,
+          878
+        ],
+        [
+          0,
+          886
+        ]
+      ]
+    },
+    {
+      "id": "back-tree-planter",
+      "poly": [
+        [
+          650,
+          712
+        ],
+        [
+          944,
+          712
+        ],
+        [
+          944,
+          755
+        ],
+        [
+          650,
+          755
+        ]
+      ]
+    },
+    {
+      "id": "right-grass-island",
+      "poly": [
+        [
+          824,
+          905
+        ],
+        [
+          886,
+          862
+        ],
+        [
+          1024,
+          838
+        ],
+        [
+          1024,
+          1012
+        ],
+        [
+          860,
+          956
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "left-shrub-curb",
+      "line": [
+        [
+          0,
+          884
+        ],
+        [
+          218,
+          878
+        ],
+        [
+          488,
+          846
+        ],
+        [
+          662,
+          814
+        ],
+        [
+          720,
+          782
+        ],
+        [
+          694,
+          756
+        ]
+      ]
+    },
+    {
+      "id": "right-grass-curb",
+      "line": [
+        [
+          1024,
+          838
+        ],
+        [
+          886,
+          862
+        ],
+        [
+          824,
+          905
+        ],
+        [
+          860,
+          956
+        ],
+        [
+          1024,
+          1012
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "curved-path-main",
+      "points": [
+        [
+          -40,
+          1145
+        ],
+        [
+          330,
+          1075
+        ],
+        [
+          645,
+          970
+        ],
+        [
+          770,
+          825
+        ],
+        [
+          865,
+          790
+        ],
+        [
+          1064,
+          790
+        ]
+      ],
+      "dir": "both",
+      "speed": 64,
+      "width": 75
+    },
+    {
+      "id": "foreground-cross",
+      "points": [
+        [
+          -40,
+          1345
+        ],
+        [
+          512,
+          1310
+        ],
+        [
+          1064,
+          1270
+        ]
+      ],
+      "dir": "both",
+      "speed": 68,
+      "width": 90
+    }
+  ],
+  "anchors": [
+    {
+      "id": "read-info-board",
+      "type": "stand",
+      "pos": [
+        182,
+        962
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "activity": "read-sign"
+    },
+    {
+      "id": "map-pause",
+      "type": "stand",
+      "pos": [
+        555,
+        1135
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "activity": "phone"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 1,
+    "busy": 2
+  },
+  "notes": "Open curved approach path. A-frame info board, left shrub curb, back pine planter + lamp post, and right curved grass island blocked."
+}

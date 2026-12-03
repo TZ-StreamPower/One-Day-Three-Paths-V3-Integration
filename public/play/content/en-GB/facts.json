@@ -1,0 +1,442 @@
+[
+  {
+    "id": "before-asq",
+    "category": "before",
+    "title": "Applicant Support Questionnaire (ASQ)",
+    "text": "You can inform UCL you are autistic on the Applicant Support Questionnaire (ASQ). This is optional, and you are not required to do so.",
+    "source": "Guide · Before you arrive",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-askucl",
+    "category": "before",
+    "title": "askUCL & Disability and Neurodiversity team",
+    "text": "Contact the Disability and Neurodiversity team through askUCL to talk about support.",
+    "source": "Guide · Before you arrive",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-adjustments",
+    "category": "before",
+    "title": "Reasonable Academic Adjustments",
+    "text": "Ask about Reasonable Academic Adjustments — changes to how you study or are assessed, such as lecture recordings or extra time. UCL used to call this a SoRA.",
+    "source": "Guide · Before you arrive",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-welcome-postgrad",
+    "category": "before",
+    "title": "Autism welcome event (postgraduate eligibility)",
+    "text": "UCL sends an invitation to its autism welcome event to applicants who mention autism on their ASQ. Whether postgraduates are invited: Still being checked.",
+    "source": "Guide · Before you arrive",
+    "status": "to_verify"
+  },
+  {
+    "id": "before-practice-walk",
+    "category": "before",
+    "title": "Practice walk",
+    "text": "Do a practice walk at a quiet time, such as a weekday morning before 9:00.",
+    "source": "Guide · Before you arrive",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-ucl-go",
+    "category": "before",
+    "title": "UCL Go app",
+    "text": "Download the UCL Go app. It shows your timetable, email, Moodle and campus maps.",
+    "source": "Guide · Before you arrive",
+    "status": "confirmed"
+  },
+  {
+    "id": "before-eduroam",
+    "category": "before",
+    "title": "eduroam Wi-Fi",
+    "text": "Set up eduroam, the UCL Wi-Fi, on your phone and laptop before you arrive.",
+    "source": "Guide · Before you arrive",
+    "status": "confirmed"
+  },
+  {
+    "id": "building-marshgate",
+    "category": "campus",
+    "title": "Marshgate address",
+    "text": "Marshgate, 7 Sidings Street, E20 2AE.",
+    "source": "Guide · Chapter 1",
+    "status": "confirmed"
+  },
+  {
+    "id": "building-ops",
+    "category": "campus",
+    "title": "One Pool Street address",
+    "text": "One Pool Street, 1 Pool Street, E20 2AF.",
+    "source": "Guide · Chapter 1",
+    "status": "confirmed"
+  },
+  {
+    "id": "building-hours",
+    "category": "campus",
+    "title": "Building opening times",
+    "text": "Students and staff: 7:00 to 22:00, every day. Public: 9:00 to 18:00, every day. Times can change in holidays and on bank holidays.",
+    "source": "Guide · Resources library",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-shuttle-stopped",
+    "category": "route",
+    "title": "Stratford Station access",
+    "text": "Most students arrive at Stratford Station. The free shuttle bus has stopped, so most people walk. There is step-free access from the station through the Olympic Park exit, with a lift.",
+    "source": "Guide · Chapter 1",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-ucl-main",
+    "category": "route",
+    "title": "UCL's walking route to Marshgate (about 20 minutes)",
+    "text": "Follow signs to the Olympic Park exit, take the lift or escalator to Level 1, walk through The Street (M&S on left, H&M on right, inside Westfield — bright and busy), turn left at the silver Churros van onto Chesnut Walk, cross the road, walk past London Aquatics Centre on your left, cross the canal pedestrian bridge, turn left into a tree-lined lane for 3 to 5 minutes, and reach Marshgate past long concrete benches.",
+    "source": "Guide · Chapter 1",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-montfichet",
+    "category": "route",
+    "title": "Montfichet Road route",
+    "text": "About 10 minutes to One Pool Street. Usually shown by map apps. A main road with buses and trains, so it is loud all day, with few places to stop.",
+    "source": "Guide · Chapter 1",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-stratford-cross",
+    "category": "route",
+    "title": "Stratford Cross and Carpenters Road route",
+    "text": "About 13 minutes to One Pool Street. Calmer early in the morning before the shops open.",
+    "source": "Guide · Chapter 1",
+    "status": "confirmed"
+  },
+  {
+    "id": "route-stratford-cross-levels",
+    "category": "route",
+    "title": "Stratford Cross real noise and crowd levels",
+    "text": "Stratford Cross and Carpenters Road may be busier later in the day. Real noise and crowd levels: Still being checked.",
+    "source": "Guide · Chapter 1",
+    "status": "to_verify"
+  },
+  {
+    "id": "route-step-free-all",
+    "category": "route",
+    "title": "Step-free access across all routes",
+    "text": "We do not yet know if every route is step-free all the way. Still being checked.",
+    "source": "Guide · Chapter 1",
+    "status": "to_verify"
+  },
+  {
+    "id": "cafe-public",
+    "category": "dining",
+    "title": "Cafés open to the public",
+    "text": "The cafés are open to the public as well as students, so they can be busy.",
+    "source": "Guide · Chapter 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "cafe-busy-hours",
+    "category": "dining",
+    "title": "Lunchtime peak hours",
+    "text": "Cafés are often busiest at lunchtime, from about 12:00 to 14:00. Try going before 12:00 or after 14:00.",
+    "source": "Guide · Chapter 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "cafe-marshgate-location",
+    "category": "dining",
+    "title": "Marshgate Café location",
+    "text": "Marshgate Café is on the ground floor of Marshgate.",
+    "source": "Guide · Chapter 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "cafe-marshgate-hours",
+    "category": "dining",
+    "title": "Marshgate Café term-time hours",
+    "text": "Marshgate Café term-time opening times: Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "refectory-hours",
+    "category": "dining",
+    "title": "Marshgate Refectory hours",
+    "text": "In holidays, Marshgate Refectory opens for lunch only, 11:30 to 14:30. Term-time opening times: Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "cafe-pool-street",
+    "category": "dining",
+    "title": "Pool Street Café",
+    "text": "One Pool Street, ground floor (you can also go in from outside). Open 8:00 to 16:30, Monday to Friday.",
+    "source": "Guide · Chapter 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "shop-pool-street-hours",
+    "category": "dining",
+    "title": "Pool Street Shop term-time hours",
+    "text": "Pool Street Shop (One Pool Street, run by the Students' Union) term-time opening times: Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "cafe-quietest-times",
+    "category": "dining",
+    "title": "Quietest café times",
+    "text": "We do not yet know which times are quietest at the cafés (speak with the baristas). Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "cafe-app-order",
+    "category": "dining",
+    "title": "Ordering food ahead on an app",
+    "text": "We do not yet know if you can order food ahead on an app. Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "quiet-marshgate-qcr",
+    "category": "quiet",
+    "title": "Quiet Contemplation Room (Marshgate)",
+    "text": "Marshgate, Core A, floor 1. A quiet room for reflection or prayer, open to students.",
+    "source": "Guide · Chapter 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "quiet-ops-qcr",
+    "category": "quiet",
+    "title": "Quiet Contemplation Room (One Pool Street)",
+    "text": "One Pool Street: sources disagree whether it is on floor 1 or floor 2. Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "quiet-library",
+    "category": "quiet",
+    "title": "Marshgate Library",
+    "text": "Marshgate, floor 2. Library spaces are usually quieter.",
+    "source": "Guide · Chapter 2",
+    "status": "confirmed"
+  },
+  {
+    "id": "quiet-library-floor",
+    "category": "quiet",
+    "title": "Quietest library floor",
+    "text": "Which floor of the library is quieter: Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "quiet-bookable",
+    "category": "quiet",
+    "title": "Bookable quiet study spaces",
+    "text": "Whether bookable quiet study spaces are available in both buildings: Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "quiet-sensory-room",
+    "category": "quiet",
+    "title": "Sensory room access",
+    "text": "We do not yet know if students can use a sensory room. Still being checked.",
+    "source": "Guide · Chapter 2",
+    "status": "to_verify"
+  },
+  {
+    "id": "changing-places-ops",
+    "category": "campus",
+    "title": "Changing Places toilet (One Pool Street)",
+    "text": "Located in One Pool Street; exact floor: Still being checked.",
+    "source": "Guide · Resources library",
+    "status": "to_verify"
+  },
+  {
+    "id": "matchday-crowds",
+    "category": "matchday",
+    "title": "Match day crowds near London Stadium",
+    "text": "UCL East is next to the London Stadium (West Ham United football, concerts and events). Thousands walk between Stratford Station and the stadium, including the bridge next to the Aquatics Centre. A usual walk takes 20 to 25 minutes, and longer on match days.",
+    "source": "Guide · Chapter 3",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-montfichet-closed",
+    "category": "matchday",
+    "title": "Montfichet Road closure",
+    "text": "Montfichet Road has been closed for about an hour before and after games.",
+    "source": "Guide · Chapter 3",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-stop-go",
+    "category": "matchday",
+    "title": "Stop and Go crowd control",
+    "text": "After a game, stadium staff may stop the crowd and then let people walk on in groups. They use \"Stop\" and \"Go\" signs. This is standard procedure to keep people safe.",
+    "source": "Guide · Chapter 3",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-wait-buildings",
+    "category": "matchday",
+    "title": "Waiting inside campus buildings",
+    "text": "You can wait in Marshgate or One Pool Street. Both buildings are open to students from 7:00 to 22:00, every day.",
+    "source": "Guide · Chapter 3",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-other-stations",
+    "category": "matchday",
+    "title": "Alternative stations",
+    "text": "You can use a different station, such as Stratford International or Pudding Mill Lane (DLR). These may also be busy.",
+    "source": "Guide · Chapter 3",
+    "status": "confirmed"
+  },
+  {
+    "id": "matchday-quieter-station",
+    "category": "matchday",
+    "title": "Quieter alternative station",
+    "text": "Which alternative station (Stratford International or Pudding Mill Lane DLR) is quieter: Still being checked.",
+    "source": "Guide · Chapter 3",
+    "status": "to_verify"
+  },
+  {
+    "id": "matchday-ucl-alert",
+    "category": "matchday",
+    "title": "UCL match day notifications",
+    "text": "We do not yet know if UCL sends students a message about match days. Still being checked.",
+    "source": "Guide · Chapter 3",
+    "status": "to_verify"
+  },
+  {
+    "id": "matchday-quiet-route",
+    "category": "matchday",
+    "title": "Best quiet route home on a match day",
+    "text": "We do not yet know the best quiet route home on a match day. Still being checked.",
+    "source": "Guide · Chapter 3",
+    "status": "to_verify"
+  },
+  {
+    "id": "rules-lecture-toilet",
+    "category": "rules",
+    "title": "Leaving a lecture",
+    "text": "In most UK university lectures you can leave quietly to use the toilet without asking. Each lecturer may have different expectations, so it is fine to ask.",
+    "source": "Guide · Chapter 4",
+    "status": "confirmed"
+  },
+  {
+    "id": "rules-ucl-lecture-guidance",
+    "category": "rules",
+    "title": "Specific UCL lecture guidance",
+    "text": "Specific UCL guidance on leaving a lecture: Still being checked.",
+    "source": "Guide · Chapter 4",
+    "status": "to_verify"
+  },
+  {
+    "id": "rules-seminar-guidance",
+    "category": "rules",
+    "title": "Inclusive seminar discussion guidance",
+    "text": "Whether seminar leaders have guidance on inclusive discussion: Still being checked.",
+    "source": "Guide · Chapter 4",
+    "status": "to_verify"
+  },
+  {
+    "id": "support-student-enquiries",
+    "category": "support",
+    "title": "Student Support and Enquiries",
+    "text": "The first place to go with any question. Marshgate, floor 2. Online: askUCL. Phone: +44 (0)20 3108 8836.",
+    "source": "Guide · Resources library",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-enquiries-hours",
+    "category": "support",
+    "title": "Student Support and Enquiries opening hours",
+    "text": "Current opening hours for Student Support and Enquiries: Still being checked.",
+    "source": "Guide · Resources library",
+    "status": "to_verify"
+  },
+  {
+    "id": "support-disability",
+    "category": "support",
+    "title": "Disability and Neurodiversity team",
+    "text": "Advisers who support autistic and disabled students, set up Reasonable Academic Adjustments and arrange specialist tutors. Book through askUCL; meet in person at Marshgate, by phone, or on Microsoft Teams (video, voice or chat).",
+    "source": "Guide · Chapter 4 & Resources",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-one-desk-it",
+    "category": "support",
+    "title": "One Desk IT",
+    "text": "Help with passwords, Wi-Fi, apps and devices. Marshgate, floor 2, 9:00 to 17:00, Monday to Friday. Live chat is available at the same times. You can choose to talk in writing, not by phone.",
+    "source": "Guide · Chapter 4 & Resources",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-dah",
+    "category": "support",
+    "title": "Digital Accessibility Hubs",
+    "text": "Rooms with assistive software and equipment for students with approved adjustments. Marshgate, floor 2, and One Pool Street, floor 1.",
+    "source": "Guide · Resources library",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-reception",
+    "category": "support",
+    "title": "Reception and security (24/7)",
+    "text": "Staff are there 24 hours a day, every day. Marshgate: 020 8016 7900. One Pool Street: 020 8016 8500.",
+    "source": "Guide · Resources library",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-mentors",
+    "category": "support",
+    "title": "Mentors",
+    "text": "Second, third-year and postgraduate students get assigned someone who helps them settle in and provide support if needed. Find out who yours is on Moodle.",
+    "source": "Guide · Resources library",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-neuroconnect",
+    "category": "support",
+    "title": "Neuroconnect@UCL",
+    "text": "A student-led community for neurodivergent students at UCL.",
+    "source": "Guide · Resources library",
+    "status": "confirmed"
+  },
+  {
+    "id": "support-neuroconnect-join",
+    "category": "support",
+    "title": "How to join Neuroconnect@UCL",
+    "text": "How to join Neuroconnect@UCL: Still being checked.",
+    "source": "Guide · Resources library",
+    "status": "to_verify"
+  },
+  {
+    "id": "support-buddy-scheme",
+    "category": "support",
+    "title": "Buddy or peer support scheme",
+    "text": "Whether UCL has a buddy scheme for autistic students: Still being checked.",
+    "source": "Guide · Resources library",
+    "status": "to_verify"
+  },
+  {
+    "id": "support-crisis",
+    "category": "support",
+    "title": "If you are in crisis",
+    "text": "Newham Mental Health Crisis Line, 24 hours a day: 0800 073 0066. In an emergency, call 999.",
+    "source": "Guide · Resources library",
+    "status": "confirmed"
+  },
+  {
+    "id": "links-extra-urls",
+    "category": "support",
+    "title": "External reference links",
+    "text": "Direct URLs for West Ham United fixtures, TfL journey planner, and National Autistic Society: Still being checked.",
+    "source": "Guide · Resources library",
+    "status": "to_verify"
+  }
+]

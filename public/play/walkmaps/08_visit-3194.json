@@ -1,0 +1,247 @@
+{
+  "sceneId": "08_visit-3194",
+  "id": "visit-3194",
+  "order": 12,
+  "image": "08_visit-3194.jpg",
+  "horizonY": 930,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 420,
+    "yFar": 962,
+    "hFar": 60
+  },
+  "walkable": [
+    [
+      [
+        0,
+        974
+      ],
+      [
+        118,
+        974
+      ],
+      [
+        148,
+        1018
+      ],
+      [
+        682,
+        1018
+      ],
+      [
+        682,
+        966
+      ],
+      [
+        1024,
+        966
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "green-van",
+      "poly": [
+        [
+          646,
+          896
+        ],
+        [
+          780,
+          896
+        ],
+        [
+          780,
+          962
+        ],
+        [
+          646,
+          962
+        ]
+      ]
+    },
+    {
+      "id": "tree-bench-island",
+      "poly": [
+        [
+          282,
+          948
+        ],
+        [
+          678,
+          948
+        ],
+        [
+          678,
+          1016
+        ],
+        [
+          535,
+          1018
+        ],
+        [
+          355,
+          1012
+        ],
+        [
+          282,
+          985
+        ]
+      ]
+    },
+    {
+      "id": "left-autumn-tree",
+      "poly": [
+        [
+          140,
+          960
+        ],
+        [
+          260,
+          960
+        ],
+        [
+          260,
+          1016
+        ],
+        [
+          140,
+          1016
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "back-fence",
+      "line": [
+        [
+          0,
+          948
+        ],
+        [
+          1024,
+          956
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "orbit-side-walk",
+      "points": [
+        [
+          1064,
+          1105
+        ],
+        [
+          760,
+          1108
+        ],
+        [
+          410,
+          1120
+        ],
+        [
+          -40,
+          1130
+        ]
+      ],
+      "dir": "both",
+      "speed": 64,
+      "width": 70
+    },
+    {
+      "id": "plaza-mid-cross",
+      "points": [
+        [
+          -40,
+          1255
+        ],
+        [
+          512,
+          1255
+        ],
+        [
+          1064,
+          1255
+        ]
+      ],
+      "dir": "both",
+      "speed": 70,
+      "width": 80
+    },
+    {
+      "id": "plaza-near-cross",
+      "points": [
+        [
+          -40,
+          1405
+        ],
+        [
+          512,
+          1405
+        ],
+        [
+          1064,
+          1405
+        ]
+      ],
+      "dir": "both",
+      "speed": 75,
+      "width": 85
+    }
+  ],
+  "anchors": [
+    {
+      "id": "tourist-group-1",
+      "type": "stand",
+      "pos": [
+        755,
+        1002
+      ],
+      "facing": "back",
+      "capacity": 3,
+      "activity": "photo"
+    },
+    {
+      "id": "tourist-group-2",
+      "type": "stand",
+      "pos": [
+        890,
+        1012
+      ],
+      "facing": "back",
+      "capacity": 3,
+      "activity": "photo"
+    },
+    {
+      "id": "bench-sit",
+      "type": "sit",
+      "pos": [
+        540,
+        998
+      ],
+      "facing": "front",
+      "capacity": 2,
+      "onFurniture": true,
+      "activity": "rest",
+      "height": 115
+    }
+  ],
+  "density": {
+    "quiet": 2,
+    "normal": 3,
+    "busy": 4
+  },
+  "notes": "Orbit sculpture plaza. Parked green van (x=646..780) is static obstacle; central curved-bench tree island blocked; tourist stand anchors placed in open area facing the red Orbit tower."
+}

@@ -1,0 +1,346 @@
+{
+  "sceneId": "15_visit-3202",
+  "id": "visit-3202",
+  "order": 19,
+  "image": "15_visit-3202.jpg",
+  "horizonY": 845,
+  "entities": "normal",
+  "scale": {
+    "yNear": 1460,
+    "hNear": 480,
+    "yFar": 880,
+    "hFar": 105
+  },
+  "walkable": [
+    [
+      [
+        0,
+        1146
+      ],
+      [
+        232,
+        1066
+      ],
+      [
+        232,
+        1154
+      ],
+      [
+        348,
+        1178
+      ],
+      [
+        538,
+        1146
+      ],
+      [
+        538,
+        1042
+      ],
+      [
+        745,
+        1042
+      ],
+      [
+        820,
+        994
+      ],
+      [
+        932,
+        956
+      ],
+      [
+        932,
+        908
+      ],
+      [
+        1024,
+        908
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        0,
+        1536
+      ]
+    ]
+  ],
+  "blocked": [
+    {
+      "id": "purple-partition",
+      "poly": [
+        [
+          0,
+          825
+        ],
+        [
+          235,
+          825
+        ],
+        [
+          235,
+          1060
+        ],
+        [
+          0,
+          1142
+        ]
+      ]
+    },
+    {
+      "id": "front-column",
+      "poly": [
+        [
+          230,
+          825
+        ],
+        [
+          450,
+          825
+        ],
+        [
+          450,
+          1148
+        ],
+        [
+          230,
+          1148
+        ]
+      ]
+    },
+    {
+      "id": "recycling-bin",
+      "poly": [
+        [
+          286,
+          912
+        ],
+        [
+          534,
+          912
+        ],
+        [
+          534,
+          1142
+        ],
+        [
+          348,
+          1174
+        ],
+        [
+          286,
+          1146
+        ]
+      ]
+    },
+    {
+      "id": "seating-tables",
+      "poly": [
+        [
+          455,
+          868
+        ],
+        [
+          928,
+          868
+        ],
+        [
+          928,
+          955
+        ],
+        [
+          816,
+          990
+        ],
+        [
+          742,
+          1038
+        ],
+        [
+          536,
+          1038
+        ],
+        [
+          455,
+          985
+        ]
+      ]
+    },
+    {
+      "id": "far-right-counter",
+      "poly": [
+        [
+          938,
+          845
+        ],
+        [
+          1024,
+          845
+        ],
+        [
+          1024,
+          905
+        ],
+        [
+          938,
+          905
+        ]
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "purple-partition-base",
+      "line": [
+        [
+          0,
+          1142
+        ],
+        [
+          232,
+          1062
+        ]
+      ]
+    },
+    {
+      "id": "recycling-bin-front",
+      "line": [
+        [
+          288,
+          1146
+        ],
+        [
+          348,
+          1174
+        ],
+        [
+          534,
+          1142
+        ]
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "foreground-cross",
+      "points": [
+        [
+          -40,
+          1395
+        ],
+        [
+          512,
+          1395
+        ],
+        [
+          1064,
+          1395
+        ]
+      ],
+      "dir": "both",
+      "speed": 68,
+      "width": 85
+    },
+    {
+      "id": "right-aisle-walk",
+      "points": [
+        [
+          1064,
+          1135
+        ],
+        [
+          855,
+          1168
+        ],
+        [
+          645,
+          1228
+        ],
+        [
+          340,
+          1258
+        ],
+        [
+          -40,
+          1268
+        ]
+      ],
+      "dir": "both",
+      "speed": 64,
+      "width": 66
+    }
+  ],
+  "anchors": [
+    {
+      "id": "sit-table-1",
+      "type": "sit",
+      "pos": [
+        565,
+        975
+      ],
+      "facing": "right",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "chat",
+      "height": 195
+    },
+    {
+      "id": "sit-table-2",
+      "type": "sit",
+      "pos": [
+        690,
+        985
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "chat",
+      "height": 205
+    },
+    {
+      "id": "sit-table-3",
+      "type": "sit",
+      "pos": [
+        775,
+        955
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "laptop",
+      "height": 185
+    },
+    {
+      "id": "sit-table-4",
+      "type": "sit",
+      "pos": [
+        865,
+        925
+      ],
+      "facing": "left",
+      "capacity": 1,
+      "onFurniture": true,
+      "activity": "chat",
+      "height": 165
+    },
+    {
+      "id": "friend-wave",
+      "type": "stand",
+      "pos": [
+        632,
+        1092
+      ],
+      "facing": "front",
+      "capacity": 1,
+      "activity": "wave"
+    }
+  ],
+  "density": {
+    "quiet": 1,
+    "normal": 2,
+    "busy": 3
+  },
+  "notes": "Student commons. Purple partition, thick column, 4-color recycling bin and mid-ground seating tables blocked; sunlit foreground open for crossing and friend-wave anchor."
+}
